@@ -1,19 +1,19 @@
 {
-  "causal_assessment_count": 31,
+  "causal_assessment_count": 29,
   "causal_mechanism_pack": "heat-wildfire-infrastructure.v0.1",
-  "cycle_completed_at": "2026-11-30T20:13:16+00:00",
+  "cycle_completed_at": "2026-12-01T04:15:16+00:00",
   "cycle_scoped_source": true,
-  "cycle_started_at": "2026-11-30T20:12:02+00:00",
-  "degraded": false,
+  "cycle_started_at": "2026-12-01T04:12:02+00:00",
+  "degraded": true,
   "engine_count": 8,
   "engine_counts": {
-    "atmosphere": 3,
+    "atmosphere": 0,
     "cryosphere": 6,
-    "geopolitical_conflict": 12,
+    "geopolitical_conflict": 14,
     "infrastructure_risk": 0,
     "neo": 8,
     "ocean": 10,
-    "seismic": 32,
+    "seismic": 26,
     "space_weather": 0,
     "volcanic": 12,
     "wildfire_flood_landslide": 30
@@ -29,9 +29,9 @@
     "volcanic",
     "wildfire_flood_landslide"
   ],
-  "event_count": 124,
+  "event_count": 115,
   "event_intelligence": {
-    "assessment_count": 85,
+    "assessment_count": 81,
     "autonomous": true,
     "degraded": false,
     "deterministic": true,
@@ -40,12 +40,12 @@
       "active_eruption": 10,
       "active_wildfire": 29,
       "armed_conflict": 1,
-      "ceasefire_update": 2,
-      "earthquake": 32,
-      "humanitarian_crisis": 9,
+      "ceasefire_update": 3,
+      "earthquake": 26,
+      "humanitarian_crisis": 10,
       "volcanic_alert": 2
     },
-    "generated": "2026-11-30T20:13:30+00:00",
+    "generated": "2026-12-01T04:15:40+00:00",
     "model_generated": false,
     "schema": "earthnet.event-intelligence-status.v0.1",
     "supported_event_types": [
@@ -67,33 +67,33 @@
       "volcanic_alert"
     ],
     "trend_counts": {
-      "escalating": 2,
-      "improving": 1,
-      "new": 14,
-      "stable": 63,
-      "updated": 5
+      "new": 6,
+      "stable": 67,
+      "updated": 8
     }
   },
   "expired_quakes_hidden": 0,
-  "failed_engines": {},
-  "generated": "2026-11-30T20:13:22+00:00",
+  "failed_engines": {
+    "atmosphere": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=8)"
+  },
+  "generated": "2026-12-01T04:15:33+00:00",
   "live_data_plane": {
     "branch": "main",
-    "prepared_at": "2026-11-30T20:13:30+00:00",
+    "prepared_at": "2026-12-01T04:15:40+00:00",
     "provider": "github-repository",
     "publication_mode": "canonical_static_snapshot",
     "published": true,
-    "published_at": "2026-11-30T20:13:32+00:00",
+    "published_at": "2026-12-01T04:15:43+00:00",
     "repository": "PythologyIntelligence/pythology-pages-lab",
-    "runner_local_media_assets_stripped": 3,
+    "runner_local_media_assets_stripped": 2,
     "runner_local_satellite_assets_stripped": 0,
     "visual_asset_note": "Ephemeral runner-local image files are not published. Source/external evidence URLs already present in records are retained. A future Cloudflare-native object store can be added without changing the core evidence snapshot."
   },
   "media": {
     "autonomous": true,
-    "collected_record_count": 6,
-    "generated": "2026-11-30T20:13:30+00:00",
-    "local_image_count": 3,
+    "collected_record_count": 5,
+    "generated": "2026-12-01T04:15:40+00:00",
+    "local_image_count": 2,
     "neo_lookup_count": 3,
     "provider_errors": [],
     "published_image_count": 0,
@@ -108,8 +108,8 @@
       "degraded": true,
       "enabled": true,
       "event_type_counts": {
-        "atlas_council_weather_signal": 8,
-        "atlas_river_state": 18
+        "atlas_council_weather_signal": 10,
+        "atlas_river_state": 5
       },
       "feeds": {
         "atmospheric_rivers": {
@@ -134,16 +134,16 @@
         },
         "rivers": {
           "error": null,
-          "observations": 18,
+          "observations": 5,
           "ok": true
         },
         "weather_gauges": {
           "error": null,
-          "observations": 8,
+          "observations": 10,
           "ok": true
         }
       },
-      "observation_count": 26
+      "observation_count": 15
     },
     "calibration": {
       "automatic_weight_updates": false,
@@ -272,14 +272,14 @@
       "error": null,
       "state": "not_github_actions"
     },
-    "generated": "2026-11-30T20:13:26+00:00",
+    "generated": "2026-12-01T04:15:36+00:00",
     "ledger_records_appended": 0,
     "mode": "live_validation",
     "model_version": "prometheus-core.v0.2",
     "new_forecast_count": 0,
     "observation_sources": {
-      "atlas": 26,
-      "earthnet": 124,
+      "atlas": 15,
+      "earthnet": 115,
       "ecowatch": 27
     },
     "open_forecast_count": 0,
@@ -294,15 +294,15 @@
     "cache_hit": false,
     "degraded": false,
     "error": null,
-    "generated": "2026-11-30T20:13:29+00:00",
+    "generated": "2026-12-01T04:15:39+00:00",
     "geography_mismatch_removed": 0,
     "image_event_count": 0,
     "lookback_hours": 96,
-    "matched_event_count": 13,
-    "matched_report_count": 18,
-    "primary_geopolitical_context_count": 12,
+    "matched_event_count": 15,
+    "matched_report_count": 22,
+    "primary_geopolitical_context_count": 14,
     "provider": "ReliefWeb / UN OCHA",
-    "reports_considered": 52,
+    "reports_considered": 55,
     "schema": "earthnet.reliefweb-status.v0.1"
   },
   "satellite": {
@@ -317,6 +317,6 @@
   },
   "schema": "earthnet.snapshot.v3",
   "source_file": "current_cycle_events.jsonl",
-  "source_record_count": 124,
-  "success": true
+  "source_record_count": 115,
+  "success": false
 }
