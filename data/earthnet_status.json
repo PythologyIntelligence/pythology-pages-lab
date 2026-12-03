@@ -1,9 +1,9 @@
 {
-  "causal_assessment_count": 31,
+  "causal_assessment_count": 30,
   "causal_mechanism_pack": "heat-wildfire-infrastructure.v0.1",
-  "cycle_completed_at": "2026-12-03T04:13:16+00:00",
+  "cycle_completed_at": "2026-12-03T12:13:04+00:00",
   "cycle_scoped_source": true,
-  "cycle_started_at": "2026-12-03T04:12:02+00:00",
+  "cycle_started_at": "2026-12-03T12:12:02+00:00",
   "degraded": false,
   "engine_count": 9,
   "engine_counts": {
@@ -13,7 +13,7 @@
     "infrastructure_risk": 1,
     "neo": 14,
     "ocean": 10,
-    "seismic": 20,
+    "seismic": 16,
     "space_weather": 0,
     "volcanic": 12,
     "wildfire_flood_landslide": 30
@@ -30,9 +30,9 @@
     "volcanic",
     "wildfire_flood_landslide"
   ],
-  "event_count": 120,
+  "event_count": 114,
   "event_intelligence": {
-    "assessment_count": 79,
+    "assessment_count": 75,
     "autonomous": true,
     "degraded": false,
     "deterministic": true,
@@ -41,12 +41,13 @@
       "active_eruption": 10,
       "active_wildfire": 29,
       "armed_conflict": 4,
-      "earthquake": 20,
-      "humanitarian_crisis": 12,
+      "earthquake": 16,
+      "humanitarian_crisis": 11,
+      "infrastructure_disruption": 1,
       "political_instability": 2,
       "volcanic_alert": 2
     },
-    "generated": "2026-12-03T04:13:31+00:00",
+    "generated": "2026-12-03T12:13:30+00:00",
     "model_generated": false,
     "schema": "earthnet.event-intelligence-status.v0.1",
     "supported_event_types": [
@@ -68,21 +69,22 @@
       "volcanic_alert"
     ],
     "trend_counts": {
-      "new": 8,
-      "stable": 64,
-      "updated": 7
+      "escalating": 1,
+      "new": 9,
+      "stable": 60,
+      "updated": 5
     }
   },
   "expired_quakes_hidden": 0,
   "failed_engines": {},
-  "generated": "2026-12-03T04:13:23+00:00",
+  "generated": "2026-12-03T12:13:21+00:00",
   "live_data_plane": {
     "branch": "main",
-    "prepared_at": "2026-12-03T04:13:31+00:00",
+    "prepared_at": "2026-12-03T12:13:30+00:00",
     "provider": "github-repository",
     "publication_mode": "canonical_static_snapshot",
     "published": true,
-    "published_at": "2026-12-03T04:13:37+00:00",
+    "published_at": "2026-12-03T12:13:33+00:00",
     "repository": "PythologyIntelligence/pythology-pages-lab",
     "runner_local_media_assets_stripped": 5,
     "runner_local_satellite_assets_stripped": 0,
@@ -91,7 +93,7 @@
   "media": {
     "autonomous": true,
     "collected_record_count": 5,
-    "generated": "2026-12-03T04:13:31+00:00",
+    "generated": "2026-12-03T12:13:30+00:00",
     "local_image_count": 5,
     "neo_lookup_count": 0,
     "provider_errors": [],
@@ -106,10 +108,7 @@
       "base_url": "https://atlas.pythology.co.nz",
       "degraded": true,
       "enabled": true,
-      "event_type_counts": {
-        "atlas_council_weather_signal": 1,
-        "atlas_river_state": 1
-      },
+      "event_type_counts": {},
       "feeds": {
         "atmospheric_rivers": {
           "error": null,
@@ -133,16 +132,16 @@
         },
         "rivers": {
           "error": null,
-          "observations": 1,
+          "observations": 0,
           "ok": true
         },
         "weather_gauges": {
           "error": null,
-          "observations": 1,
+          "observations": 0,
           "ok": true
         }
       },
-      "observation_count": 2
+      "observation_count": 0
     },
     "calibration": {
       "automatic_weight_updates": false,
@@ -262,7 +261,7 @@
       "period": "2026-11"
     },
     "evidence": {
-      "forecast_receipts_created": 2,
+      "forecast_receipts_created": 0,
       "ledger_records": 327,
       "outcome_receipts_created": 0
     },
@@ -271,14 +270,14 @@
       "error": null,
       "state": "not_github_actions"
     },
-    "generated": "2026-12-03T04:13:26+00:00",
-    "ledger_records_appended": 2,
+    "generated": "2026-12-03T12:13:25+00:00",
+    "ledger_records_appended": 0,
     "mode": "live_validation",
     "model_version": "prometheus-core.v0.2",
-    "new_forecast_count": 2,
+    "new_forecast_count": 0,
     "observation_sources": {
-      "atlas": 2,
-      "earthnet": 120,
+      "atlas": 0,
+      "earthnet": 114,
       "ecowatch": 27
     },
     "open_forecast_count": 2,
@@ -293,7 +292,7 @@
     "cache_hit": false,
     "degraded": false,
     "error": null,
-    "generated": "2026-12-03T04:13:29+00:00",
+    "generated": "2026-12-03T12:13:28+00:00",
     "geography_mismatch_removed": 0,
     "image_event_count": 0,
     "lookback_hours": 96,
@@ -301,7 +300,7 @@
     "matched_report_count": 25,
     "primary_geopolitical_context_count": 18,
     "provider": "ReliefWeb / UN OCHA",
-    "reports_considered": 119,
+    "reports_considered": 135,
     "schema": "earthnet.reliefweb-status.v0.1"
   },
   "satellite": {
@@ -316,6 +315,6 @@
   },
   "schema": "earthnet.snapshot.v3",
   "source_file": "current_cycle_events.jsonl",
-  "source_record_count": 120,
+  "source_record_count": 114,
   "success": true
 }
