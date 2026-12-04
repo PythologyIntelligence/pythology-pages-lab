@@ -1,6 +1,6 @@
 {
   "schemaVersion": 6,
-  "generatedAt": "2026-12-03T18:13:18.312Z",
+  "generatedAt": "2026-12-04T09:43:12.622Z",
   "fleet": {
     "status": "down",
     "operational": 5,
@@ -15,8 +15,8 @@
       "name": "Cerberus",
       "status": "down",
       "summary": "Cerberus VPS could not be reached by the synthetic monitor.",
-      "checkedAt": "2026-12-03T18:13:19.302Z",
-      "averageLatencyMs": 613,
+      "checkedAt": "2026-12-04T09:43:13.477Z",
+      "averageLatencyMs": 547,
       "providersOperational": null,
       "providersAvailable": null,
       "providersTotal": null,
@@ -28,25 +28,25 @@
           "id": "cerberus-app",
           "label": "Cerberus VPS interface",
           "status": "down",
-          "latencyMs": 610,
+          "latencyMs": 517,
           "httpStatus": 502,
-          "checkedAt": "2026-12-03T18:13:18.991Z"
+          "checkedAt": "2026-12-04T09:43:13.237Z"
         },
         {
           "id": "cerberus-health",
           "label": "Cerberus VPS health",
           "status": "down",
-          "latencyMs": 605,
+          "latencyMs": 525,
           "httpStatus": 502,
-          "checkedAt": "2026-12-03T18:13:18.987Z"
+          "checkedAt": "2026-12-04T09:43:13.245Z"
         },
         {
           "id": "cerberus-snapshot",
           "label": "Cerberus live snapshot",
           "status": "down",
-          "latencyMs": 624,
+          "latencyMs": 599,
           "httpStatus": 502,
-          "checkedAt": "2026-12-03T18:13:19.007Z"
+          "checkedAt": "2026-12-04T09:43:13.320Z"
         }
       ]
     },
@@ -54,35 +54,35 @@
       "id": "earthnet",
       "name": "EarthNet",
       "status": "operational",
-      "summary": "9 engines completed the latest EarthNet cycle with 114 events and no engine failures.",
-      "checkedAt": "2026-12-03T18:13:19.302Z",
-      "averageLatencyMs": 872,
-      "snapshotAgeMinutes": 360,
-      "snapshotUpdatedAt": "2026-12-03T12:13:33.000Z",
+      "summary": "9 engines completed the latest EarthNet cycle with 106 events and no engine failures.",
+      "checkedAt": "2026-12-04T09:43:13.478Z",
+      "averageLatencyMs": 508,
+      "snapshotAgeMinutes": 329,
+      "snapshotUpdatedAt": "2026-12-04T04:14:29.000Z",
       "engineCount": 9,
-      "eventCount": 114,
+      "eventCount": 106,
       "failedEngineCount": 0,
       "checks": [
         {
           "id": "earthnet-app",
           "label": "EarthNet 2.0 interface",
           "status": "operational",
-          "latencyMs": 1101,
+          "latencyMs": 583,
           "httpStatus": 200,
-          "checkedAt": "2026-12-03T18:13:17.530Z"
+          "checkedAt": "2026-12-04T09:43:12.586Z"
         },
         {
           "id": "earthnet-snapshot",
           "label": "EarthNet intelligence cycle",
           "status": "operational",
-          "latencyMs": 643,
+          "latencyMs": 432,
           "httpStatus": 200,
-          "checkedAt": "2026-12-03T18:13:17.073Z",
-          "dataUpdatedAt": "2026-12-03T12:13:33.000Z",
-          "ageMinutes": 360,
+          "checkedAt": "2026-12-04T09:43:12.439Z",
+          "dataUpdatedAt": "2026-12-04T04:14:29.000Z",
+          "ageMinutes": 329,
           "freshnessLimitMinutes": 480,
           "engineCount": 9,
-          "eventCount": 114,
+          "eventCount": 106,
           "failedEngineCount": 0,
           "published": true
         }
@@ -93,24 +93,24 @@
       "name": "Agri",
       "status": "operational",
       "summary": "GitHub Pages interface and safe agricultural telemetry are responding.",
-      "checkedAt": "2026-12-03T18:13:19.302Z",
-      "averageLatencyMs": 926,
+      "checkedAt": "2026-12-04T09:43:13.477Z",
+      "averageLatencyMs": 738,
       "checks": [
         {
           "id": "agri-app",
           "label": "Agri Pages interface",
           "status": "operational",
-          "latencyMs": 948,
+          "latencyMs": 758,
           "httpStatus": 200,
-          "checkedAt": "2026-12-03T18:13:19.302Z"
+          "checkedAt": "2026-12-04T09:43:13.430Z"
         },
         {
           "id": "agri-data",
           "label": "Agri safe Pages data",
           "status": "operational",
-          "latencyMs": 904,
+          "latencyMs": 717,
           "httpStatus": 200,
-          "checkedAt": "2026-12-03T18:13:19.284Z"
+          "checkedAt": "2026-12-04T09:43:13.435Z"
         }
       ]
     },
@@ -119,7 +119,7 @@
       "name": "Poseidon",
       "status": "unmonitored",
       "summary": "Temporarily parked from Fleet monitoring while the Poseidon public interface is offline.",
-      "checkedAt": "2026-12-03T18:13:20.170Z",
+      "checkedAt": "2026-12-04T09:43:14.390Z",
       "averageLatencyMs": null,
       "checks": []
     },
@@ -128,24 +128,24 @@
       "name": "Verry Elleegant",
       "status": "down",
       "summary": "Verry Elleegant's VPS interface could not be reached by the synthetic monitor.",
-      "checkedAt": "2026-12-03T18:13:19.302Z",
-      "averageLatencyMs": 737,
+      "checkedAt": "2026-12-04T09:43:13.477Z",
+      "averageLatencyMs": 714,
       "checks": [
         {
           "id": "ve-app",
           "label": "Verry Elleegant VPS interface",
           "status": "down",
-          "latencyMs": 610,
+          "latencyMs": 719,
           "httpStatus": 502,
-          "checkedAt": "2026-12-03T18:13:18.994Z"
+          "checkedAt": "2026-12-04T09:43:13.441Z"
         },
         {
           "id": "ve-health",
           "label": "Verry Elleegant VPS health",
           "status": "down",
-          "latencyMs": 864,
+          "latencyMs": 708,
           "httpStatus": 502,
-          "checkedAt": "2026-12-03T18:13:19.248Z"
+          "checkedAt": "2026-12-04T09:43:13.431Z"
         }
       ]
     },
@@ -154,24 +154,24 @@
       "name": "Sentinel",
       "status": "operational",
       "summary": "GitHub Pages command interface and browser runtime are responding.",
-      "checkedAt": "2026-12-03T18:13:19.302Z",
-      "averageLatencyMs": 859,
+      "checkedAt": "2026-12-04T09:43:13.477Z",
+      "averageLatencyMs": 712,
       "checks": [
         {
           "id": "sentinel-app",
           "label": "Sentinel Pages command interface",
           "status": "operational",
-          "latencyMs": 846,
+          "latencyMs": 666,
           "httpStatus": 200,
-          "checkedAt": "2026-12-03T18:13:19.227Z"
+          "checkedAt": "2026-12-04T09:43:13.383Z"
         },
         {
           "id": "sentinel-runtime",
           "label": "Sentinel Pages runtime",
           "status": "operational",
-          "latencyMs": 872,
+          "latencyMs": 758,
           "httpStatus": 200,
-          "checkedAt": "2026-12-03T18:13:19.253Z"
+          "checkedAt": "2026-12-04T09:43:13.477Z"
         }
       ]
     },
@@ -180,8 +180,8 @@
       "name": "Yggdrasil",
       "status": "operational",
       "summary": "MT5 DEMO connected; live VPS heartbeat is fresh, 0 open position(s), 0 trade(s) this session.",
-      "checkedAt": "2026-12-03T17:47:54.958530+00:00",
-      "snapshotAgeMinutes": 25,
+      "checkedAt": "2026-12-04T09:22:16.187981+00:00",
+      "snapshotAgeMinutes": 21,
       "mode": "DEMO_ONLY",
       "championCount": 1,
       "positions": 0,
@@ -195,17 +195,17 @@
       "name": "Helios",
       "status": "operational",
       "summary": "Live VPS weather-intelligence interface is responding.",
-      "checkedAt": "2026-12-03T18:13:19.699Z",
-      "averageLatencyMs": 181,
+      "checkedAt": "2026-12-04T09:43:13.819Z",
+      "averageLatencyMs": 290,
       "liveUrl": "https://helios.pythology.co.nz/",
       "checks": [
         {
           "id": "helios-app",
           "label": "Helios live weather interface",
           "status": "operational",
-          "latencyMs": 181,
+          "latencyMs": 290,
           "httpStatus": 200,
-          "checkedAt": "2026-12-03T18:13:19.523Z"
+          "checkedAt": "2026-12-04T09:43:13.819Z"
         }
       ]
     },
@@ -214,17 +214,17 @@
       "name": "Helios · Chatham Islands",
       "status": "down",
       "summary": "Chathams community weather service is unavailable.",
-      "checkedAt": "2026-12-03T18:13:19.699Z",
-      "averageLatencyMs": 328,
+      "checkedAt": "2026-12-04T09:43:13.819Z",
+      "averageLatencyMs": 241,
       "liveUrl": "https://chathams.pythology.co.nz/",
       "checks": [
         {
           "id": "chathams-health",
           "label": "Chathams community weather health",
           "status": "down",
-          "latencyMs": 328,
+          "latencyMs": 241,
           "httpStatus": 404,
-          "checkedAt": "2026-12-03T18:13:19.699Z",
+          "checkedAt": "2026-12-04T09:43:13.809Z",
           "note": "The live service returned an HTTP error."
         }
       ]
@@ -234,25 +234,25 @@
       "name": "Atlas",
       "status": "degraded",
       "summary": "Atlas is partially reachable; either its interface or live status path needs attention.",
-      "checkedAt": "2026-12-03T18:13:20.126Z",
-      "averageLatencyMs": 346,
+      "checkedAt": "2026-12-04T09:43:14.343Z",
+      "averageLatencyMs": 333,
       "liveUrl": "https://atlas.pythology.co.nz/atlas",
       "checks": [
         {
           "id": "atlas-app",
           "label": "Atlas geological intelligence",
           "status": "operational",
-          "latencyMs": 362,
+          "latencyMs": 349,
           "httpStatus": 200,
-          "checkedAt": "2026-12-03T18:13:20.103Z"
+          "checkedAt": "2026-12-04T09:43:14.280Z"
         },
         {
           "id": "atlas-status",
           "label": "Atlas upstream source health",
           "status": "degraded",
-          "latencyMs": 330,
+          "latencyMs": 316,
           "httpStatus": 200,
-          "checkedAt": "2026-12-03T18:13:20.098Z",
+          "checkedAt": "2026-12-04T09:43:14.294Z",
           "enabledSources": 17,
           "staleSources": 1,
           "note": "1 enabled Atlas source(s) reported stale."
@@ -264,8 +264,8 @@
       "name": "Hydra",
       "status": "down",
       "summary": "Hydra resident custodian is not reachable through its health route.",
-      "checkedAt": "2026-12-03T18:13:20.126Z",
-      "averageLatencyMs": 360,
+      "checkedAt": "2026-12-04T09:43:14.343Z",
+      "averageLatencyMs": 369,
       "fleetStatus": null,
       "criticalIssues": null,
       "warningIssues": null,
@@ -277,9 +277,9 @@
           "id": "hydra-health",
           "label": "Hydra resident custodian",
           "status": "down",
-          "latencyMs": 360,
+          "latencyMs": 369,
           "httpStatus": 502,
-          "checkedAt": "2026-12-03T18:13:20.126Z",
+          "checkedAt": "2026-12-04T09:43:14.343Z",
           "note": "Hydra health endpoint returned an HTTP error."
         }
       ]
