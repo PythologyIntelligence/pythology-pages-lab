@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Apply a pinned, reviewed redesign to an already built Pages artifact.
 
-Never edits main source pages or raw data. Preserves original public research
-interfaces under /archive-research/ and fails closed on missing assets.
+Never edits main source pages or raw data. Fails closed on missing assets.
 """
 from __future__ import annotations
 import html
@@ -21,11 +20,6 @@ PAGES = [
 ILLUSTRATIONS = [
     "biology.jpeg", "evidence_layers.jpeg", "fault_sensor_context.jpeg",
     "home_page.jpeg", "research_philosophy.jpeg", "structural.jpeg",
-]
-ARCHIVES = [
-    "prometheus-research.html", "environmental.html", "weather-lab.html",
-    "precursor-research.html", "chathams.html", "current-research.html",
-    "physical-intelligence.html", "about.html",
 ]
 LIVE = {
     "prometheus-research.html": [("ledger", "Forecast ledger", "prometheus-research.html")],
@@ -51,7 +45,6 @@ def embed_live(page_name: str, document: str) -> str:
         '<p class="px-live-date" data-live-date></p></article>'
         for kind, label, _ in entries
     )
-    source = entries[0][2]
     section = ('<section class="px-section px-live-section" id="public-live-evidence">'
       '<div class="px-shell"><p class="px-tag">DATED RESEARCH STATUS</p>'
       '<h2>Current public evidence feeds</h2>'
@@ -59,8 +52,6 @@ def embed_live(page_name: str, document: str) -> str:
       'A delayed or unavailable snapshot is not an indication of safety or inactivity. '
       'Research screens are not official warnings or clinically validated predictions.</p>'
       '<div class="px-live-grid">' + cards + '</div>'
-      '<p><a href="archive-research/' + source +
-      '">View the preserved detailed research display</a></p>'
       '</div></section>')
     if "</main>" not in document:
         raise ValueError(f"{page_name}: missing </main>")
@@ -86,22 +77,6 @@ def apply(out: Path, source: Path) -> None:
         path = source / "assets" / "illustrations" / image
         if not path.is_file() or path.stat().st_size < 50000:
             raise ValueError("redesign image invalid: " + image)
-
-    archive_root = out / "archive-research"
-    archive_root.mkdir(exist_ok=True)
-    for name in ARCHIVES:
-        old = (out / name).read_text(encoding="utf-8")
-        if "</head>" not in old or "<head>" not in old:
-            raise ValueError("cannot preserve original " + name)
-        old = old.replace("<head>", '<head><base href="../">'
-                 '<meta name="robots" content="noindex,nofollow">', 1)
-        notice = ('<aside role="note" style="padding:12px 20px;background:#102c35;'
-                 'color:white;font:14px system-ui">Preserved research display. '
-                 'Return to <a style="color:#bef" href="' + name +
-                 '">the updated Pythology page</a>.</aside>')
-        if "<body" in old:
-            old = re.sub(r"(<body[^>]*>)", r"\1" + notice, old, count=1, flags=re.I)
-        (archive_root / name).write_text(old, encoding="utf-8")
 
     for name in PAGES:
         text = (source / name).read_text(encoding="utf-8")
@@ -133,9 +108,7 @@ def apply(out: Path, source: Path) -> None:
             raise ValueError("original research asset disappeared: " + file)
     assert 'data-live-evidence="ledger"' in (out / "prometheus-research.html").read_text()
     assert 'data-live-evidence="nz"' in (out / "environmental.html").read_text()
-    assert (archive_root / "precursor-research.html").is_file()
-    print(f"Redesign integrated: {len(PAGES)} HTML pages, {len(ILLUSTRATIONS)} images, "
-          f"{len(ARCHIVES)} old detailed research displays preserved.")
+    print(f"Redesign integrated: {len(PAGES)} HTML pages, {len(ILLUSTRATIONS)} images.")
 
 if __name__ == "__main__":
     if len(sys.argv) != 3:

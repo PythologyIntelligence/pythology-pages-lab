@@ -47,6 +47,9 @@ cp -a "$MAIN_DIR"/. "$OUT"/
 
 # Never ship the retired Cerberus React application or former forex route.
 rm -rf "$OUT/cerberus-app" "$OUT/cerberus-app.html" "$OUT/forex.html" "$OUT/forex.html.html"
+# Prometheus has one public address: drop the mirrored redirect stub, its
+# clean alias and any preserved research copies.
+rm -rf "$OUT/prometheus.html" "$OUT/prometheus" "$OUT/archive-research"
 find "$OUT" -type f \( -name '*cerberus-app*' -o -name 'forex.html*' \) -delete || true
 
 # EarthNet's live UI fetches JSON dynamically, so wget will not discover these.
@@ -302,7 +305,6 @@ PUBLIC_OVERRIDES=(
   earthnet-platform.html
   earthnet-nz-intelligence.html
   prometheus-page.js
-  prometheus.html
   prometheus-research.html
   prometheus-biology.html
   environmental.html
@@ -580,7 +582,7 @@ grep -Fq 'data-home-research-findings' "$OUT/environmental.html" || {
   echo 'Environmental research-card hook validation failed.' >&2
   exit 1
 }
-[[ -s "$OUT/about.html" && -s "$OUT/enviroarc.html" && -s "$OUT/precursor-research.html" && -s "$OUT/weather-lab.html" && -s "$OUT/mdra.html" && -s "$OUT/prometheus.html" ]] || {
+[[ -s "$OUT/about.html" && -s "$OUT/enviroarc.html" && -s "$OUT/precursor-research.html" && -s "$OUT/weather-lab.html" && -s "$OUT/mdra.html" ]] || {
   echo 'Human-facing site or precursor research page is incomplete.' >&2
   exit 1
 }

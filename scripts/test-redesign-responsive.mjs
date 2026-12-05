@@ -32,7 +32,7 @@ const server=createServer(async (req,res)=>{
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const origin='http://127.0.0.1:'+server.address().port;
-const routes=['/','/prometheus/','/prometheus-research/','/environmental/','/biological/',
+const routes=['/','/prometheus-research/','/environmental/','/biological/',
   '/physical-systems/','/about/','/chathams/','/current-research/',
   '/computational-biology-lab/','/physical-intelligence/','/weather-lab/',
   '/subterranean/','/forecast-ledger/'];
@@ -61,8 +61,7 @@ try {
       const links=await nav.locator('a[href]').evaluateAll(els=>
         els.map(a=>({text:a.textContent.trim(),path:new URL(a.href).pathname})));
       for(const [label,destination] of [['Home','/'],['Prometheus','/prometheus-research/'],
-        ['Environmental','/environmental/'],['Biological','/biological/'],
-        ['Physical Systems','/physical-systems/'],['About','/about/']]) {
+        ['Evidence','/forecast-ledger/'],['Chatham Islands','/chathams/'],['About','/about/']]) {
         assert.equal(links.find(x=>x.text===label)?.path,destination,
           device+' '+route+' broken '+label+' navigation');
       }
@@ -122,9 +121,10 @@ try {
     }
     await context.close();
   }
-  const legacy=await readFile(path.join(root,'archive-research','environmental.html'),'utf8');
-  assert.match(legacy,/data-home-nz-count|data-home-research-findings/);
-  console.log('PASS redesigned routes, live research panels, archived evidence, browser navigation and layout');
+  assert.ok(!existsSync(path.join(root,'archive-research')),'archive-research mirrors must not be published');
+  assert.ok(!existsSync(path.join(root,'prometheus.html')),'duplicate /prometheus.html must not be published');
+  assert.ok(!existsSync(path.join(root,'prometheus')),'duplicate /prometheus/ alias must not be published');
+  console.log('PASS redesigned routes, live research panels, single Prometheus address, browser navigation and layout');
 } finally {
   if(browser)await browser.close();
   await new Promise(resolve=>server.close(resolve));
