@@ -244,6 +244,7 @@ body.px-page a:focus-visible,button:focus-visible{outline:3px solid var(--px-gol
 .px-detail-dark p{color:#c1d8e3}
 .px-detail-dark .px-detail-panel{background:rgba(255,255,255,.06);border-color:rgba(172,221,234,.17)}
 .px-detail-dark .px-detail-panel p{color:#c1d8e3}
+.px-detail-dark .px-steps article p{color:var(--px-ink)}
 .px-detail-dark .px-detail-panel small{border-color:#3f6475;color:#91bbc8}
 .px-detail-dark .px-data-stat{background:rgba(255,255,255,.065);border-color:#33586a}
 .px-detail-dark .px-data-stat strong{color:#e4be55}
