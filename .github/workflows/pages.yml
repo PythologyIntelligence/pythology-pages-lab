@@ -126,7 +126,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for required in             index.html             chathams.html             enviroarc.html             mdra.html             prometheus.html             prometheus-research.html             prometheus-biology.html             environmental.html             biological.html             physical-systems.html             domain-pages.css             prometheus-first.css             causal-intelligence.html             research.html             core-technology.html             where-it-fits.html             future.html             current-research.html             computational-biology-lab.html             about.html             site.js             editorial-2026.css             prometheus-stats.js             png_images/about_me.png; do
+          for required in             index.html             chathams.html             enviroarc.html             mdra.html                         prometheus-research.html             prometheus-biology.html             environmental.html             biological.html             physical-systems.html             domain-pages.css             prometheus-first.css             causal-intelligence.html             research.html             core-technology.html             where-it-fits.html             future.html             current-research.html             computational-biology-lab.html             about.html             site.js             editorial-2026.css             prometheus-stats.js             png_images/about_me.png; do
             [[ -s "_site/$required" ]] || {
               echo "Refusing to deploy incomplete Pages artifact: $required missing" >&2
               exit 1
@@ -476,7 +476,7 @@ jobs:
       - name: Checkout reviewed site design for artifact-only overlay
         uses: actions/checkout@v4
         with:
-          ref: 714872f8f3ca528c188d52fc3c19cba9d38b197b
+          ref: 5d0e614dd3bb586facc9e07b3d1cdd59c9d53fc3
           path: .site-redesign
           persist-credentials: false
 
@@ -487,7 +487,6 @@ jobs:
           python3 .site-redesign/scripts/apply-redesign.py _site .site-redesign
           node --check .site-redesign/assets/site.js
           node --check .site-redesign/assets/live-evidence.js
-          test -s _site/archive-research/precursor-research.html
           test -s _site/assets/illustrations/home_page.jpeg
           test -s _site/forecast-ledger.html
 
@@ -516,7 +515,16 @@ jobs:
           grep -Fq '<base href="../">' _site/subterranean/index.html
           grep -Fq 'href="subterranean/"' _site/enviroarc.html
           grep -Fq 'href="weather-lab/"' _site/enviroarc.html
-          echo 'Clean public addresses are staged; legacy .html documents preserved.'
+          # Prometheus has one canonical address. Remove the old redirect stub,
+          # its clean alias and the mirrored research copies so the same page
+          # cannot be reached three different ways.
+          rm -f _site/prometheus.html
+          rm -rf _site/prometheus _site/archive-research
+          for gone in _site/prometheus.html _site/prometheus _site/archive-research; do
+            [[ ! -e "$gone" ]] || { echo "Duplicate public route still present: $gone" >&2; exit 1; }
+          done
+          [[ -s _site/prometheus-research/index.html ]] || { echo 'Canonical Prometheus route missing' >&2; exit 1; }
+          echo 'Clean public addresses staged; Prometheus published once; legacy .html documents preserved.'
 
       - name: Check new phone tablet desktop layouts and actual menu click-throughs
         shell: bash
