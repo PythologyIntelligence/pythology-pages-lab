@@ -476,7 +476,7 @@ jobs:
       - name: Checkout reviewed site design for artifact-only overlay
         uses: actions/checkout@v4
         with:
-          ref: 6284ec5c81e34abadfceb49126208e77fe82f6ef
+          ref: fffee7c4bc2105136d8ae5ac1e9cb6a7efe04a1b
           path: .site-redesign
           persist-credentials: false
 
