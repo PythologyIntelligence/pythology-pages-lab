@@ -25,7 +25,6 @@ LIVE = {
     "prometheus-research.html": [("ledger", "Forecast ledger", "prometheus-research.html")],
     "forecast-ledger.html": [("ledger", "Forecast ledger", "prometheus-research.html")],
     "environmental.html": [
-        ("nz", "NZ daily observations", "environmental.html"),
         ("weather", "Weather screening", "environmental.html"),
     ],
     "weather-lab.html": [("weatherlab", "Weather Lab public source", "weather-lab.html")],
@@ -107,7 +106,7 @@ def apply(out: Path, source: Path) -> None:
         if not (out / file).is_file():
             raise ValueError("original research asset disappeared: " + file)
     assert 'data-live-evidence="ledger"' in (out / "prometheus-research.html").read_text()
-    assert 'data-live-evidence="nz"' in (out / "environmental.html").read_text()
+    assert 'data-live-evidence="weather"' in (out / "environmental.html").read_text()
     print(f"Redesign integrated: {len(PAGES)} HTML pages, {len(ILLUSTRATIONS)} images.")
 
 if __name__ == "__main__":
