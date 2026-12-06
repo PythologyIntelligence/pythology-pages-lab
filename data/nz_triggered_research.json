@@ -1,6 +1,59 @@
 {
   "cases": [
     {
+      "candidate_signal_count": 0,
+      "depth_km": 460.6920471191406,
+      "event_id": "2026p917347",
+      "event_time": "2026-12-06T10:00:10.784000+00:00",
+      "findings": [
+        {
+          "control_count": 6,
+          "control_median": 0.0,
+          "metric": "event_count",
+          "percentile": 50.0,
+          "plain_language": "Earthquake count sat within the ordinary range of the 6 matched controls (near the control median).",
+          "target_value": 0.0,
+          "unusual": false
+        },
+        {
+          "control_count": 6,
+          "control_median": 0.0,
+          "metric": "events_per_day",
+          "percentile": 50.0,
+          "plain_language": "Earthquake rate sat within the ordinary range of the 6 matched controls (near the control median).",
+          "target_value": 0.0,
+          "unusual": false
+        }
+      ],
+      "historical_pattern_matches": [],
+      "historical_pattern_registry": {
+        "available": false,
+        "eligible_pattern_count": 0,
+        "version": null
+      },
+      "kind": "earthquake",
+      "locality": "Kerikeri",
+      "magnitude": 5.050132724707207,
+      "methodology": {
+        "description": "Prometheus examined the 14 days preceding this qualifying event within 150 km and compared the measurements with matched non-event windows.",
+        "matched_non_event_windows": 6,
+        "radius_km": 150,
+        "window_days": 14
+      },
+      "observations": {
+        "b_value": null,
+        "b_value_guard": "catalogue completeness magnitude was not supplied",
+        "catalogue_event_count": 0,
+        "events_per_day": 0.0,
+        "maximum_precursor_magnitude": null
+      },
+      "official_url": "https://www.geonet.org.nz/earthquake/2026p917347",
+      "research_only": true,
+      "safety": "Retrospective research only. This is not an earthquake prediction or public warning. GeoNet and NEMA remain authoritative for public safety advice.",
+      "schema": "pythology.nz-triggered-research-case.v0.1",
+      "title": "M5.1 retrospective — Kerikeri"
+    },
+    {
       "candidate_signal_count": 4,
       "depth_km": 5.0,
       "event_id": "2026p900880",
@@ -569,48 +622,30 @@
       "title": "M5.3 retrospective — New Plymouth"
     }
   ],
-  "generated_at": "2026-11-30T11:17:08+00:00",
+  "generated_at": "2026-12-06T11:17:08+00:00",
   "latest": {
-    "candidate_signal_count": 4,
-    "depth_km": 5.0,
-    "event_id": "2026p900880",
-    "event_time": "2026-11-30T07:48:58.950000+00:00",
+    "candidate_signal_count": 0,
+    "depth_km": 460.6920471191406,
+    "event_id": "2026p917347",
+    "event_time": "2026-12-06T10:00:10.784000+00:00",
     "findings": [
       {
         "control_count": 6,
-        "control_median": 26.92529554588627,
-        "metric": "centroid_distance_km",
-        "percentile": 0.0,
-        "plain_language": "Distance of activity centre from target epicentre was lower than all 6 matched non-event windows.",
-        "target_value": 12.22240539572812,
-        "unusual": true
-      },
-      {
-        "control_count": 6,
-        "control_median": 23.0,
+        "control_median": 0.0,
         "metric": "event_count",
-        "percentile": 100.0,
-        "plain_language": "Earthquake count was higher than all 6 matched non-event windows.",
-        "target_value": 53.0,
-        "unusual": true
+        "percentile": 50.0,
+        "plain_language": "Earthquake count sat within the ordinary range of the 6 matched controls (near the control median).",
+        "target_value": 0.0,
+        "unusual": false
       },
       {
         "control_count": 6,
-        "control_median": 1.6428571428571428,
+        "control_median": 0.0,
         "metric": "events_per_day",
-        "percentile": 100.0,
-        "plain_language": "Earthquake rate was higher than all 6 matched non-event windows.",
-        "target_value": 3.7857142857142856,
-        "unusual": true
-      },
-      {
-        "control_count": 6,
-        "control_median": 27.998178088660715,
-        "metric": "mean_depth_km",
-        "percentile": 0.0,
-        "plain_language": "Average depth was lower than all 6 matched non-event windows.",
-        "target_value": 19.958960839037626,
-        "unusual": true
+        "percentile": 50.0,
+        "plain_language": "Earthquake rate sat within the ordinary range of the 6 matched controls (near the control median).",
+        "target_value": 0.0,
+        "unusual": false
       }
     ],
     "historical_pattern_matches": [],
@@ -620,8 +655,8 @@
       "version": null
     },
     "kind": "earthquake",
-    "locality": "Queenstown",
-    "magnitude": 5.126201939208943,
+    "locality": "Kerikeri",
+    "magnitude": 5.050132724707207,
     "methodology": {
       "description": "Prometheus examined the 14 days preceding this qualifying event within 150 km and compared the measurements with matched non-event windows.",
       "matched_non_event_windows": 6,
@@ -630,16 +665,16 @@
     },
     "observations": {
       "b_value": null,
-      "b_value_guard": "requires at least 30 events at or above Mc",
-      "catalogue_event_count": 53,
-      "events_per_day": 3.7857142857142856,
-      "maximum_precursor_magnitude": 3.963459911974337
+      "b_value_guard": "catalogue completeness magnitude was not supplied",
+      "catalogue_event_count": 0,
+      "events_per_day": 0.0,
+      "maximum_precursor_magnitude": null
     },
-    "official_url": "https://www.geonet.org.nz/earthquake/2026p900880",
+    "official_url": "https://www.geonet.org.nz/earthquake/2026p917347",
     "research_only": true,
     "safety": "Retrospective research only. This is not an earthquake prediction or public warning. GeoNet and NEMA remain authoritative for public safety advice.",
     "schema": "pythology.nz-triggered-research-case.v0.1",
-    "title": "M5.1 retrospective — Queenstown"
+    "title": "M5.1 retrospective — Kerikeri"
   },
   "methodology": {
     "comparison": "matched non-event windows",
