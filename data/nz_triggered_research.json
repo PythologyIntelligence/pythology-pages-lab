@@ -1,6 +1,77 @@
 {
   "cases": [
     {
+      "candidate_signal_count": 4,
+      "depth_km": 228.1138610839844,
+      "event_id": "2026p931897",
+      "event_time": "2026-12-11T19:14:58.499000+00:00",
+      "findings": [
+        {
+          "control_count": 6,
+          "control_median": 63.29285683604431,
+          "metric": "centroid_distance_km",
+          "percentile": 0.0,
+          "plain_language": "Distance of activity centre from target epicentre was lower than all 6 matched non-event windows.",
+          "target_value": 49.06750521305836,
+          "unusual": true
+        },
+        {
+          "control_count": 6,
+          "control_median": -0.016459666696151502,
+          "metric": "magnitude_trend_per_day",
+          "percentile": 100.0,
+          "plain_language": "Magnitude trend was higher than all 6 matched non-event windows.",
+          "target_value": 0.00541411653910008,
+          "unusual": true
+        },
+        {
+          "control_count": 6,
+          "control_median": 2.2770291588166853,
+          "metric": "mean_magnitude",
+          "percentile": 100.0,
+          "plain_language": "Average magnitude was higher than all 6 matched non-event windows.",
+          "target_value": 2.5016712142300666,
+          "unusual": true
+        },
+        {
+          "control_count": 6,
+          "control_median": 1.908783611111111,
+          "metric": "median_interevent_hours",
+          "percentile": 100.0,
+          "plain_language": "Typical time between earthquakes was higher than all 6 matched non-event windows.",
+          "target_value": 2.723749444444444,
+          "unusual": true
+        }
+      ],
+      "historical_pattern_matches": [],
+      "historical_pattern_registry": {
+        "available": false,
+        "eligible_pattern_count": 0,
+        "version": null
+      },
+      "kind": "earthquake",
+      "locality": "Tauranga",
+      "magnitude": 5.044554836637456,
+      "methodology": {
+        "description": "Prometheus examined the 14 days preceding this qualifying event within 150 km and compared the measurements with matched non-event windows.",
+        "matched_non_event_windows": 6,
+        "radius_km": 150,
+        "window_days": 14
+      },
+      "observations": {
+        "b_value": 0.6842789699649614,
+        "b_value_guard": null,
+        "catalogue_event_count": 90,
+        "events_per_day": 6.428571428571429,
+        "maximum_precursor_magnitude": 4.228786414951831
+      },
+      "official_url": "https://www.geonet.org.nz/earthquake/2026p931897",
+      "research_only": true,
+      "safety": "Retrospective research only. This is not an earthquake prediction or public warning. GeoNet and NEMA remain authoritative for public safety advice.",
+      "schema": "pythology.nz-triggered-research-case.v0.1",
+      "title": "M5.0 retrospective — Tauranga"
+    },
+    {
       "candidate_signal_count": 0,
       "depth_km": 460.6920471191406,
       "event_id": "2026p917347",
@@ -622,30 +693,48 @@
       "title": "M5.3 retrospective — New Plymouth"
     }
   ],
-  "generated_at": "2026-12-06T11:17:08+00:00",
+  "generated_at": "2026-12-11T23:17:09+00:00",
   "latest": {
-    "candidate_signal_count": 0,
-    "depth_km": 460.6920471191406,
-    "event_id": "2026p917347",
-    "event_time": "2026-12-06T10:00:10.784000+00:00",
+    "candidate_signal_count": 4,
+    "depth_km": 228.1138610839844,
+    "event_id": "2026p931897",
+    "event_time": "2026-12-11T19:14:58.499000+00:00",
     "findings": [
       {
         "control_count": 6,
-        "control_median": 0.0,
-        "metric": "event_count",
-        "percentile": 50.0,
-        "plain_language": "Earthquake count sat within the ordinary range of the 6 matched controls (near the control median).",
-        "target_value": 0.0,
-        "unusual": false
+        "control_median": 63.29285683604431,
+        "metric": "centroid_distance_km",
+        "percentile": 0.0,
+        "plain_language": "Distance of activity centre from target epicentre was lower than all 6 matched non-event windows.",
+        "target_value": 49.06750521305836,
+        "unusual": true
       },
       {
         "control_count": 6,
-        "control_median": 0.0,
-        "metric": "events_per_day",
-        "percentile": 50.0,
-        "plain_language": "Earthquake rate sat within the ordinary range of the 6 matched controls (near the control median).",
-        "target_value": 0.0,
-        "unusual": false
+        "control_median": -0.016459666696151502,
+        "metric": "magnitude_trend_per_day",
+        "percentile": 100.0,
+        "plain_language": "Magnitude trend was higher than all 6 matched non-event windows.",
+        "target_value": 0.00541411653910008,
+        "unusual": true
+      },
+      {
+        "control_count": 6,
+        "control_median": 2.2770291588166853,
+        "metric": "mean_magnitude",
+        "percentile": 100.0,
+        "plain_language": "Average magnitude was higher than all 6 matched non-event windows.",
+        "target_value": 2.5016712142300666,
+        "unusual": true
+      },
+      {
+        "control_count": 6,
+        "control_median": 1.908783611111111,
+        "metric": "median_interevent_hours",
+        "percentile": 100.0,
+        "plain_language": "Typical time between earthquakes was higher than all 6 matched non-event windows.",
+        "target_value": 2.723749444444444,
+        "unusual": true
       }
     ],
     "historical_pattern_matches": [],
@@ -655,8 +744,8 @@
       "version": null
     },
     "kind": "earthquake",
-    "locality": "Kerikeri",
-    "magnitude": 5.050132724707207,
+    "locality": "Tauranga",
+    "magnitude": 5.044554836637456,
     "methodology": {
       "description": "Prometheus examined the 14 days preceding this qualifying event within 150 km and compared the measurements with matched non-event windows.",
       "matched_non_event_windows": 6,
@@ -664,17 +753,17 @@
       "window_days": 14
     },
     "observations": {
-      "b_value": null,
-      "b_value_guard": "catalogue completeness magnitude was not supplied",
-      "catalogue_event_count": 0,
-      "events_per_day": 0.0,
-      "maximum_precursor_magnitude": null
+      "b_value": 0.6842789699649614,
+      "b_value_guard": null,
+      "catalogue_event_count": 90,
+      "events_per_day": 6.428571428571429,
+      "maximum_precursor_magnitude": 4.228786414951831
     },
-    "official_url": "https://www.geonet.org.nz/earthquake/2026p917347",
+    "official_url": "https://www.geonet.org.nz/earthquake/2026p931897",
     "research_only": true,
     "safety": "Retrospective research only. This is not an earthquake prediction or public warning. GeoNet and NEMA remain authoritative for public safety advice.",
     "schema": "pythology.nz-triggered-research-case.v0.1",
-    "title": "M5.1 retrospective — Kerikeri"
+    "title": "M5.0 retrospective — Tauranga"
   },
   "methodology": {
     "comparison": "matched non-event windows",
