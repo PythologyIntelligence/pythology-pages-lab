@@ -1,0 +1,841 @@
+{
+  "generated_at": "2026-12-11T17:35:02+00:00",
+  "generated_at_nz": "2026-12-12T06:35:02+13:00",
+  "hydrology": {
+    "note": "River and rainfall gauge ingestion will be added region by region; forecast-only rainfall must not be presented as observed flooding.",
+    "status": "planned_region_integrations"
+  },
+  "local_date": "2026-12-12",
+  "map": {
+    "basis": "Leaflet/OpenStreetMap shell cloned from the Pythology Marine NZ map; machine reasoning uses the same coordinates and locality labels stored in this snapshot.",
+    "url": "https://www.pythology.co.nz/earthnet-nz-intelligence.html"
+  },
+  "ocean": {
+    "baseline_guard": "SST anomaly values use EarthNet's current heuristic reference baselines and are context signals, not a formal climatological anomaly product.",
+    "errors": [],
+    "regions": [
+      {
+        "anomaly_class": "EXTREME warm anomaly",
+        "avg_current_ms": 2.77,
+        "avg_sst_c": 30.77,
+        "context": "Core ENSO monitoring region. SST anomaly here defines El Niño/La Niña state.",
+        "latitude": 0.0,
+        "longitude": -140.0,
+        "max_wave_m": 2.76,
+        "name": "Equatorial Pacific (Niño 3.4)",
+        "source": "Open-Meteo Marine",
+        "sst_anomaly_c": 4.77
+      },
+      {
+        "anomaly_class": "near baseline",
+        "avg_current_ms": 1.34,
+        "avg_sst_c": 29.13,
+        "context": "Typhoon genesis region. SST above 27°C supports tropical cyclone development.",
+        "latitude": 10.0,
+        "longitude": 140.0,
+        "max_wave_m": 2.6,
+        "name": "Western Pacific Warm Pool",
+        "source": "Open-Meteo Marine",
+        "sst_anomaly_c": 0.13
+      },
+      {
+        "anomaly_class": "EXTREME warm anomaly",
+        "avg_current_ms": 1.28,
+        "avg_sst_c": 17.22,
+        "context": "Regional marine conditions near NZ. Marine heatwaves affect fisheries and weather.",
+        "latitude": -40.0,
+        "longitude": 165.0,
+        "max_wave_m": 4.62,
+        "name": "Tasman Sea / NZ",
+        "source": "Open-Meteo Marine",
+        "sst_anomaly_c": 3.22
+      },
+      {
+        "anomaly_class": "near baseline",
+        "avg_current_ms": 1.52,
+        "avg_sst_c": 4.38,
+        "context": "Antarctic Circumpolar Current gateway. Temperature and current signals.",
+        "latitude": -58.0,
+        "longitude": -65.0,
+        "max_wave_m": 3.04,
+        "name": "Southern Ocean (Drake Passage)",
+        "source": "Open-Meteo Marine",
+        "sst_anomaly_c": 0.38
+      }
+    ]
+  },
+  "planetary_storms": {
+    "note": "Dedicated cyclone/hurricane/typhoon track, intensity and SST-support ingestion is the next global Prometheus acquisition layer.",
+    "status": "next_layer"
+  },
+  "prometheus_interpretation": [
+    "GeoNet recorded 30 usable NZ earthquake catalogue events in the last 24 hours; the largest was M3.6.",
+    "No daily GeoNet volcanic status change was detected from the previous stored state.",
+    "No NZ forecast point crossed Prometheus's current 40 mm / 48 h rainfall-watch threshold."
+  ],
+  "research_only": true,
+  "schema": "prometheus.aotearoa.daily-state.v0.1",
+  "seismic": {
+    "activity_concentrations": [],
+    "automatic_or_unreviewed_count": 0,
+    "depth_bins": {
+      "10_to_29_km": 14,
+      "30_to_69_km": 5,
+      "70_km_plus": 7,
+      "lt_10_km": 4
+    },
+    "event_count": 30,
+    "events": [
+      {
+        "depth_km": 149.68772888183594,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -38.59670639,
+        "locality": "Taupō",
+        "locality_distance_km": 26.3,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 175.788711548,
+        "magnitude": 3.143388582888506,
+        "public_id": "2026p931668",
+        "quality": null,
+        "status": "preliminary",
+        "time": "2026-12-11T17:13:12.224Z"
+      },
+      {
+        "depth_km": 246.71376037597656,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -37.06924057,
+        "locality": "Tauranga",
+        "locality_distance_km": 93.3,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 176.878753662,
+        "magnitude": 2.65229517392565,
+        "public_id": "2026p931635",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T16:55:20.001Z"
+      },
+      {
+        "depth_km": 44.73838806152344,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -40.375080109,
+        "locality": "Palmerston North",
+        "locality_distance_km": 36.0,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 176.035263062,
+        "magnitude": 2.189056878531144,
+        "public_id": "2026p931521",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T15:54:56.712Z"
+      },
+      {
+        "depth_km": 165.93699645996094,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -37.906188965,
+        "locality": "Rotorua",
+        "locality_distance_km": 31.9,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 176.467178345,
+        "magnitude": 1.7839602690909027,
+        "public_id": "2026p931513",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T15:50:08.710Z"
+      },
+      {
+        "depth_km": 33.86153030395508,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -39.823474884,
+        "locality": "Waipukurau",
+        "locality_distance_km": 22.7,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 176.702041626,
+        "magnitude": 1.7571729825243916,
+        "public_id": "2026p931309",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T14:03:05.961Z"
+      },
+      {
+        "depth_km": 13.31609344482422,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -40.028274536,
+        "locality": "Feilding",
+        "locality_distance_km": 21.9,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 175.577056885,
+        "magnitude": 1.954239778960482,
+        "public_id": "2026p931262",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T13:36:40.145Z"
+      },
+      {
+        "depth_km": 88.6898193359375,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -38.624359131,
+        "locality": "Taupō",
+        "locality_distance_km": 8.1,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 176.122283936,
+        "magnitude": 2.278847039080173,
+        "public_id": "2026p931255",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T13:32:46.126Z"
+      },
+      {
+        "depth_km": 12.0,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -37.749229431,
+        "locality": "Ruatoria",
+        "locality_distance_km": 133.9,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 179.83531189,
+        "magnitude": 2.7952759257896567,
+        "public_id": "2026p931226",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T13:17:27.780Z"
+      },
+      {
+        "depth_km": 10.997931480407715,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -39.046169281,
+        "locality": "Wairoa",
+        "locality_distance_km": 33.6,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 177.807281494,
+        "magnitude": 1.7860734418090443,
+        "public_id": "2026p931042",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T11:39:37.905Z"
+      },
+      {
+        "depth_km": 118.96112060546875,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -41.259567261,
+        "locality": "Motueka",
+        "locality_distance_km": 22.8,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 172.827377319,
+        "magnitude": 2.326394131755816,
+        "public_id": "2026p930942",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T10:46:03.323Z"
+      },
+      {
+        "depth_km": 13.668100357055664,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -39.234313965,
+        "locality": "National Park",
+        "locality_distance_km": 17.8,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 175.202682495,
+        "magnitude": 1.2565740349047716,
+        "public_id": "2026p930781",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T09:20:25.158Z"
+      },
+      {
+        "depth_km": 38.94020080566406,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -39.871547699,
+        "locality": "Waipukurau",
+        "locality_distance_km": 19.1,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 176.713394165,
+        "magnitude": 1.6720753800449233,
+        "public_id": "2026p930760",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T09:09:24.052Z"
+      },
+      {
+        "depth_km": 17.228778839111328,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -40.159698486,
+        "locality": "Waipukurau",
+        "locality_distance_km": 26.1,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 176.772781372,
+        "magnitude": 1.8622019542800876,
+        "public_id": "2026p930644",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T08:07:18.931Z"
+      },
+      {
+        "depth_km": 18.04037094116211,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -44.70242691,
+        "locality": "Te Anau",
+        "locality_distance_km": 80.2,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 167.548965454,
+        "magnitude": 2.803670164052497,
+        "public_id": "2026p930330",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T05:19:48.792Z"
+      },
+      {
+        "depth_km": 23.32070541381836,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -39.724254608,
+        "locality": "Taihape",
+        "locality_distance_km": 23.7,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 176.068450928,
+        "magnitude": 2.22531021897478,
+        "public_id": "2026p930171",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T03:55:34.871Z"
+      },
+      {
+        "depth_km": 5.0,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -38.368629456,
+        "locality": "Rotorua",
+        "locality_distance_km": 26.2,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 176.199661255,
+        "magnitude": 1.4335627124138715,
+        "public_id": "2026p930107",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T03:21:40.350Z"
+      },
+      {
+        "depth_km": 21.108257293701172,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -40.641918182,
+        "locality": "Palmerston North",
+        "locality_distance_km": 36.8,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 175.829299927,
+        "magnitude": 2.2104975784834213,
+        "public_id": "2026p930082",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T03:07:47.440Z"
+      },
+      {
+        "depth_km": 33.0,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -37.50246048,
+        "locality": "Ruatoria",
+        "locality_distance_km": 154.1,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": -179.997131348,
+        "magnitude": 3.6465890963451137,
+        "public_id": "2026p930049",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T02:50:34.759Z"
+      },
+      {
+        "depth_km": 5.0,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -44.070663452,
+        "locality": "Haast",
+        "locality_distance_km": 45.4,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 169.542449951,
+        "magnitude": 2.436043164309096,
+        "public_id": "2026p929868",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T01:13:45.164Z"
+      },
+      {
+        "depth_km": 15.25128173828125,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -41.253063202,
+        "locality": "Wellington",
+        "locality_distance_km": 21.0,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 174.528121948,
+        "magnitude": 2.2300136735940073,
+        "public_id": "2026p929797",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T00:35:58.824Z"
+      },
+      {
+        "depth_km": 27.470394134521484,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -38.907245636,
+        "locality": "Gisborne",
+        "locality_distance_km": 28.4,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 177.927536011,
+        "magnitude": 2.3001782583688746,
+        "public_id": "2026p929745",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-11T00:08:36.232Z"
+      },
+      {
+        "depth_km": 178.72264099121094,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -38.137985229,
+        "locality": "Tokoroa",
+        "locality_distance_km": 11.3,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 175.938781738,
+        "magnitude": 3.1734088301525296,
+        "public_id": "2026p929660",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-10T23:23:05.165Z"
+      },
+      {
+        "depth_km": 68.53311157226562,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -41.08789444,
+        "locality": "Nelson",
+        "locality_distance_km": 23.3,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 173.420303345,
+        "magnitude": 2.275461078894138,
+        "public_id": "2026p929363",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-10T20:44:46.911Z"
+      },
+      {
+        "depth_km": 12.0,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -40.070407867,
+        "locality": "Whanganui",
+        "locality_distance_km": 15.5,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 175.040420532,
+        "magnitude": 2.331463732881803,
+        "public_id": "2026p929321",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-10T20:22:24.692Z"
+      },
+      {
+        "depth_km": 5.0,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -44.617847443,
+        "locality": "Te Anau",
+        "locality_distance_km": 89.0,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 167.603363037,
+        "magnitude": 2.9430425496067736,
+        "public_id": "2026p929279",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-10T20:00:16.239Z"
+      },
+      {
+        "depth_km": 21.005279541015625,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -40.52891922,
+        "locality": "Levin",
+        "locality_distance_km": 18.2,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 175.462982178,
+        "magnitude": 2.32366647803262,
+        "public_id": "2026p929224",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-10T19:30:41.209Z"
+      },
+      {
+        "depth_km": 20.824405670166016,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -37.902721405,
+        "locality": "Ruatoria",
+        "locality_distance_km": 33.2,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 178.699630737,
+        "magnitude": 2.556939159348402,
+        "public_id": "2026p929154",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-10T18:53:27.371Z"
+      },
+      {
+        "depth_km": 97.42645263671875,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -39.546195984,
+        "locality": "Hāwera",
+        "locality_distance_km": 35.5,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 174.692871094,
+        "magnitude": 2.6238956202781276,
+        "public_id": "2026p929142",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-10T18:47:01.893Z"
+      },
+      {
+        "depth_km": 19.213191986083984,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -41.27085495,
+        "locality": "Wellington",
+        "locality_distance_km": 42.0,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 175.278701782,
+        "magnitude": 1.2458257877438628,
+        "public_id": "2026p929131",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-10T18:41:25.310Z"
+      },
+      {
+        "depth_km": 5.0,
+        "evaluation_mode": "manual",
+        "event_type": "earthquake",
+        "latitude": -44.31552124,
+        "locality": "Wānaka",
+        "locality_distance_km": 44.6,
+        "locality_source": "Pythology NZ settlement fallback",
+        "longitude": 168.960510254,
+        "magnitude": 1.8959589257792848,
+        "public_id": "2026p929055",
+        "quality": null,
+        "status": "confirmed",
+        "time": "2026-12-10T18:00:56.956Z"
+      }
+    ],
+    "largest_magnitude": 3.65,
+    "magnitude_bins": {
+      "0_0_to_0_9": 0,
+      "1_0_to_1_9": 10,
+      "2_0_to_2_9": 17,
+      "3_0_to_3_9": 3,
+      "4_0_plus": 0,
+      "lt_0": 0
+    },
+    "research_guard": "All usable catalogue magnitudes are retained, including sub-M1 and negative magnitudes. Automatic detections are stored but not treated as equivalent to reviewed events. Activity concentrations are descriptive and carry no earthquake-prediction claim.",
+    "reviewed_count": 30,
+    "small_event_watch_areas": [
+      {
+        "centroid": {
+          "latitude": -44.6601,
+          "longitude": 167.5762
+        },
+        "count": 2,
+        "depth_range_km": {
+          "maximum": 18.0,
+          "minimum": 5.0
+        },
+        "first_event_utc": "2026-12-10T20:00:16.239Z",
+        "interpretation": "Descriptive small-event spatial repetition only; not an anomaly, precursor, or earthquake-prediction claim.",
+        "last_event_utc": "2026-12-11T05:19:48.792Z",
+        "magnitude_range": {
+          "maximum": 2.94,
+          "minimum": 2.8
+        },
+        "nearest_locality": "Te Anau",
+        "public_ids": [
+          "2026p930330",
+          "2026p929279"
+        ]
+      },
+      {
+        "centroid": {
+          "latitude": -38.9767,
+          "longitude": 177.8674
+        },
+        "count": 2,
+        "depth_range_km": {
+          "maximum": 27.5,
+          "minimum": 11.0
+        },
+        "first_event_utc": "2026-12-11T00:08:36.232Z",
+        "interpretation": "Descriptive small-event spatial repetition only; not an anomaly, precursor, or earthquake-prediction claim.",
+        "last_event_utc": "2026-12-11T11:39:37.905Z",
+        "magnitude_range": {
+          "maximum": 2.3,
+          "minimum": 1.79
+        },
+        "nearest_locality": "Wairoa",
+        "public_ids": [
+          "2026p931042",
+          "2026p929745"
+        ]
+      },
+      {
+        "centroid": {
+          "latitude": -38.4965,
+          "longitude": 176.161
+        },
+        "count": 2,
+        "depth_range_km": {
+          "maximum": 88.7,
+          "minimum": 5.0
+        },
+        "first_event_utc": "2026-12-11T03:21:40.350Z",
+        "interpretation": "Descriptive small-event spatial repetition only; not an anomaly, precursor, or earthquake-prediction claim.",
+        "last_event_utc": "2026-12-11T13:32:46.126Z",
+        "magnitude_range": {
+          "maximum": 2.28,
+          "minimum": 1.43
+        },
+        "nearest_locality": "Taupō",
+        "public_ids": [
+          "2026p931255",
+          "2026p930107"
+        ]
+      },
+      {
+        "centroid": {
+          "latitude": -39.8475,
+          "longitude": 176.7077
+        },
+        "count": 2,
+        "depth_range_km": {
+          "maximum": 38.9,
+          "minimum": 33.9
+        },
+        "first_event_utc": "2026-12-11T09:09:24.052Z",
+        "interpretation": "Descriptive small-event spatial repetition only; not an anomaly, precursor, or earthquake-prediction claim.",
+        "last_event_utc": "2026-12-11T14:03:05.961Z",
+        "magnitude_range": {
+          "maximum": 1.76,
+          "minimum": 1.67
+        },
+        "nearest_locality": "Waipukurau",
+        "public_ids": [
+          "2026p931309",
+          "2026p930760"
+        ]
+      }
+    ],
+    "small_event_watch_rule": {
+      "maximum_count": 3,
+      "maximum_magnitude": 3.0,
+      "meaning": "Shows 2–3 sub-M3 earthquakes linked within 30 km. Four-or-more event groups remain formal activity concentrations.",
+      "minimum_count": 2,
+      "radius_km": 30.0
+    },
+    "source": "GeoNet WFS quake catalogue",
+    "window": {
+      "end_utc": "2026-12-11T17:35:02+00:00",
+      "hours": 24,
+      "start_utc": "2026-12-10T17:35:02+00:00"
+    }
+  },
+  "volcanic": {
+    "changes": [],
+    "error": null,
+    "source": "GeoNet volcanic alert level feed",
+    "volcanoes": [
+      {
+        "activity": "Moderate to heightened volcanic unrest.",
+        "alert_level": 2,
+        "aviation_colour_code": "Yellow",
+        "changed_fields": [],
+        "changed_since_previous_daily_state": false,
+        "hazards": "Volcanic unrest hazards, potential for eruption hazards.",
+        "latitude": -37.521,
+        "longitude": 177.183,
+        "name": "White Island",
+        "source": "GeoNet"
+      },
+      {
+        "activity": "Minor volcanic unrest.",
+        "alert_level": 1,
+        "aviation_colour_code": "Green",
+        "changed_fields": [],
+        "changed_since_previous_daily_state": false,
+        "hazards": "Volcanic unrest hazards.",
+        "latitude": -39.281,
+        "longitude": 175.563,
+        "name": "Ruapehu",
+        "source": "GeoNet"
+      },
+      {
+        "activity": "No volcanic unrest.",
+        "alert_level": 0,
+        "aviation_colour_code": "Green",
+        "changed_fields": [],
+        "changed_since_previous_daily_state": false,
+        "hazards": "Volcanic environment hazards.",
+        "latitude": -39.133318,
+        "longitude": 175.641727,
+        "name": "Tongariro",
+        "source": "GeoNet"
+      },
+      {
+        "activity": "No volcanic unrest.",
+        "alert_level": 0,
+        "aviation_colour_code": "Green",
+        "changed_fields": [],
+        "changed_since_previous_daily_state": false,
+        "hazards": "Volcanic environment hazards.",
+        "latitude": -38.784,
+        "longitude": 175.896,
+        "name": "Taupo",
+        "source": "GeoNet"
+      },
+      {
+        "activity": "No volcanic unrest.",
+        "alert_level": 0,
+        "aviation_colour_code": "Green",
+        "changed_fields": [],
+        "changed_since_previous_daily_state": false,
+        "hazards": "Volcanic environment hazards.",
+        "latitude": -39.298,
+        "longitude": 174.061,
+        "name": "Taranaki Maunga",
+        "source": "GeoNet"
+      },
+      {
+        "activity": "No volcanic unrest.",
+        "alert_level": 0,
+        "aviation_colour_code": "Green",
+        "changed_fields": [],
+        "changed_since_previous_daily_state": false,
+        "hazards": "Volcanic environment hazards.",
+        "latitude": -38.093,
+        "longitude": 176.281,
+        "name": "Rotorua",
+        "source": "GeoNet"
+      },
+      {
+        "activity": "No volcanic unrest.",
+        "alert_level": 0,
+        "aviation_colour_code": "Green",
+        "changed_fields": [],
+        "changed_since_previous_daily_state": false,
+        "hazards": "Volcanic environment hazards.",
+        "latitude": -29.254,
+        "longitude": -177.914,
+        "name": "Rangitāhua/Kermadec Islands",
+        "source": "GeoNet"
+      },
+      {
+        "activity": "No volcanic unrest.",
+        "alert_level": 0,
+        "aviation_colour_code": "Green",
+        "changed_fields": [],
+        "changed_since_previous_daily_state": false,
+        "hazards": "Volcanic environment hazards.",
+        "latitude": -38.119,
+        "longitude": 176.501,
+        "name": "Okataina",
+        "source": "GeoNet"
+      },
+      {
+        "activity": "No volcanic unrest.",
+        "alert_level": 0,
+        "aviation_colour_code": "Green",
+        "changed_fields": [],
+        "changed_since_previous_daily_state": false,
+        "hazards": "Volcanic environment hazards.",
+        "latitude": -35.395,
+        "longitude": 173.63,
+        "name": "Northland",
+        "source": "GeoNet"
+      },
+      {
+        "activity": "No volcanic unrest.",
+        "alert_level": 0,
+        "aviation_colour_code": "Green",
+        "changed_fields": [],
+        "changed_since_previous_daily_state": false,
+        "hazards": "Volcanic environment hazards.",
+        "latitude": -39.156,
+        "longitude": 175.632,
+        "name": "Ngauruhoe",
+        "source": "GeoNet"
+      },
+      {
+        "activity": "No volcanic unrest.",
+        "alert_level": 0,
+        "aviation_colour_code": "Green",
+        "changed_fields": [],
+        "changed_since_previous_daily_state": false,
+        "hazards": "Volcanic environment hazards.",
+        "latitude": -37.286,
+        "longitude": 176.251,
+        "name": "Mayor Island",
+        "source": "GeoNet"
+      },
+      {
+        "activity": "No volcanic unrest.",
+        "alert_level": 0,
+        "aviation_colour_code": "Green",
+        "changed_fields": [],
+        "changed_since_previous_daily_state": false,
+        "hazards": "Volcanic environment hazards.",
+        "latitude": -36.985,
+        "longitude": 174.77,
+        "name": "Auckland Volcanic Field",
+        "source": "GeoNet"
+      }
+    ]
+  },
+  "weather": {
+    "atmospheric_river": {
+      "reason": "A dedicated integrated-vapour-transport layer is the next atmospheric upgrade; rainfall is not labelled an atmospheric river by itself.",
+      "status": "not_yet_classified"
+    },
+    "errors": [
+      "Whangārei: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-35.725&longitude=174.323&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Taupō: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-38.685&longitude=176.07&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Hamilton: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-37.787&longitude=175.279&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Tauranga: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-37.687&longitude=176.165&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Auckland: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-36.85&longitude=174.764&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Rotorua: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-38.136&longitude=176.249&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Gisborne: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-38.662&longitude=178.018&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "New Plymouth: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-39.058&longitude=174.08&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Palmerston North: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-40.356&longitude=175.611&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Whanganui: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-39.931&longitude=175.047&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Wellington: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-41.286&longitude=174.776&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Napier: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-39.493&longitude=176.912&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Nelson: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-41.271&longitude=173.284&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Westport: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-41.752&longitude=171.603&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Queenstown: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-45.031&longitude=168.662&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Christchurch: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-43.532&longitude=172.636&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Invercargill: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-46.413&longitude=168.353&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3",
+      "Dunedin: Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-45.878&longitude=170.502&timezone=Pacific%2FAuckland&hourly=precipitation,precipitation_probability,wind_gusts_10m,relative_humidity_2m,pressure_msl&daily=precipitation_sum,precipitation_probability_max,wind_gusts_10m_max,temperature_2m_min,temperature_2m_max&forecast_days=3"
+    ],
+    "flooding_guard": "Rainfall watch is forecast-only context, not a flood warning. River/catchment sensor data is not yet included; check MetService, NEMA and council warnings before acting.",
+    "points": [],
+    "rainfall_watch_areas": [],
+    "strongest_wind_next_48h": [],
+    "wettest_next_48h": []
+  }
+}
