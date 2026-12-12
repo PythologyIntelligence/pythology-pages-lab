@@ -27,6 +27,14 @@ body.prom-private{background:radial-gradient(circle at 15% 0,rgba(255,128,70,.13
 .private-system{position:relative;overflow:hidden}
 .private-system:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--p-blue)}
 .private-system.good:before{background:var(--p-good)}
+.private-system.warn:before{background:var(--p-fire)}
+.private-system.retired:before{background:#5b6f73}
+.private-system.retired .private-value{color:var(--p-muted)}
+.private-system.warn .private-value{color:var(--p-fire)}
+.private-state{display:inline-block;border-radius:999px;padding:3px 8px;font-size:11px;font-weight:800;letter-spacing:.04em}
+.private-state.fresh{background:#12352a;color:var(--p-good)}
+.private-state.stale{background:#3a2517;color:var(--p-fire)}
+.private-state.retired{background:#20292c;color:var(--p-muted)}
 .private-value{font-size:31px;font-weight:850;color:var(--p-mint);margin-top:7px}
 .private-card h2{font-size:16px;color:var(--p-blue);margin:0 0 15px}
 .private-list{margin:0;padding-left:19px}
@@ -94,9 +102,9 @@ body.prom-private{background:radial-gradient(circle at 15% 0,rgba(255,128,70,.13
   </section>
 
   <section class="private-grid private-systems">
-    <article class="private-card private-system good"><div class="private-label">EarthNet</div><div class="private-value">Evidence + learning</div><div class="private-meta private-source-meta" id="earthnetSource">Environmental evidence and scored relationships</div></article>
-    <article class="private-card private-system good"><div class="private-label">Atlas</div><div class="private-value">Evidence feed</div><div class="private-meta private-source-meta" id="atlasSource">Events and observations through EnviroArc intake</div></article>
-    <article class="private-card private-system good"><div class="private-label">ARCUS</div><div class="private-value">Evidence feed</div><div class="private-meta private-source-meta" id="arcusSource">Theatres, causal chains and assessments</div></article>
+    <article class="private-card private-system" id="earthnetCard"><div class="private-label">EarthNet</div><div class="private-value" id="earthnetState">—</div><div class="private-meta private-source-meta" id="earthnetSource">Reading the ledger…</div></article>
+    <article class="private-card private-system" id="atlasCard"><div class="private-label">Atlas</div><div class="private-value" id="atlasState">—</div><div class="private-meta private-source-meta" id="atlasSource">Reading the ledger…</div></article>
+    <article class="private-card private-system" id="arcusCard"><div class="private-label">ARCUS</div><div class="private-value" id="arcusState">—</div><div class="private-meta private-source-meta" id="arcusSource">Reading the ledger…</div></article>
   </section>
 
   <section class="private-grid private-metrics">
@@ -105,14 +113,15 @@ body.prom-private{background:radial-gradient(circle at 15% 0,rgba(255,128,70,.13
     <article class="private-card"><div class="private-label">Resolved this run</div><div class="private-value" id="resolved">—</div></article>
     <article class="private-card"><div class="private-label">Causal candidates</div><div class="private-value" id="causalCount">—</div></article>
   </section>
+  <p class="private-meta" id="metricsNote"></p>
 
   <section class="private-grid private-two">
     <article class="private-card"><h2>What I’m watching</h2><ul id="watching" class="private-list"></ul></article>
-    <article class="private-card"><h2>What may happen next</h2><ul id="next" class="private-list"></ul></article>
+    <article class="private-card"><h2>What may happen next</h2><ul id="next" class="private-list"></ul><div class="private-meta" id="forecastNote"></div></article>
   </section>
 
   <section class="private-grid private-two">
-    <article class="private-card"><h2>Relationship learning</h2><div id="mechanisms" class="private-mechanisms"></div></article>
+    <article class="private-card"><h2>Relationship learning</h2><div id="mechanisms" class="private-mechanisms"></div><div class="private-meta" id="mechanismNote"></div></article>
     <article class="private-card"><h2>Causal assessments</h2><ul id="assessments" class="private-list"></ul></article>
   </section>
 
@@ -133,8 +142,9 @@ body.prom-private{background:radial-gradient(circle at 15% 0,rgba(255,128,70,.13
     <article class="private-card"><div class="private-label">Resolved</div><div class="private-value" id="historyResolved">—</div></article>
     <article class="private-card"><div class="private-label">Effects observed</div><div class="private-value" id="historyHits">—</div></article>
     <article class="private-card"><div class="private-label">No effect observed</div><div class="private-value" id="historyMisses">—</div></article>
-    <article class="private-card"><div class="private-label">Observed-effect rate</div><div class="private-value" id="historyRate">—</div><div class="private-bar"><span id="historyRateBar" style="width:0"></span></div></article>
+    <article class="private-card"><div class="private-label">Trials still open</div><div class="private-value" id="historyOpen">—</div><div class="private-meta">Outcome not known yet</div></article>
   </section>
+  <p class="private-meta">These are counts of outcomes. A hit rate appears only beside its chance rate, in Relationship learning.</p>
 
   <section class="private-grid private-two">
     <article class="private-card"><h2>Recent watches</h2><div id="recentWatches" class="private-table-wrap"></div></article>
@@ -172,6 +182,72 @@ const fmtDate = value => value ? new Date(value).toLocaleString() : "—";
 const fmtName = value => String(value || "unknown").replace(/[_\.]/g, " ").replace(/\bv\d+$/i, "").replace(/\b\w/g, c => c.toUpperCase());
 let historyData = {};
 
+// A missing reading shows a dash. It never shows a zero.
+const count = value => {
+  if (value === null || value === undefined || value === "") return "—";
+  const numeric = Number(value);
+  return Number.isFinite(numeric) ? numeric.toLocaleString() : "—";
+};
+const stateWord = {fresh:"Fresh", stale:"Stale", retired:"Retired"};
+const fmtAge = hours => {
+  if (hours === null || hours === undefined || !Number.isFinite(Number(hours))) return "no write on record";
+  const value = Math.max(0, Number(hours));
+  if (value < 1) return `${Math.max(1, Math.round(value * 60))} min ago`;
+  if (value < 48) return `${value < 10 ? value.toFixed(1) : Math.round(value)} h ago`;
+  return `${Math.round(value / 24)} days ago`;
+};
+
+// Each card states the age of its data and whether it is fresh, stale or retired.
+function renderStreams(history) {
+  const streams = array(history.streams);
+  const cards = [
+    ["earthnet", "earthnetCard", "earthnetState", "earthnetSource"],
+    ["atlas", "atlasCard", "atlasState", "atlasSource"],
+    ["arcus", "arcusCard", "arcusState", "arcusSource"]
+  ];
+
+  cards.forEach(([system, cardId, stateId, sourceId]) => {
+    const card = byId(cardId);
+    const rows = streams.filter(row => row.system === system);
+    card.classList.remove("good", "warn", "retired");
+
+    if (!rows.length) {
+      byId(stateId).textContent = "No data";
+      byId(sourceId).textContent = "No retained records in the ledger.";
+      card.classList.add("retired");
+      return;
+    }
+
+    const live = rows.filter(row => row.state !== "retired");
+    const retired = rows.filter(row => row.state === "retired");
+    const total = rows.reduce((sum, row) => sum + Number(row.count || 0), 0);
+    const newest = live.map(row => row.latest).filter(Boolean).sort().at(-1);
+    const newestAge = newest ? (Date.now() - Date.parse(newest)) / 3_600_000 : null;
+
+    // A fully retired card still names the age of its last real write.
+    const newestRetired = retired.map(row => row.latest).filter(Boolean).sort().at(-1);
+    const shownAge = newestAge === null && newestRetired
+      ? (Date.now() - Date.parse(newestRetired)) / 3_600_000
+      : newestAge;
+
+    const state = !live.length ? "retired" : live.some(row => row.state === "stale") ? "stale" : "fresh";
+    const retiredAge = retired
+      .map(row => Number(row.age_hours))
+      .filter(value => Number.isFinite(value))
+      .sort((a, b) => a - b)[0];
+
+    byId(stateId).textContent = stateWord[state];
+    byId(sourceId).textContent =
+      `${total.toLocaleString()} retained records · last write ${fmtAge(shownAge)}` +
+      (retired.length
+        ? ` · retired: ${retired.map(row => row.stream).join(", ")}` +
+          (newestAge !== null ? ` (feed stopped ${fmtAge(retiredAge)})` : "")
+        : "");
+
+    card.classList.add(state === "fresh" ? "good" : state === "stale" ? "warn" : "retired");
+  });
+}
+
 function headers() {
   const token = localStorage.getItem(tokenKey);
   return token ? {Authorization: `Bearer ${token}`} : {};
@@ -190,22 +266,60 @@ function mechanismList(value) {
   if (Array.isArray(value)) return value;
   return Object.entries(value || {}).map(([mechanism_id, detail]) => ({mechanism_id, ...detail}));
 }
-function sourceSummary(system) {
-  const rows = array(historyData.sources).filter(row => row.system === system);
-  if (!rows.length) return "No retained evidence yet.";
-  const total = rows.reduce((sum,row) => sum + number(row.count), 0);
-  const latest = rows.map(row => row.latest).filter(Boolean).sort().at(-1);
-  return `${total.toLocaleString()} retained records · last intake ${fmtDate(latest)}`;
-}
 function renderPerformance(days) {
   const row = array(historyData.performance).find(item => number(item.days) === number(days)) || {};
   const hits = number(row.hits), misses = number(row.misses), resolved = hits + misses;
-  const rate = resolved ? hits / resolved : 0;
   byId("historyResolved").textContent = resolved.toLocaleString();
   byId("historyHits").textContent = hits.toLocaleString();
   byId("historyMisses").textContent = misses.toLocaleString();
-  byId("historyRate").textContent = resolved ? `${(rate * 100).toFixed(1)}%` : "Pending";
-  byId("historyRateBar").style.width = `${Math.round(rate * 100)}%`;
+  byId("historyOpen").textContent = count(historyData.open_trials);
+}
+
+const MECHANISM_LABELS = {
+  "weather.severe_storm_to_flood.v1": "Severe storm to flood",
+  "weather.cyclone_to_flood.v1": "Cyclone to flood",
+  "weather.atmospheric_river_to_flood.v1": "Atmospheric river to flood",
+  "geophysical.earthquake_to_landslide.v1": "Earthquake to landslide"
+};
+const pct = value => value === null || value === undefined || !Number.isFinite(Number(value))
+  ? "—"
+  : `${(Number(value) * 100).toFixed(1)}%`;
+
+// Every hit rate is printed beside its chance rate. Never one without the other.
+function renderMechanisms(skill) {
+  const rows = array(skill.mechanisms);
+
+  byId("mechanisms").innerHTML = rows.length ? rows.map(m => `
+    <div class="private-mechanism">
+      <strong>${escapeHtml(MECHANISM_LABELS[m.mechanism_id] || fmtName(m.mechanism_id))}</strong>
+      <div class="private-meta">${pct(m.hit_rate)} hit rate · ${pct(m.chance_rate)} by chance · ${count(m.cases)} cases</div>
+      <div class="private-meta">${escapeHtml(m.note || "")}</div>
+    </div>`).join("") : '<div class="private-meta">No mechanism has been scored yet.</div>';
+
+  const measured = skill.data_as_of
+    ? `Skill measured on outcomes to ${fmtDate(skill.data_as_of)}. `
+    : "";
+  byId("mechanismNote").textContent = measured + (skill.method || "");
+}
+
+function renderForecasts(current) {
+  const rows = array(current.forecasts);
+  const withdrawal = current.forecast_withdrawal || {};
+
+  if (rows.length) {
+    byId("next").innerHTML = rows.map(f => `
+      <li>
+        <strong>${escapeHtml(f.statement)}</strong>
+        <div class="private-meta">
+          ${pct(f.confidence)} stated confidence · ${pct(f.chance_rate)} by chance
+          · window closes ${fmtDate(f.window_end)} · data to ${fmtDate(f.data_as_of)}
+        </div>
+      </li>`).join("");
+  } else {
+    byId("next").innerHTML = `<li>No forecast is published today. No mechanism has beaten its chance rate with a live trial open, so Prometheus states no expectation rather than an unearned one.</li>`;
+  }
+
+  byId("forecastNote").textContent = withdrawal.note || "";
 }
 function historyTable(rows, columns, empty) {
   if (!rows.length) return `<div class="private-empty">${escapeHtml(empty)}</div>`;
@@ -213,9 +327,7 @@ function historyTable(rows, columns, empty) {
 }
 function renderHistory(history) {
   historyData = history || {};
-  byId("earthnetSource").textContent = sourceSummary("earthnet");
-  byId("atlasSource").textContent = sourceSummary("atlas");
-  byId("arcusSource").textContent = sourceSummary("arcus");
+  renderStreams(historyData);
   renderPerformance(7);
   byId("recentWatches").innerHTML = historyTable(array(historyData.watches), [
     {key:"title",label:"Signal",render:(v,r)=>`<strong>${escapeHtml(v)}</strong><div class="private-meta">${escapeHtml(fmtName(r.system))} · ${escapeHtml(fmtName(r.domain))}</div>`},
@@ -229,8 +341,14 @@ function renderHistory(history) {
   ], "No resolved trials in the retained history yet.");
   byId("intakeHistory").innerHTML = historyTable(array(historyData.intakes), [
     {key:"completed_at",label:"Completed",render:v=>escapeHtml(fmtDate(v))},
-    {key:"status",label:"Status",render:v=>`<span class="private-status">${escapeHtml(fmtName(v))}</span>`},
-    {key:"counts",label:"Change",render:v=>escapeHtml(typeof v === "string" ? v : Object.entries(v || {}).map(([k,n])=>`${fmtName(k)}: ${n}`).join(" · ") || "No counts published")}
+    {key:"status",label:"Status",render:(v,r)=>{
+      const faults = r.errors || {};
+      const reason = faults.abandoned || faults.fatal ||
+        Object.entries(faults).slice(0, 2).map(([key, text]) => `${fmtName(key)}: ${text}`).join(" · ");
+      return `<span class="private-state ${v === "ok" ? "fresh" : v === "degraded" ? "stale" : "retired"}">${escapeHtml(fmtName(v))}</span>` +
+        (reason ? `<div class="private-meta">${escapeHtml(String(reason).slice(0, 200))}</div>` : "");
+    }},
+    {key:"counts",label:"Change",render:v=>escapeHtml(typeof v === "string" ? v : Object.entries(v || {}).map(([k,n])=>`${fmtName(k)}: ${n.received ?? n}`).join(" · ") || "No items read")}
   ], "No intake history retained yet.");
 }
 function render(payload) {
@@ -243,24 +361,26 @@ function render(payload) {
   const solarIono = states["solar-ionosphere-learning"] || {};
   renderHistory(payload.history || {});
 
-  byId("events").textContent = rel.earthnet_events_examined ?? "—";
-  byId("newTrials").textContent = rel.new_trials ?? "—";
-  byId("resolved").textContent = rel.resolved_this_run ?? "—";
-  byId("causalCount").textContent = current.causal_candidate_count ?? array(causal.assessments).length;
+  byId("events").textContent = count(rel.earthnet_events_examined);
+  byId("newTrials").textContent = count(rel.new_trials);
+  byId("resolved").textContent = count(rel.resolved_this_run);
+  byId("causalCount").textContent = current.causal_candidate_count == null
+    ? count(array(causal.assessments).length || null)
+    : count(current.causal_candidate_count);
 
   list("watching", array(current.what_im_watching), "No watch items currently published.");
-  list("next", array(current.what_i_think_may_happen_next), "No calibrated next-state hypotheses currently published.");
+  renderForecasts(current);
   list("assessments", array(causal.assessments), "No causal assessments currently published.");
+  renderMechanisms(states["relationship-skill"] || {});
 
-  const mechanisms = mechanismList(rel.mechanisms);
-  byId("mechanisms").innerHTML = mechanisms.length ? mechanisms.map(m => `
-    <div class="private-mechanism">
-      <strong>${escapeHtml(m.mechanism_id || m.id || "mechanism")}</strong>
-      <div class="private-meta">${number(m.open)} open · ${number(m.hits)} hits · ${number(m.misses)} misses · ${m.hit_rate == null ? "rate pending" : (number(m.hit_rate) * 100).toFixed(1) + "% hit rate"}</div>
-    </div>`).join("") : '<div class="private-meta">No mechanisms currently published.</div>';
-
-  byId("solar").textContent = `${number(solar.samples)} samples · ${number(solar.trials)} trials · ${number(solarIono.ionosphere_snapshots)} ionosphere snapshots · ${number(solarIono.responses_recorded_now)} responses recorded now`;
-  byId("ionosphere").textContent = `${number(iono.feature_count)} observed features · quality flags: ${JSON.stringify(iono.quality_flag_counts || {})}`;
+  const solarTrials = solar.trials && typeof solar.trials === "object"
+    ? solar.trials.total
+    : solar.trials;
+  byId("solar").textContent = `${count(solar.samples)} samples · ${count(solarTrials)} trials · ${count(solarIono.ionosphere_snapshots)} ionosphere snapshots · ${count(solarIono.responses_recorded_now)} responses recorded now`;
+  byId("ionosphere").textContent = `${count(iono.feature_count)} observed features · quality flags: ${JSON.stringify(iono.quality_flag_counts || {})}`;
+  byId("metricsNote").textContent = rel.generated_at
+    ? `Counts above are from the cycle at ${fmtDate(rel.generated_at)}. The page request itself was at ${fmtDate(payload.generated_at)}; those are different clocks.`
+    : `The page request was at ${fmtDate(payload.generated_at)}.`;
   byId("updated").textContent = `Updated ${new Date(payload.generated_at).toLocaleString()}`;
   byId("live").textContent = "Live";
   byId("login").classList.add("private-hidden");

@@ -1,27 +1,10 @@
 {
-  "schema": "pythology.prometheus-public-research-state.v0.1",
-  "generated_at": "2026-09-20T04:34:55+00:00",
-  "source_cycle": "prometheus-mdra-research-cycle.v0.1",
-  "evidence_considered": 5085,
-  "domains_discovered": 5,
-  "relationships_retained": 35,
-  "mediator_chains": 1,
-  "lifecycle_changes": 2,
-  "lifecycle_counts": {
-    "candidate": 26,
-    "observed": 7,
-    "replicated": 0,
-    "predictive_shadow": 2
-  },
-  "specialist_programmes": {
-    "nz_seismic": true,
-    "volcano_pulse": true,
-    "solar_ionosphere": "collecting_response_vectors"
-  },
-  "public_boundary": {
-    "raw_relationship_identities_published": false,
-    "automatic_operational_promotion": false,
-    "causal_claims": false,
-    "note": "This public projection exposes aggregate research state only. Individual cross-domain relationship hypotheses remain private while they accumulate prospective evidence and controls."
-  }
+  "schema": "pythology.prometheus-public-research-state.v0.2",
+  "status": "withdrawn",
+  "generated_at": "2026-12-12T07:33:22+00:00",
+  "withdrawn_at": "2026-12-12T07:33:22+00:00",
+  "data_as_of": null,
+  "last_published_data": "2026-09-20T04:34:55+00:00",
+  "reason": "The pipeline that produced these figures stopped on 2026-09-20. The file was 83 days old when it was withdrawn. Its figures are no longer published, because they cannot be shown as current.",
+  "note": "Prometheus publishes no public research statistics at present. Current, dated evidence counts and scored forecasts are on the private dashboard."
 }

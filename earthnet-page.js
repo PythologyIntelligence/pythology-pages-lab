@@ -170,6 +170,30 @@
     if (results[1].status === 'fulfilled') renderNz(results[1].value);
     if (results[2].status === 'fulfilled') renderVolcano(results[2].value);
     if (results[3].status === 'fulfilled') renderPrometheus(results[3].value);
+
+    stampDataDate(results);
+  }
+
+  // Every figure on this page belongs to a dated file. Say the date, so an old
+  // figure cannot read as live.
+  function stampDataDate(results) {
+    const stamps = results
+      .map((result) => result.status === 'fulfilled' && result.value
+        ? (result.value.generated_at || result.value.generated ||
+           result.value.cycle_completed_at || result.value.generated_at_utc)
+        : null)
+      .filter(Boolean)
+      .sort();
+
+    if (!stamps.length || document.getElementById('earthnet-data-date')) return;
+
+    const line = document.createElement('p');
+    line.id = 'earthnet-data-date';
+    line.textContent = `Data on this page is as of ${nzDate(stamps[stamps.length - 1])} and is not live.`;
+    line.style.cssText = 'max-width:1180px;margin:16px auto 0;padding:0 20px;font:600 13px/1.5 Inter,system-ui,sans-serif;color:#ffb27a';
+
+    const host = document.querySelector('main') || document.body;
+    host.prepend(line);
   }
 
   if (!document.getElementById('earthnet-owned-nz-art')) {
