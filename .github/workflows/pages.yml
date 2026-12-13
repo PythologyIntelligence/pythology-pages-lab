@@ -1,3 +1,585 @@
 name: Deploy Pythology Pages Lab
 
-PLACEHOLDER
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/system-health.json'
+      - 'data/yggdrasil_activity.json'
+  workflow_run:
+    workflows: ["Pythology system health"]
+    types: [completed]
+  workflow_dispatch:
+  # Refresh the public EarthNet/ARCUS/Nemesis snapshots hourly on Pages.
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  actions: read
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      # Recover the complete EarthNet Vite runtime from the newest unexpired
+      # artifact produced by a successful Pages deployment. This avoids pinning
+      # recovery to an artifact that GitHub will eventually expire.
+      - name: Download latest successful EarthNet seed
+        id: earthnet_seed
+        continue-on-error: true
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p .earthnet-seed
+
+          api="https://api.github.com/repos/PythologyIntelligence/pythology-pages-lab"
+          curl --fail --silent --show-error --location \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "$api/actions/workflows/pages.yml/runs?branch=main&status=success&per_page=20" \
+            -o "$RUNNER_TEMP/pages-runs.json"
+
+          mapfile -t run_ids < <(RUNS_FILE="$RUNNER_TEMP/pages-runs.json" python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          payload = json.loads(Path(os.environ['RUNS_FILE']).read_text())
+          for run in payload.get('workflow_runs', []):
+              print(run['id'])
+          PY
+          )
+
+          for run_id in "${run_ids[@]}"; do
+            curl --fail --silent --show-error --location \
+              -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "$api/actions/runs/$run_id/artifacts?name=github-pages&per_page=10" \
+              -o "$RUNNER_TEMP/pages-artifacts.json"
+            artifact_id="$(ARTIFACTS_FILE="$RUNNER_TEMP/pages-artifacts.json" python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          payload = json.loads(Path(os.environ['ARTIFACTS_FILE']).read_text())
+          for artifact in payload.get('artifacts', []):
+              if artifact.get('name') == 'github-pages' and not artifact.get('expired', False):
+                  print(artifact['id'])
+                  break
+          PY
+            )"
+
+            if [[ -n "$artifact_id" ]]; then
+              curl --fail --silent --show-error --location \
+                -H "Authorization: Bearer $GH_TOKEN" \
+                -H "Accept: application/vnd.github+json" \
+                "$api/actions/artifacts/$artifact_id/zip" \
+                -o .earthnet-seed/github-pages.zip
+              unzip -q .earthnet-seed/github-pages.zip -d .earthnet-seed
+              rm .earthnet-seed/github-pages.zip
+              echo "Recovered EarthNet seed from successful Pages run $run_id (artifact $artifact_id)."
+              exit 0
+            fi
+          done
+
+          echo "::warning::No unexpired successful Pages artifact is available; live mirror must supply the runtime."
+          exit 0
+
+      - name: Extract EarthNet seed
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .earthnet-seed/site
+          if [[ -f .earthnet-seed/artifact.tar ]]; then
+            tar -xf .earthnet-seed/artifact.tar -C .earthnet-seed/site
+            echo "Known-good EarthNet seed extracted."
+          else
+            echo "::warning::Known-good EarthNet seed unavailable; live mirror must supply the runtime."
+          fi
+
+      - name: Build complete public site
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash scripts/build-lab.sh
+          echo "Complete Pythology Pages build succeeded."
+
+      - name: Validate complete human-facing site before deployment
+        shell: bash
+        run: |
+          set -euo pipefail
+          for required in             index.html             chathams.html             enviroarc.html             mdra.html                         prometheus-research.html             prometheus-biology.html             environmental.html             biological.html             physical-systems.html             domain-pages.css             prometheus-first.css             causal-intelligence.html             research.html             core-technology.html             where-it-fits.html             future.html             current-research.html             computational-biology-lab.html             about.html             site.js             editorial-2026.css             prometheus-stats.js             png_images/about_me.png; do
+            [[ -s "_site/$required" ]] || {
+              echo "Refusing to deploy incomplete Pages artifact: $required missing" >&2
+              exit 1
+            }
+          done
+
+      - name: Remove former-host HUD and surface live EarthNet
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          import os
+          import re
+
+          version = os.environ.get('GITHUB_SHA', 'earthnet')[:12]
+          live = 'https://earthnet.pythology.co.nz/'
+
+          # The rescued site was mirrored from Netlify and still carried its
+          # injected HUD script. GitHub Pages must not advertise the old host.
+          for page in Path('_site').rglob('*.html'):
+              try:
+                  text = page.read_text(encoding='utf-8')
+              except UnicodeDecodeError:
+                  continue
+              text = re.sub(
+                  r'\s*<script[^>]+(?:\.netlify/scripts/hud|netlify-site-id)[^>]*></script>\s*',
+                  '\n', text, flags=re.IGNORECASE,
+              )
+              page.write_text(text, encoding='utf-8')
+
+          home = Path('_site/index.html')
+          if not home.exists():
+              raise SystemExit('Homepage missing from Pages build')
+          text = home.read_text(encoding='utf-8')
+
+          # Handle both quote styles because wget can rewrite the mirrored HTML.
+          text = text.replace(
+              "<a class='btn btn-primary' href='research.html'>Explore research</a>",
+              f"<a class='btn btn-primary' href='{live}'>LIVE EARTHNET</a>",
+          ).replace(
+              '<a class="btn btn-primary" href="research.html">Explore research</a>',
+              f'<a class="btn btn-primary" href="{live}">LIVE EARTHNET</a>',
+          )
+          text = text.replace(
+              "<a class='btn' href='earthnet-platform.html'>Explore EarthNet</a>",
+              f"<a class='btn' href='{live}'>Open Live EarthNet</a>",
+          ).replace(
+              '<a class="btn" href="earthnet-platform.html">Explore EarthNet</a>',
+              f'<a class="btn" href="{live}">Open Live EarthNet</a>',
+          )
+          # Keep the primary navigation useful even when the mirrored homepage
+          # no longer contains the exact hero/card markup expected above.
+          text = text.replace(
+              "<a class='nav-link' href='earthnet-platform.html'>EarthNet</a>",
+              f"<a class='nav-link' href='{live}'>EarthNet Live</a>",
+          ).replace(
+              '<a class="nav-link" href="earthnet-platform.html">EarthNet</a>',
+              f'<a class="nav-link" href="{live}">EarthNet Live</a>',
+          )
+          text = text.replace(
+              "class='domain-card' href='/earthnet-platform'",
+              f"class='domain-card' href='{live}'",
+          ).replace(
+              'class="domain-card" href="/earthnet-platform"',
+              f'class="domain-card" href="{live}"',
+          )
+          text = text.replace('Explore EarthNet →', 'Open Live EarthNet →')
+          # Self-mirroring can preserve a previous deployment SHA. Normalise any
+          # existing live link to this deployment rather than multiplying variants.
+          text = re.sub(r'earthnet-global/\?v=[A-Za-z0-9._-]+', live, text)
+          text = text.replace('earthnet-global/', live)
+          home.write_text(text, encoding='utf-8')
+
+          direct_links = text.count(live)
+          if direct_links < 1:
+              # Discoverability is presentation, not runtime integrity. Do not
+              # freeze the whole site if upstream homepage markup changes.
+              print('::warning::Homepage currently has no direct live EarthNet link; deployment will continue.')
+          elif direct_links < 2:
+              print('::warning::Homepage has only one direct live EarthNet link; deployment will continue.')
+          if 'LIVE EARTHNET' not in text and 'Open Live EarthNet' not in text and 'EarthNet Live' not in text:
+              print('::warning::Live EarthNet promotion wording was not fully applied; deployment will continue.')
+          print(f'Homepage EarthNet promotion check: {direct_links} direct link(s) to {live}.')
+          PY
+          rm -rf _site/.netlify
+
+      - name: Build deterministic EarthNet Pages bundle
+        shell: bash
+        run: |
+          set -euo pipefail
+          ROOT="_site/earthnet-global"
+          ASSETS="$ROOT/assets"
+          SEED=".earthnet-seed/site/earthnet-global"
+          mkdir -p "$ASSETS" _site/data
+
+          # If a canonical bundle is later committed to the Pages repo, it wins.
+          if [[ -d earthnet-global ]]; then
+            rm -rf "$ROOT"
+            cp -a earthnet-global "$ROOT"
+            ASSETS="$ROOT/assets"
+            mkdir -p "$ASSETS"
+            echo "Staged canonical EarthNet bundle from repository."
+          fi
+
+          # wget may save cache-busted assets under filenames containing query
+          # strings. Collapse any recovered Vite runtime back to clean names.
+          JS_CANDIDATE="$(find "$ASSETS" -maxdepth 1 -type f -name 'index-*.js*' -print | sort | head -n 1 || true)"
+          CSS_CANDIDATE="$(find "$ASSETS" -maxdepth 1 -type f -name 'index-*.css*' -print | sort | head -n 1 || true)"
+
+          if [[ -z "$JS_CANDIDATE" && -d "$SEED/assets" ]]; then
+            JS_CANDIDATE="$(find "$SEED/assets" -maxdepth 1 -type f -name 'index-*.js' -print | head -n 1 || true)"
+            echo "Recovered EarthNet JS from known-good Pages seed."
+          fi
+          if [[ -z "$CSS_CANDIDATE" && -d "$SEED/assets" ]]; then
+            CSS_CANDIDATE="$(find "$SEED/assets" -maxdepth 1 -type f -name 'index-*.css' -print | head -n 1 || true)"
+            echo "Recovered EarthNet CSS from known-good Pages seed."
+          fi
+          if [[ -z "$JS_CANDIDATE" || -z "$CSS_CANDIDATE" ]]; then
+            echo "EarthNet runtime assets could not be recovered." >&2
+            exit 1
+          fi
+
+          JS_BASE="$(basename "$JS_CANDIDATE" | sed -E 's/^(index-[A-Za-z0-9_-]+\.js).*/\1/')"
+          CSS_BASE="$(basename "$CSS_CANDIDATE" | sed -E 's/^(index-[A-Za-z0-9_-]+\.css).*/\1/')"
+          [[ "$JS_BASE" == *.js ]] || { echo "Invalid EarthNet JS filename: $JS_BASE" >&2; exit 1; }
+          [[ "$CSS_BASE" == *.css ]] || { echo "Invalid EarthNet CSS filename: $CSS_BASE" >&2; exit 1; }
+
+          if [[ "$JS_CANDIDATE" != "$ASSETS/$JS_BASE" ]]; then
+            cp "$JS_CANDIDATE" "$ASSETS/$JS_BASE"
+          fi
+          if [[ "$CSS_CANDIDATE" != "$ASSETS/$CSS_BASE" ]]; then
+            cp "$CSS_CANDIDATE" "$ASSETS/$CSS_BASE"
+          fi
+
+          # Recursive self-mirroring can leave query-string filenames behind.
+          # Leave them unused rather than risk deleting the canonical JS/CSS;
+          # the deterministic index below references only the clean filenames.
+          true
+
+          declare -A EARTH_TEXTURES=(
+            [earth_atmos_2048.jpg]="https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_atmos_2048.jpg"
+            [earth_normal_2048.jpg]="https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_normal_2048.jpg"
+            [earth_specular_2048.jpg]="https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_specular_2048.jpg"
+            [earth_clouds_1024.png]="https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_clouds_1024.png"
+          )
+          for file in "${!EARTH_TEXTURES[@]}"; do
+            if [[ ! -s "$ROOT/$file" ]]; then
+              curl --fail --silent --show-error --location --retry 3 --connect-timeout 10 --max-time 30 \
+                "${EARTH_TEXTURES[$file]}" -o "$ROOT/$file"
+              echo "Restored EarthNet texture: $file"
+            fi
+          done
+
+          # Normalise only runtime string literals. Never rewrite full https URLs
+          # in index.html again; the index is regenerated deterministically below.
+          JS_PATH="$ASSETS/$JS_BASE" python3 - <<'PY'
+          from pathlib import Path
+          import os
+          import re
+
+          path = Path(os.environ['JS_PATH'])
+          text = path.read_text(encoding='utf-8')
+          quote = r'([\"\'`])'
+          text = re.sub(quote + r'\.{4,}/earthnet-global/', r'\1../earthnet-global/', text)
+          text = re.sub(quote + r'\.{4,}/data/', r'\1../data/', text)
+          text = re.sub(quote + r'/earthnet-global/', r'\1../earthnet-global/', text)
+          text = re.sub(quote + r'/data/', r'\1../data/', text)
+          path.write_text(text, encoding='utf-8')
+
+          if '../data/earthnet_latest.json' not in text:
+              raise SystemExit('EarthNet JS is not wired to the Pages event snapshot')
+          if '../earthnet-global/' not in text:
+              raise SystemExit('EarthNet JS is not wired to local globe textures')
+          PY
+
+          VERSION="${GITHUB_SHA:0:12}"
+          cat > "$ROOT/index.html" <<EOF
+          <!doctype html>
+          <html lang="en">
+            <head>
+              <meta charset="UTF-8" />
+              <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+              <title>EarthNet Global Operations</title>
+              <script type="module" crossorigin src="assets/$JS_BASE?v=$VERSION"></script>
+              <link rel="stylesheet" crossorigin href="assets/$CSS_BASE?v=$VERSION">
+            </head>
+            <body>
+              <div id="root"></div>
+            </body>
+          </html>
+          EOF
+
+          for file in earthnet_latest.json earthnet_status.json earthnet_prometheus.json; do
+            if [[ -f "data/$file" ]]; then
+              cp "data/$file" "_site/data/$file"
+            fi
+          done
+
+          JS_BASE="$JS_BASE" CSS_BASE="$CSS_BASE" VERSION="$VERSION" python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          root = Path('_site/earthnet-global')
+          js = root / 'assets' / os.environ['JS_BASE']
+          css = root / 'assets' / os.environ['CSS_BASE']
+          index = (root / 'index.html').read_text(encoding='utf-8')
+          latest = json.loads(Path('_site/data/earthnet_latest.json').read_text(encoding='utf-8'))
+          status = json.loads(Path('_site/data/earthnet_status.json').read_text(encoding='utf-8'))
+
+          required = [
+              js, css,
+              root / 'earth_atmos_2048.jpg',
+              root / 'earth_normal_2048.jpg',
+              root / 'earth_specular_2048.jpg',
+              root / 'earth_clouds_1024.png',
+          ]
+          missing = [str(p) for p in required if not p.exists() or p.stat().st_size == 0]
+          if missing:
+              raise SystemExit('EarthNet first-visit bundle incomplete: ' + ', '.join(missing))
+          if not isinstance(latest, list) or not latest:
+              raise SystemExit('EarthNet event snapshot is empty')
+          if not isinstance(status, dict):
+              raise SystemExit('EarthNet status snapshot invalid')
+          if 'https://pythology.co.nz../' in index or '.netlify/' in index:
+              raise SystemExit('EarthNet index contains a malformed/legacy host reference')
+          expected_js = f'assets/{os.environ["JS_BASE"]}?v={os.environ["VERSION"]}'
+          if expected_js not in index:
+              raise SystemExit('EarthNet deterministic JS entrypoint missing')
+          print(f'EarthNet first-visit bundle validated: {len(latest)} events; JS={os.environ["JS_BASE"]}; CSS={os.environ["CSS_BASE"]}.')
+          PY
+
+      - name: Stage EarthNet map controls in primary artifact
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ -s earthnet-map-controls.js ]] || { echo 'earthnet-map-controls.js missing' >&2; exit 1; }
+          [[ -s _site/earthnet-global/index.html ]] || { echo 'EarthNet index missing' >&2; exit 1; }
+          cp earthnet-map-controls.js _site/earthnet-global/earthnet-map-controls.js
+          VERSION="${GITHUB_SHA:0:12}" python3 - <<'PY'
+          from pathlib import Path
+          import os
+          import re
+
+          path = Path('_site/earthnet-global/index.html')
+          text = path.read_text(encoding='utf-8')
+          text = re.sub(
+              r'\s*<script defer src="earthnet-map-controls\.js(?:\?v=[^"]*)?"></script>\s*',
+              '\n',
+              text,
+          )
+          tag = f'  <script defer src="earthnet-map-controls.js?v={os.environ["VERSION"]}"></script>\n'
+          if '</body>' not in text:
+              raise SystemExit('EarthNet index has no closing body tag')
+          path.write_text(text.replace('</body>', tag + '</body>'), encoding='utf-8')
+          PY
+          grep -Fq 'earthnet-map-controls.js?v=' _site/earthnet-global/index.html || {
+            echo 'EarthNet control overlay validation failed.' >&2
+            exit 1
+          }
+
+      - name: Stage unified EnviroArc EarthNet 2.0 on GitHub Pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Public and sanitized read-only JSON only. No private API keys.
+          node --check scripts/build-enviroarc-pages.mjs
+          node --check scripts/export-nemesis-vps.mjs
+          node scripts/build-enviroarc-pages.mjs
+          test -s _site/EarthNet.html
+          test -s _site/earthnet2/index.html
+          test -s _site/earthnet2/media/feed/feed.json
+          test -s _site/earthnet2/data/enviroarc/arcus.json
+          test -s _site/earthnet2/data/enviroarc/nemesis.json
+          # Verify the original EarthNet and homepage coexist with the new UI.
+          test -s _site/earthnet-global-legacy/index.html
+          test -s _site/index.html
+          echo "Unified EnviroArc Pages bundle validated."
+
+      # Build a self-hosted public 3D runtime from the pinned upstream npm
+      # release; the Pythology OpenGlobus source fork is not a dependency.
+      # No write to the GitHub repository or any VPS service.
+      - name: Stage EarthNet Incident 3D with pinned OpenGlobus
+        shell: bash
+        run: |
+          set -euo pipefail
+          VENDOR="$RUNNER_TEMP/earthnet3d-npm"
+          mkdir -p "$VENDOR" _site/earthnet2/vendor/openglobus
+          npm install --prefix "$VENDOR" --no-save --ignore-scripts --no-audit --no-fund '@openglobus/og@0.28.7'
+          SRC="$VENDOR/node_modules/@openglobus/og"
+          node -e 'const p=require(process.argv[1]);if(p.version!=="0.28.7"||p.license!=="MIT")process.exit(1)' "$SRC/package.json"
+          for f in og.es.js og.css; do
+            [[ -s "$SRC/lib/$f" ]] || { echo "Missing OpenGlobus $f" >&2; exit 1; }
+          done
+          [[ -s "$SRC/LICENSE.md" ]] || { echo 'Missing OpenGlobus licence' >&2; exit 1; }
+          cp -a "$SRC/lib/." _site/earthnet2/vendor/openglobus/
+          cp "$SRC/LICENSE.md" _site/earthnet2/vendor/openglobus/LICENSE.md
+          echo '{"name":"@openglobus/og","version":"0.28.7","source":"npm","licence":"MIT","forkRequired":false}' > _site/earthnet2/vendor/openglobus/PROVENANCE.json
+          for f in index.html main.js incident-data.js storm-footprint.js style.css; do
+            [[ -s "_site/earthnet2/incident3d/$f" ]] || {
+              echo "Missing EarthNet Incident 3D $f" >&2; exit 1;
+            }
+          done
+          node --check _site/earthnet2/incident3d/main.js
+          node --check _site/earthnet2/incident3d/incident-data.js
+          node --check _site/earthnet2/incident3d/storm-footprint.js
+          grep -Fq '../media/feed/feed.json' _site/earthnet2/incident3d/main.js
+          grep -Fq '../vendor/openglobus/og.es.js' _site/earthnet2/incident3d/main.js
+          echo "EarthNet Incident 3D staged at /earthnet2/incident3d/ (Pages prefix may apply)."
+
+      - name: Stage current safe System Control snapshots
+        shell: bash
+        run: |
+          mkdir -p _site/data _site/monitor
+          if [[ -d monitor ]]; then
+            cp -a monitor/. _site/monitor/
+          fi
+          for file in system-health.json yggdrasil_activity.json; do
+            if [[ -f "data/$file" ]]; then
+              cp "data/$file" "_site/data/$file"
+            fi
+          done
+          python3 - <<'PY'
+          from pathlib import Path
+          page = Path('_site/monitor/yggdrasil.html')
+          if page.exists():
+              text = page.read_text(encoding='utf-8')
+              tag = '<script defer src="yggdrasil-enhance.js"></script>'
+              if tag not in text:
+                  text = text.replace('</body>', f'  {tag}\n</body>')
+              page.write_text(text, encoding='utf-8')
+          PY
+
+      - name: Stage private Prometheus control centre
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s prometheus-private.html
+          cp prometheus-private.html _site/prometheus-private.html
+          grep -q 'prometheus-data.pythology.co.nz' _site/prometheus-private.html
+          grep -q 'noindex,nofollow,noarchive' _site/prometheus-private.html
+          echo "Private Prometheus control centre staged."
+
+      # Run the existing original-site build and scientific safety checks first.
+      # Only the Pages artifact receives the pinned redesign; main HTML stays intact.
+      - name: Checkout reviewed site design for artifact-only overlay
+        uses: actions/checkout@v4
+        with:
+          ref: 9effcc9fdf2167faf483597d7b6d70d4f9d07893
+          path: .site-redesign
+          persist-credentials: false
+
+      - name: Overlay public redesign; preserve the detailed legacy research views
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 .site-redesign/scripts/apply-redesign.py _site .site-redesign
+          node --check .site-redesign/assets/site.js
+          node --check .site-redesign/assets/live-evidence.js
+          test -s _site/assets/illustrations/home_page.jpeg
+          test -s _site/forecast-ledger.html
+
+      - name: Validate and stage search and LinkedIn discovery metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/test-site-discovery.py
+          python3 scripts/test-website-audit.py
+          python3 scripts/build-site-discovery.py _site
+          test -s _site/robots.txt
+          test -s _site/sitemap.xml
+          test -s _site/favicon.ico
+          grep -Fq 'property="og:image"' _site/index.html
+          grep -Fq 'rel="canonical"' _site/about.html
+          echo 'Public discovery and LinkedIn card metadata staged.'
+
+      - name: Publish clean public URLs
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/build-clean-urls.py _site
+          for slug in enviroarc subterranean weather-lab prometheus-research chathams core-technology current-research where-it-fits about; do
+            [[ -s "_site/$slug/index.html" ]] || { echo "Missing clean public route: $slug" >&2; exit 1; }
+          done
+          grep -Fq '<base href="../">' _site/subterranean/index.html
+          grep -Fq 'href="subterranean/"' _site/enviroarc.html
+          grep -Fq 'href="weather-lab/"' _site/enviroarc.html
+          # Prometheus has one canonical address. Remove the old redirect stub,
+          # its clean alias and the mirrored research copies so the same page
+          # cannot be reached three different ways.
+          rm -f _site/prometheus.html
+          rm -rf _site/prometheus _site/archive-research
+          for gone in _site/prometheus.html _site/prometheus _site/archive-research; do
+            [[ ! -e "$gone" ]] || { echo "Duplicate public route still present: $gone" >&2; exit 1; }
+          done
+          [[ -s _site/prometheus-research/index.html ]] || { echo 'Canonical Prometheus route missing' >&2; exit 1; }
+          echo 'Clean public addresses staged; Prometheus published once; legacy .html documents preserved.'
+
+      - name: Check new phone tablet desktop layouts and actual menu click-throughs
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/pythology-browser-qa" --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.56.1
+          PYTHOLOGY_PLAYWRIGHT_PATH="$RUNNER_TEMP/pythology-browser-qa/node_modules/playwright-core" \
+            node .site-redesign/scripts/test-redesign-responsive.mjs _site "$RUNNER_TEMP/pythology-responsive"
+          echo 'Chromium phone/tablet/desktop navigation, artwork and dated evidence checks passed.'
+
+      - name: Save review screenshots of phone tablet desktop layouts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pythology-cross-device-review
+          path: ${{ runner.temp }}/pythology-responsive
+          if-no-files-found: ignore
+          retention-days: 3
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Wait for Pages artifact to appear in GitHub Actions API
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 18); do
+            count=$(curl --fail --silent --show-error --location \
+              -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?per_page=100" \
+              | python3 -c "import json,sys; print(sum(x.get('name') == 'github-pages' for x in json.load(sys.stdin).get('artifacts', [])))")
+            echo "Pages artifact index attempt $i: $count matching artifacts"
+            if [[ "$count" == "1" ]]; then
+              sleep 10
+              break
+            fi
+            if [[ "$count" -gt 1 ]]; then
+              echo "More than one Pages artifact was indexed; refusing ambiguous deploy" >&2
+              exit 1
+            fi
+            if [[ "$i" == "18" ]]; then
+              echo "Pages artifact did not appear in time; keeping previous website" >&2
+              exit 1
+            fi
+            sleep 5
+          done
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
