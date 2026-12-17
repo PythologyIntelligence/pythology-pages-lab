@@ -36,6 +36,23 @@ async function readJson(url, timeoutMs = 12000) {
     'Expected a JSON object');
   return result;
 }
+const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+async function readJsonWithRetry(url, timeoutMs, attempts = 3) {
+  let lastError = null;
+  for (let attempt = 1; attempt <= attempts; attempt++) {
+    try {
+      return await readJson(url, timeoutMs);
+    } catch (err) {
+      lastError = err;
+      if (attempt < attempts) {
+        console.warn('[EnviroArc] upstream fetch attempt ' + attempt + '/' + attempts +
+          ' failed (' + err.message + '); retrying');
+        await sleep(1500 * attempt);
+      }
+    }
+  }
+  throw lastError;
+}
 async function saveJson(relative, value) {
   const where = path.join(app, relative);
   await mkdir(path.dirname(where), {recursive:true});
@@ -54,16 +71,49 @@ function secureUrl(s) {
     return u.protocol === 'https:' ? u.href.slice(0,500) : null;
   } catch { return null; }
 }
+function validEarthNetFeed(feed) {
+  return Boolean(feed && typeof feed === 'object' && !Array.isArray(feed) &&
+    Array.isArray(feed.events) && feed.events.length > 0 &&
+    feed.meta && typeof feed.meta === 'object');
+}
 async function stageFeed() {
-  const feed = await readJson(remoteEarth + '/media/feed/feed.json', 18000);
-  // This must be the actual EarthNet2 schema; never claim v3 events as v2.
-  assert(Array.isArray(feed.events) && feed.events.length > 0,
-    'No valid public EarthNet 2.0 event snapshot: refusing cutover');
-  assert(feed.meta && typeof feed.meta === 'object',
-    'EarthNet 2.0 feed metadata missing: refusing cutover');
+  let feed = null;
+  let recoveredFromSeed = false;
+  try {
+    feed = await readJsonWithRetry(remoteEarth + '/media/feed/feed.json', 18000, 3);
+    // This must be the actual EarthNet2 schema; never claim v3 events as v2.
+    assert(Array.isArray(feed.events) && feed.events.length > 0,
+      'No valid public EarthNet 2.0 event snapshot: refusing cutover');
+    assert(feed.meta && typeof feed.meta === 'object',
+      'EarthNet 2.0 feed metadata missing: refusing cutover');
+  } catch (err) {
+    // Never invent or empty the feed. Keep the last good feed staged from the
+    // last successful Pages seed; its own generatedAt keeps the STALE label.
+    const candidates = [
+      path.join(app, 'media/feed/feed.json'),
+      path.join(home, '.earthnet-seed/site/earthnet2/media/feed/feed.json')
+    ];
+    for (const candidate of candidates) {
+      try {
+        const seedFeed = JSON.parse(await readFile(candidate, 'utf8'));
+        if (validEarthNetFeed(seedFeed)) {
+          feed = seedFeed;
+          recoveredFromSeed = true;
+          break;
+        }
+      } catch { /* try the next last-good location */ }
+    }
+    if (!recoveredFromSeed) {
+      throw new Error('No valid public EarthNet 2.0 event snapshot and no last good seed feed: ' +
+        err.message);
+    }
+    console.warn('[EnviroArc] EarthNet feed unavailable after retries (' + err.message +
+      '); keeping last good seed feed generated ' + (feed.meta.generatedAt || 'at unknown time'));
+  }
   await saveJson('media/feed/feed.json',feed);
   report.earthnet = {events:feed.events.length,
-    observedAt:feed.meta.generatedAt || null};
+    observedAt:feed.meta.generatedAt || null,
+    ...(recoveredFromSeed ? {stale:true, source:'last-good-seed'} : {})};
   let detailForResearch=null;
   let upstreamResearchAvailable=false;
   for (const name of ['detail','enviroarc','solar','incident3d','fire3d']) {
