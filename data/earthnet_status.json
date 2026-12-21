@@ -1,19 +1,19 @@
 {
   "causal_assessment_count": 24,
   "causal_mechanism_pack": "heat-wildfire-infrastructure.v0.1",
-  "cycle_completed_at": "2026-12-20T20:22:06+00:00",
+  "cycle_completed_at": "2026-12-21T04:22:35+00:00",
   "cycle_scoped_source": true,
-  "cycle_started_at": "2026-12-20T20:12:02+00:00",
+  "cycle_started_at": "2026-12-21T04:12:02+00:00",
   "degraded": true,
   "engine_count": 8,
   "engine_counts": {
     "atmosphere": 0,
     "cryosphere": 6,
-    "geopolitical_conflict": 3,
+    "geopolitical_conflict": 8,
     "infrastructure_risk": 0,
     "neo": 14,
     "ocean": 10,
-    "seismic": 17,
+    "seismic": 12,
     "space_weather": 0,
     "volcanic": 12,
     "wildfire_flood_landslide": 31
@@ -40,11 +40,11 @@
       "active_eruption": 10,
       "active_severe_storm": 2,
       "active_wildfire": 24,
-      "earthquake": 17,
-      "humanitarian_crisis": 3,
+      "earthquake": 12,
+      "humanitarian_crisis": 8,
       "volcanic_alert": 2
     },
-    "generated": "2026-12-20T20:23:28+00:00",
+    "generated": "2026-12-21T04:23:56+00:00",
     "model_generated": false,
     "schema": "earthnet.event-intelligence-status.v0.1",
     "supported_event_types": [
@@ -66,37 +66,157 @@
       "volcanic_alert"
     ],
     "trend_counts": {
-      "improving": 1,
-      "new": 2,
-      "stable": 51,
-      "updated": 4
+      "new": 9,
+      "stable": 42,
+      "updated": 7
     }
   },
   "expired_quakes_hidden": 0,
   "failed_engines": {
-    "atmosphere": "Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=-40.9&longitude=174.9&hourly=temperature_2m,apparent_temperature,precipitation,wind_speed_10m,wind_gusts_10m,cape,relative_humidity_2m,surface_pressure&forecast_days=1&timezone=UTC | Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=36.8&longitude=-119.4&hourly=temperature_2m,apparent_temperature,precipitation,wind_speed_10m,wind_gusts_10m,cape,relative_humidity_2m,surface_pressu",
+    "atmosphere": "Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=36.8&longitude=-119.4&hourly=temperature_2m,apparent_temperature,precipitation,wind_speed_10m,wind_gusts_10m,cape,relative_humidity_2m,surface_pressure&forecast_days=1&timezone=UTC | Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=29.8&longitude=-95.4&hourly=temperature_2m,apparent_temperature,precipitation,wind_speed_10m,wind_gusts_10m,cape,relative_humidity_2m,surface_pressur",
     "infrastructure_risk": "Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=40.4&longitude=-3.7&hourly=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m&forecast_days=1&timezone=UTC | Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=41.9&longitude=12.5&hourly=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m&forecast_days=1&timezone=UTC | Transient provider response 429 for https://api.open-meteo.com/v1/foreca"
   },
-  "generated": "2026-12-20T20:23:18+00:00",
+  "generated": "2026-12-21T04:23:48+00:00",
   "live_data_plane": {
     "branch": "main",
-    "prepared_at": "2026-12-20T20:23:28+00:00",
+    "prepared_at": "2026-12-21T04:23:56+00:00",
     "provider": "github-repository",
     "publication_mode": "canonical_static_snapshot",
     "published": true,
-    "published_at": "2026-12-20T20:23:33+00:00",
+    "published_at": "2026-12-21T04:24:14+00:00",
     "repository": "PythologyIntelligence/pythology-pages-lab",
-    "runner_local_media_assets_stripped": 5,
+    "runner_local_media_assets_stripped": 2,
     "runner_local_satellite_assets_stripped": 0,
     "visual_asset_note": "Ephemeral runner-local image files are not published. Source/external evidence URLs already present in records are retained. A future Cloudflare-native object store can be added without changing the core evidence snapshot."
   },
   "media": {
     "autonomous": true,
-    "collected_record_count": 6,
-    "generated": "2026-12-20T20:23:28+00:00",
-    "local_image_count": 5,
-    "neo_lookup_count": 1,
-    "provider_errors": [],
+    "collected_record_count": 4,
+    "generated": "2026-12-21T04:23:56+00:00",
+    "local_image_count": 2,
+    "neo_lookup_count": 2,
+    "provider_errors": [
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "0fc0258219a760e3",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "eedc9785c546e10b",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "aac5b2d19c8cf353",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "2596c9e44b989947",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "3749af0086b3b870",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "b88c048bf1f54009",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "73f97610b6647627",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "9bcaa1d0074b1ad0",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "a8d4871a3f652058",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "7d77caa38e214db7",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "d8da5101d1636725",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "fbecbf8c3571f7a0",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "74c4fd4f2ef5b00f",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "f83c235efeb7a553",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "80c202267b9b11e4",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "129f5e1daf0d3188",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "19c1be88048f43bb",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "868de21a9626644a",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "09a79d33963b45bd",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "d80751ca91f36c47",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "cb2619ca322c51f5",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "44186db9b249d6d5",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "8528334d4290cff8",
+        "event_type": "active_wildfire"
+      },
+      {
+        "error": "NASA GIBS wildfire image unavailable: NASA GIBS did not return a usable image: 453 bytes",
+        "event_id": "083fb36b40700c79",
+        "event_type": "active_wildfire"
+      }
+    ],
     "published_image_count": 0,
     "schema": "earthnet.media-status.v0.1",
     "verified_neo_image_count": 0
@@ -108,7 +228,9 @@
       "base_url": "https://atlas.pythology.co.nz",
       "degraded": true,
       "enabled": true,
-      "event_type_counts": {},
+      "event_type_counts": {
+        "atlas_river_state": 1
+      },
       "feeds": {
         "atmospheric_rivers": {
           "error": null,
@@ -132,7 +254,7 @@
         },
         "rivers": {
           "error": null,
-          "observations": 0,
+          "observations": 1,
           "ok": true
         },
         "weather_gauges": {
@@ -141,7 +263,7 @@
           "ok": true
         }
       },
-      "observation_count": 0
+      "observation_count": 1
     },
     "calibration": {
       "automatic_weight_updates": false,
@@ -270,13 +392,13 @@
       "error": null,
       "state": "not_github_actions"
     },
-    "generated": "2026-12-20T20:23:21+00:00",
+    "generated": "2026-12-21T04:23:51+00:00",
     "ledger_records_appended": 0,
     "mode": "live_validation",
     "model_version": "prometheus-core.v0.2",
     "new_forecast_count": 0,
     "observation_sources": {
-      "atlas": 0,
+      "atlas": 1,
       "earthnet": 95,
       "ecowatch": 27,
       "seismic": 18
@@ -293,13 +415,13 @@
     "cache_hit": false,
     "degraded": false,
     "error": null,
-    "generated": "2026-12-20T20:23:26+00:00",
+    "generated": "2026-12-21T04:23:54+00:00",
     "geography_mismatch_removed": 0,
     "image_event_count": 1,
     "lookback_hours": 96,
-    "matched_event_count": 6,
-    "matched_report_count": 8,
-    "primary_geopolitical_context_count": 3,
+    "matched_event_count": 11,
+    "matched_report_count": 13,
+    "primary_geopolitical_context_count": 8,
     "provider": "ReliefWeb / UN OCHA",
     "reports_considered": 101,
     "schema": "earthnet.reliefweb-status.v0.1"
