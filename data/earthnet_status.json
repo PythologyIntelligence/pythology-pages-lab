@@ -1,22 +1,22 @@
 {
   "causal_assessment_count": 27,
   "causal_mechanism_pack": "heat-wildfire-infrastructure.v0.1",
-  "cycle_completed_at": "2026-12-22T04:13:09+00:00",
+  "cycle_completed_at": "2026-12-22T12:12:44+00:00",
   "cycle_scoped_source": true,
-  "cycle_started_at": "2026-12-22T04:12:02+00:00",
+  "cycle_started_at": "2026-12-22T12:12:02+00:00",
   "degraded": false,
   "engine_count": 9,
   "engine_counts": {
-    "atmosphere": 1,
+    "atmosphere": 3,
     "cryosphere": 6,
     "geopolitical_conflict": 18,
     "infrastructure_risk": 1,
     "neo": 14,
     "ocean": 10,
-    "seismic": 10,
+    "seismic": 11,
     "space_weather": 0,
     "volcanic": 12,
-    "wildfire_flood_landslide": 31
+    "wildfire_flood_landslide": 30
   },
   "engine_errors_hidden": 0,
   "engines": [
@@ -30,9 +30,9 @@
     "volcanic",
     "wildfire_flood_landslide"
   ],
-  "event_count": 106,
+  "event_count": 112,
   "event_intelligence": {
-    "assessment_count": 66,
+    "assessment_count": 67,
     "autonomous": true,
     "degraded": false,
     "deterministic": true,
@@ -40,12 +40,14 @@
     "event_type_counts": {
       "active_eruption": 10,
       "active_wildfire": 26,
-      "armed_conflict": 1,
-      "earthquake": 10,
-      "humanitarian_crisis": 17,
+      "armed_conflict": 2,
+      "ceasefire_update": 1,
+      "earthquake": 11,
+      "humanitarian_crisis": 14,
+      "infrastructure_disruption": 1,
       "volcanic_alert": 2
     },
-    "generated": "2026-12-22T04:14:07+00:00",
+    "generated": "2026-12-22T12:15:14+00:00",
     "model_generated": false,
     "schema": "earthnet.event-intelligence-status.v0.1",
     "supported_event_types": [
@@ -67,22 +69,22 @@
       "volcanic_alert"
     ],
     "trend_counts": {
-      "escalating": 1,
-      "new": 7,
-      "stable": 54,
-      "updated": 4
+      "escalating": 2,
+      "new": 10,
+      "stable": 49,
+      "updated": 6
     }
   },
   "expired_quakes_hidden": 0,
   "failed_engines": {},
-  "generated": "2026-12-22T04:13:20+00:00",
+  "generated": "2026-12-22T12:14:21+00:00",
   "live_data_plane": {
     "branch": "main",
-    "prepared_at": "2026-12-22T04:14:07+00:00",
+    "prepared_at": "2026-12-22T12:15:14+00:00",
     "provider": "github-repository",
     "publication_mode": "canonical_static_snapshot",
     "published": true,
-    "published_at": "2026-12-22T04:14:14+00:00",
+    "published_at": "2026-12-22T12:15:17+00:00",
     "repository": "PythologyIntelligence/pythology-pages-lab",
     "runner_local_media_assets_stripped": 5,
     "runner_local_satellite_assets_stripped": 0,
@@ -90,10 +92,10 @@
   },
   "media": {
     "autonomous": true,
-    "collected_record_count": 7,
-    "generated": "2026-12-22T04:14:07+00:00",
+    "collected_record_count": 5,
+    "generated": "2026-12-22T12:15:14+00:00",
     "local_image_count": 5,
-    "neo_lookup_count": 2,
+    "neo_lookup_count": 0,
     "provider_errors": [],
     "published_image_count": 0,
     "schema": "earthnet.media-status.v0.1",
@@ -261,26 +263,26 @@
     "evidence": {
       "forecast_receipts_created": 0,
       "ledger_records": 351,
-      "outcome_receipts_created": 1
+      "outcome_receipts_created": 0
     },
     "evidence_git": {
       "commit": null,
       "error": null,
       "state": "not_github_actions"
     },
-    "generated": "2026-12-22T04:14:03+00:00",
-    "ledger_records_appended": 1,
+    "generated": "2026-12-22T12:15:06+00:00",
+    "ledger_records_appended": 0,
     "mode": "live_validation",
     "model_version": "prometheus-core.v0.2",
     "new_forecast_count": 0,
     "observation_sources": {
       "atlas": 0,
-      "earthnet": 106,
+      "earthnet": 112,
       "ecowatch": 27,
       "seismic": 18
     },
     "open_forecast_count": 0,
-    "resolved_forecast_count": 1,
+    "resolved_forecast_count": 0,
     "slack": "disabled",
     "slack_error": null,
     "slack_messages_sent": 0
@@ -291,15 +293,15 @@
     "cache_hit": false,
     "degraded": false,
     "error": null,
-    "generated": "2026-12-22T04:14:05+00:00",
-    "geography_mismatch_removed": 2,
+    "generated": "2026-12-22T12:15:12+00:00",
+    "geography_mismatch_removed": 1,
     "image_event_count": 0,
     "lookback_hours": 96,
-    "matched_event_count": 22,
-    "matched_report_count": 35,
+    "matched_event_count": 23,
+    "matched_report_count": 46,
     "primary_geopolitical_context_count": 18,
     "provider": "ReliefWeb / UN OCHA",
-    "reports_considered": 95,
+    "reports_considered": 99,
     "schema": "earthnet.reliefweb-status.v0.1"
   },
   "satellite": {
@@ -314,6 +316,6 @@
   },
   "schema": "earthnet.snapshot.v3",
   "source_file": "current_cycle_events.jsonl",
-  "source_record_count": 106,
+  "source_record_count": 112,
   "success": true
 }
