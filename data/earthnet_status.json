@@ -1,19 +1,19 @@
 {
-  "causal_assessment_count": 26,
+  "causal_assessment_count": 25,
   "causal_mechanism_pack": "heat-wildfire-infrastructure.v0.1",
-  "cycle_completed_at": "2026-12-25T12:12:50+00:00",
+  "cycle_completed_at": "2026-12-25T20:21:57+00:00",
   "cycle_scoped_source": true,
-  "cycle_started_at": "2026-12-25T12:12:02+00:00",
-  "degraded": false,
-  "engine_count": 10,
+  "cycle_started_at": "2026-12-25T20:12:02+00:00",
+  "degraded": true,
+  "engine_count": 9,
   "engine_counts": {
     "atmosphere": 0,
     "cryosphere": 6,
-    "geopolitical_conflict": 3,
-    "infrastructure_risk": 1,
+    "geopolitical_conflict": 2,
+    "infrastructure_risk": 0,
     "neo": 9,
     "ocean": 10,
-    "seismic": 13,
+    "seismic": 6,
     "space_weather": 1,
     "volcanic": 12,
     "wildfire_flood_landslide": 30
@@ -23,7 +23,6 @@
     "atmosphere",
     "cryosphere",
     "geopolitical_conflict",
-    "infrastructure",
     "neo",
     "ocean",
     "seismic",
@@ -31,9 +30,9 @@
     "volcanic",
     "wildfire_flood_landslide"
   ],
-  "event_count": 90,
+  "event_count": 82,
   "event_intelligence": {
-    "assessment_count": 54,
+    "assessment_count": 46,
     "autonomous": true,
     "degraded": false,
     "deterministic": true,
@@ -42,12 +41,11 @@
       "active_eruption": 10,
       "active_severe_storm": 1,
       "active_wildfire": 25,
-      "earthquake": 13,
+      "earthquake": 6,
       "humanitarian_crisis": 2,
-      "infrastructure_disruption": 1,
       "volcanic_alert": 2
     },
-    "generated": "2026-12-25T12:13:09+00:00",
+    "generated": "2026-12-25T20:23:17+00:00",
     "model_generated": false,
     "schema": "earthnet.event-intelligence-status.v0.1",
     "supported_event_types": [
@@ -69,22 +67,24 @@
       "volcanic_alert"
     ],
     "trend_counts": {
-      "improving": 2,
       "new": 3,
-      "stable": 46,
-      "updated": 3
+      "stable": 42,
+      "updated": 1
     }
   },
   "expired_quakes_hidden": 0,
-  "failed_engines": {},
-  "generated": "2026-12-25T12:12:59+00:00",
+  "failed_engines": {
+    "atmosphere": "Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=35.5&longitude=-97.5&hourly=temperature_2m,apparent_temperature,precipitation,wind_speed_10m,wind_gusts_10m,cape,relative_humidity_2m,surface_pressure&forecast_days=1&timezone=UTC | Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=40.4&longitude=-3.7&hourly=temperature_2m,apparent_temperature,precipitation,wind_speed_10m,wind_gusts_10m,cape,relative_humidity_2m,surface_pressure&",
+    "infrastructure_risk": "Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=40.4&longitude=-3.7&hourly=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m&forecast_days=1&timezone=UTC | Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=41.9&longitude=12.5&hourly=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m&forecast_days=1&timezone=UTC | Transient provider response 429 for https://api.open-meteo.com/v1/foreca"
+  },
+  "generated": "2026-12-25T20:23:06+00:00",
   "live_data_plane": {
     "branch": "main",
-    "prepared_at": "2026-12-25T12:13:09+00:00",
+    "prepared_at": "2026-12-25T20:23:17+00:00",
     "provider": "github-repository",
     "publication_mode": "canonical_static_snapshot",
     "published": true,
-    "published_at": "2026-12-25T12:13:11+00:00",
+    "published_at": "2026-12-25T20:23:20+00:00",
     "repository": "PythologyIntelligence/pythology-pages-lab",
     "runner_local_media_assets_stripped": 5,
     "runner_local_satellite_assets_stripped": 0,
@@ -93,7 +93,7 @@
   "media": {
     "autonomous": true,
     "collected_record_count": 5,
-    "generated": "2026-12-25T12:13:09+00:00",
+    "generated": "2026-12-25T20:23:17+00:00",
     "local_image_count": 5,
     "neo_lookup_count": 0,
     "provider_errors": [],
@@ -108,9 +108,7 @@
       "base_url": "https://atlas.pythology.co.nz",
       "degraded": true,
       "enabled": true,
-      "event_type_counts": {
-        "atlas_river_state": 1
-      },
+      "event_type_counts": {},
       "feeds": {
         "atmospheric_rivers": {
           "error": null,
@@ -134,7 +132,7 @@
         },
         "rivers": {
           "error": null,
-          "observations": 1,
+          "observations": 0,
           "ok": true
         },
         "weather_gauges": {
@@ -143,7 +141,7 @@
           "ok": true
         }
       },
-      "observation_count": 1
+      "observation_count": 0
     },
     "calibration": {
       "automatic_weight_updates": false,
@@ -257,7 +255,7 @@
         "observations": 27,
         "ok": true
       },
-      "generated": "2026-12-24T17:05:19.192Z",
+      "generated": "2026-12-25T17:05:16.297Z",
       "material_count": 12,
       "observation_count": 27,
       "period": "2026-11"
@@ -272,14 +270,14 @@
       "error": null,
       "state": "not_github_actions"
     },
-    "generated": "2026-12-25T12:13:02+00:00",
+    "generated": "2026-12-25T20:23:10+00:00",
     "ledger_records_appended": 0,
     "mode": "live_validation",
     "model_version": "prometheus-core.v0.2",
     "new_forecast_count": 0,
     "observation_sources": {
-      "atlas": 1,
-      "earthnet": 90,
+      "atlas": 0,
+      "earthnet": 82,
       "ecowatch": 27,
       "seismic": 18
     },
@@ -295,15 +293,15 @@
     "cache_hit": false,
     "degraded": false,
     "error": null,
-    "generated": "2026-12-25T12:13:07+00:00",
+    "generated": "2026-12-25T20:23:16+00:00",
     "geography_mismatch_removed": 0,
     "image_event_count": 0,
     "lookback_hours": 96,
-    "matched_event_count": 8,
-    "matched_report_count": 11,
-    "primary_geopolitical_context_count": 3,
+    "matched_event_count": 5,
+    "matched_report_count": 7,
+    "primary_geopolitical_context_count": 2,
     "provider": "ReliefWeb / UN OCHA",
-    "reports_considered": 130,
+    "reports_considered": 116,
     "schema": "earthnet.reliefweb-status.v0.1"
   },
   "satellite": {
@@ -318,6 +316,6 @@
   },
   "schema": "earthnet.snapshot.v3",
   "source_file": "current_cycle_events.jsonl",
-  "source_record_count": 90,
-  "success": true
+  "source_record_count": 82,
+  "success": false
 }
