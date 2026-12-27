@@ -11,19 +11,18 @@ import shutil
 import sys
 
 PAGES = [
-    "index.html", "prometheus-research.html", "environmental.html",
-    "biological.html", "physical-systems.html", "about.html", "chathams.html",
-    "current-research.html", "computational-biology-lab.html",
+    "index.html", "ecological.html", "biological.html", "environmental.html",
+    "argus.html", "about.html", "chathams.html", "prometheus-research.html",
+    "forecast-ledger.html", "physical-systems.html", "prometheus-biology.html",
+    "prometheus.html", "current-research.html", "computational-biology-lab.html",
     "physical-intelligence.html", "weather-lab.html", "precursor-research.html",
-    "forecast-ledger.html", "subterranean-lab.html",
+    "subterranean-lab.html",
 ]
 ILLUSTRATIONS = [
     "biology.jpeg", "evidence_layers.jpeg", "fault_sensor_context.jpeg",
     "home_page.jpeg", "research_philosophy.jpeg", "structural.jpeg",
 ]
 LIVE = {
-    "prometheus-research.html": [("ledger", "Forecast ledger", "prometheus-research.html")],
-    "forecast-ledger.html": [("ledger", "Forecast ledger", "prometheus-research.html")],
     "environmental.html": [
         ("weather", "Weather screening", "environmental.html"),
     ],
@@ -79,9 +78,6 @@ def apply(out: Path, source: Path) -> None:
 
     for name in PAGES:
         text = (source / name).read_text(encoding="utf-8")
-        # Keep the canonical public Prometheus route, not the older redirect.
-        text = text.replace('href="prometheus.html"', 'href="prometheus-research.html"')
-        text = text.replace("href='prometheus.html'", "href='prometheus-research.html'")
         # The formerly nested preview was moved to the Pages root.
         text = text.replace("../Logo%20(2).jpeg", "Logo%20(2).jpeg")
         text = text.replace("../Logo (2).jpeg", "Logo%20(2).jpeg")
@@ -105,8 +101,15 @@ def apply(out: Path, source: Path) -> None:
                  "site.js", "enviroarc.html", "earthnet-platform.html"):
         if not (out / file).is_file():
             raise ValueError("original research asset disappeared: " + file)
-    assert 'data-live-evidence="ledger"' in (out / "prometheus-research.html").read_text()
     assert 'data-live-evidence="weather"' in (out / "environmental.html").read_text()
+    for stub in ("chathams.html", "prometheus-research.html", "forecast-ledger.html",
+                 "physical-systems.html", "prometheus-biology.html", "prometheus.html"):
+        text = (out / stub).read_text(encoding="utf-8")
+        assert 'name="robots" content="noindex' in text, stub
+        assert 'http-equiv="refresh"' in text, stub
+        assert 'rel="canonical"' in text, stub
+    for page in ("ecological.html", "argus.html"):
+        assert (out / page).is_file(), page
     print(f"Redesign integrated: {len(PAGES)} HTML pages, {len(ILLUSTRATIONS)} images.")
 
 if __name__ == "__main__":

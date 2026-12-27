@@ -32,10 +32,9 @@ const server=createServer(async (req,res)=>{
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const origin='http://127.0.0.1:'+server.address().port;
-const routes=['/','/prometheus-research/','/environmental/','/biological/',
-  '/physical-systems/','/about/','/chathams/','/current-research/',
-  '/computational-biology-lab/','/physical-intelligence/','/weather-lab/',
-  '/subterranean/','/forecast-ledger/'];
+const routes=['/','/ecological/','/biological/','/environmental/','/argus/','/about/',
+  '/current-research/','/computational-biology-lab/','/physical-intelligence/',
+  '/weather-lab/','/subterranean/'];
 const viewports=[['phone',390,844],['tablet',820,1080],['desktop',1440,900],['wide-desktop',1792,900]];
 await mkdir(screenshotDir,{recursive:true});
 let browser;
@@ -60,8 +59,9 @@ try {
       assert.equal(await nav.count(),1,device+' '+route+' redesigned navigation missing');
       const links=await nav.locator('a[href]').evaluateAll(els=>
         els.map(a=>({text:a.textContent.trim(),path:new URL(a.href).pathname})));
-      for(const [label,destination] of [['Home','/'],['Prometheus','/prometheus-research/'],
-        ['Evidence','/forecast-ledger/'],['Chatham Islands','/chathams/'],['About','/about/']]) {
+      for(const [label,destination] of [['Home','/'],['Ecological','/ecological/'],
+        ['Biological','/biological/'],['Environmental','/environmental/'],
+        ['Argus','/argus/'],['About','/about/']]) {
         assert.equal(links.find(x=>x.text===label)?.path,destination,
           device+' '+route+' broken '+label+' navigation');
       }
@@ -102,9 +102,8 @@ try {
             device+' hero art must preserve its 16:9 aspect ratio: '+JSON.stringify(geometry));
         }
       }
-      if(route==='/prometheus-research/' || route==='/environmental/' ||
-         route==='/weather-lab/' || route==='/subterranean/' ||
-         route==='/forecast-ledger/') {
+      if(route==='/environmental/' || route==='/weather-lab/' ||
+         route==='/subterranean/') {
         assert.ok(await page.locator('[data-live-evidence]').count()>0,
           device+' '+route+' must expose a dated evidence panel');
       }
@@ -122,9 +121,18 @@ try {
     await context.close();
   }
   assert.ok(!existsSync(path.join(root,'archive-research')),'archive-research mirrors must not be published');
-  assert.ok(!existsSync(path.join(root,'prometheus.html')),'duplicate /prometheus.html must not be published');
-  assert.ok(!existsSync(path.join(root,'prometheus')),'duplicate /prometheus/ alias must not be published');
-  console.log('PASS redesigned routes, live research panels, single Prometheus address, browser navigation and layout');
+  for(const [slug,target] of [['chathams','ecological/'],['prometheus-research','environmental/'],
+    ['forecast-ledger','environmental/#evidence'],['physical-systems','environmental/'],
+    ['prometheus-biology','biological/#prometheus-biology'],['prometheus','environmental/']]) {
+    for(const file of [slug+'.html',slug+'/index.html']) {
+      const html=await readFile(path.join(root,file),'utf8');
+      assert.ok(html.includes('name="robots" content="noindex'),file+' must be noindex');
+      assert.ok(html.includes('http-equiv="refresh"'),file+' must refresh');
+      assert.ok(html.includes('url='+target),file+' must redirect to '+target);
+      assert.ok(html.includes('rel="canonical"'),file+' must carry a canonical target');
+    }
+  }
+  console.log('PASS redesigned routes, live research panels, redirects, browser navigation and layout');
 } finally {
   if(browser)await browser.close();
   await new Promise(resolve=>server.close(resolve));
