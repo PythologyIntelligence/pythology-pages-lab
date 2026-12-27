@@ -76,6 +76,9 @@ try {
         assert.equal(await toggle.getAttribute('aria-expanded'),'false',device+' '+route+' menu close');
       }
       if(route==='/') {
+        const subtitles=await page.locator('.px-home-hero-layout p').allInnerTexts();
+        assert.ok(subtitles.some(t=>t.trim()==="Knowledge tells you what happened. Method tells us what's coming."),
+          device+' homepage subtitle missing or changed');
         const hero=page.locator('img[src*="home_page.jpeg"]').first();
         assert.ok(await hero.count(),device+' homepage hero artwork absent');
         await hero.evaluate(el=>el.decode());
@@ -118,12 +121,28 @@ try {
       await page.close();
       console.log('PASS '+device+' '+route);
     }
+    if(device==='desktop') {
+      const check=await context.newPage();
+      await check.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());
+      await check.goto(origin+'/enviroarc/',{waitUntil:'domcontentloaded'});
+      assert.ok(!/poseidon/i.test(await check.locator('body').innerText()),'enviroarc must not show Poseidon');
+      const envLinks=await check.locator('a[href]').evaluateAll(as=>as.map(a=>new URL(a.href).pathname));
+      assert.ok(envLinks.includes('/ecowatch-nz/'),'enviroarc must link to Eco Watch NZ route');
+      await check.goto(origin+'/ecological/',{waitUntil:'domcontentloaded'});
+      assert.ok(!/poseidon/i.test(await check.locator('body').innerText()),'ecological must not show Poseidon');
+      await check.goto(origin+'/ecological/#poseidon',{waitUntil:'domcontentloaded'});
+      await check.waitForTimeout(300);
+      assert.equal(new URL(check.url()).hash,'#ecowatch-nz-protected-waters','old Poseidon hash must redirect');
+      assert.ok(await check.locator('#ecowatch-nz-protected-waters').isVisible(),'Eco Watch NZ section must be visible after hash redirect');
+      await check.close();
+    }
     await context.close();
   }
   assert.ok(!existsSync(path.join(root,'archive-research')),'archive-research mirrors must not be published');
   for(const [slug,target] of [['chathams','ecological/'],['prometheus-research','environmental/'],
     ['forecast-ledger','environmental/#evidence'],['physical-systems','environmental/'],
-    ['prometheus-biology','biological/#prometheus-biology'],['prometheus','environmental/']]) {
+    ['prometheus-biology','biological/#prometheus-biology'],['prometheus','environmental/'],
+    ['ecowatch-nz','https://poseidon.pythology.co.nz/'],['poseidon','ecowatch-nz/']]) {
     for(const file of [slug+'.html',slug+'/index.html']) {
       const html=await readFile(path.join(root,file),'utf8');
       assert.ok(html.includes('name="robots" content="noindex'),file+' must be noindex');

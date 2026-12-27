@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Ecological work at Pythology: Chathams Eco Watch in field use with DOC, Eco Watch NZ marine surveillance, and Poseidon screening 49 DOC marine reserves. Signals are prompts to look, not verdicts.">
+<meta name="description" content="Ecological work at Pythology: Chathams Eco Watch in field use with DOC, plus Eco Watch NZ marine surveillance and protected-waters screening across 49 DOC marine reserves. Signals are prompts to look, not verdicts.">
 <title>Ecological | Pythology</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,7 +44,7 @@
 <p class="px-lede">We build tools that help people notice change in the environment: a season on the Chatham Islands, a stretch of coast, a marine reserve. They point to what's worth a closer look. They don't replace the people who make the call.</p>
 <div class="px-hero-action-bar">
 <a class="px-btn primary" href="https://ecowatch.pythology.co.nz/">Open Chathams Eco Watch ↗</a>
-<a class="px-btn outline" href="https://poseidon.pythology.co.nz/">Open Poseidon ↗</a>
+<a class="px-btn outline" href="ecowatch-nz.html">Open Eco Watch NZ ↗</a>
 <a class="px-btn outline" href="mailto:enquiries@pythology.co.nz?subject=Pythology%20Ecological%20enquiry">Start a conversation →</a>
 </div>
 <p class="px-detail-crumb-note">Eco Watch supports seasonal assurance work with DOC. It is not an official DOC product.</p>
@@ -118,15 +118,15 @@
 <p>We also run a daily watch over three real marine farm areas. It says what's coming, what's happening and what's nothing. Wind is the tested warning, 24 to 72 hours ahead depending on the farm. Waves and swell are an outlook only, because the archived wave forecast didn't pass the farm-scale test.</p>
 </article>
 </div>
-<aside class="px-detail-note">Eco Watch NZ is research and surveillance support. It isn't an enforcement system and it doesn't replace official monitoring or a ranger's judgement. A reserve health reading is a comparison with past years, not a diagnosis of the ecosystem. The public view is Poseidon: <a href="https://poseidon.pythology.co.nz/">open Poseidon ↗</a>.</aside>
+<aside class="px-detail-note">Eco Watch NZ is research and surveillance support. It isn't an enforcement system and it doesn't replace official monitoring or a ranger's judgement. A reserve health reading is a comparison with past years, not a diagnosis of the ecosystem. The public view is Eco Watch NZ: <a href="ecowatch-nz.html">open Eco Watch NZ ↗</a>.</aside>
 </div>
 </section>
 
-<section class="px-detail-section" id="poseidon">
+<section class="px-detail-section" id="ecowatch-nz-protected-waters">
 <div class="px-shell">
-<span class="px-tag">03 · POSEIDON / PROTECTED WATERS</span>
+<span class="px-tag">03 · ECO WATCH NZ / PROTECTED WATERS</span>
 <h2>Looking for fishing where it shouldn't be.</h2>
-<p>Poseidon is the public view of our protected-waters work. It screens all 49 DOC marine reserves using Global Fishing Watch's derived fishing effort, plus unmatched radar detections. It flags review windows where the record shows fishing effort inside a reserve. That's a prompt for a person to check, not a finding of an offence.</p>
+<p>Eco Watch NZ is the public view of our protected-waters work. It screens all 49 DOC marine reserves using Global Fishing Watch's derived fishing effort, plus unmatched radar detections. It flags review windows where the record shows fishing effort inside a reserve. That's a prompt for a person to check, not a finding of an offence.</p>
 <div class="px-detail-rows">
 <article class="px-detail-panel">
 <span class="px-research-kicker">WHAT WE TESTED</span>
@@ -139,7 +139,7 @@
 <p>That's a small sample. No case has been checked by a person yet, so we don't have a confirmed case or an accuracy figure. The number tells us the rule can run and stays quiet on short corner transits and single radar hits. It doesn't tell us the three reviews are right.</p>
 </article>
 </div>
-<aside class="px-detail-note">A signal in a reserve isn't proof of an offence, isn't vessel identification and isn't evidence of repeated offending. Global Fishing Watch apparent fishing effort is model-derived. The record is for research validation only. To see the public view, <a href="https://poseidon.pythology.co.nz/">open Poseidon ↗</a>.</aside>
+<aside class="px-detail-note">A signal in a reserve isn't proof of an offence, isn't vessel identification and isn't evidence of repeated offending. Global Fishing Watch apparent fishing effort is model-derived. The record is for research validation only. To see the public view, <a href="ecowatch-nz.html">open Eco Watch NZ ↗</a>.</aside>
 </div>
 </section>
 
@@ -147,7 +147,7 @@
 <div class="px-shell">
 <span class="px-tag">WHERE THIS SITS</span>
 <h2>Field tools, kept separate from the research engine.</h2>
-<p>Chathams Eco Watch, Eco Watch NZ and Poseidon have their own users and their own obligations. They run alongside Prometheus, not inside it. Their records are kept separate from the environmental results. That's deliberate. It keeps the claims honest.</p>
+<p>Chathams Eco Watch and Eco Watch NZ have their own users and their own obligations. They run alongside Prometheus, not inside it. Their records are kept separate from the environmental results. That's deliberate. It keeps the claims honest.</p>
 <div class="px-research-tabs">
 <a href="environmental.html">Environmental research</a>
 <a href="biological.html">Biological research</a>
@@ -186,5 +186,18 @@
 <small>Early-signal investigations are under scientific evaluation. Pythology does not provide official emergency warnings, clinical guidance, or engineering safety certification.<br>© 2026 Pythology · Manawatū, New Zealand · Questions first. Evidence throughout.</small>
 </div>
 </footer>
+<script>
+(function () {
+  function redirectOldHash() {
+    if (window.location.hash !== '#poseidon') return;
+    var target = document.getElementById('ecowatch-nz-protected-waters');
+    if (!target) return;
+    history.replaceState(null, '', window.location.pathname + window.location.search + '#ecowatch-nz-protected-waters');
+    target.scrollIntoView();
+  }
+  redirectOldHash();
+  window.addEventListener('hashchange', redirectOldHash);
+})();
+</script>
 </body>
 </html>

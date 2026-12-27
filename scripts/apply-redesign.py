@@ -16,7 +16,8 @@ PAGES = [
     "forecast-ledger.html", "physical-systems.html", "prometheus-biology.html",
     "prometheus.html", "current-research.html", "computational-biology-lab.html",
     "physical-intelligence.html", "weather-lab.html", "precursor-research.html",
-    "subterranean-lab.html",
+    "subterranean-lab.html", "enviroarc.html", "ecowatch-nz.html",
+    "poseidon.html",
 ]
 ILLUSTRATIONS = [
     "biology.jpeg", "evidence_layers.jpeg", "fault_sensor_context.jpeg",
@@ -103,13 +104,19 @@ def apply(out: Path, source: Path) -> None:
             raise ValueError("original research asset disappeared: " + file)
     assert 'data-live-evidence="weather"' in (out / "environmental.html").read_text()
     for stub in ("chathams.html", "prometheus-research.html", "forecast-ledger.html",
-                 "physical-systems.html", "prometheus-biology.html", "prometheus.html"):
+                 "physical-systems.html", "prometheus-biology.html", "prometheus.html",
+                 "ecowatch-nz.html", "poseidon.html"):
         text = (out / stub).read_text(encoding="utf-8")
         assert 'name="robots" content="noindex' in text, stub
         assert 'http-equiv="refresh"' in text, stub
         assert 'rel="canonical"' in text, stub
     for page in ("ecological.html", "argus.html"):
         assert (out / page).is_file(), page
+    for page in ("index.html", "ecological.html", "enviroarc.html"):
+        text = (out / page).read_text(encoding="utf-8")
+        assert "Open Poseidon" not in text, page
+        assert ">Poseidon<" not in text and ">POSEIDON<" not in text, page
+    assert 'id="ecowatch-nz-protected-waters"' in (out / "ecological.html").read_text(encoding="utf-8")
     print(f"Redesign integrated: {len(PAGES)} HTML pages, {len(ILLUSTRATIONS)} images.")
 
 if __name__ == "__main__":
