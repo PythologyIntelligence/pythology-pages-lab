@@ -20,7 +20,7 @@ jobs:
       - name: Checkout pinned redesign without production branch changes
         uses: actions/checkout@v4
         with:
-          ref: 714872f8f3ca528c188d52fc3c19cba9d38b197b
+          ref: dc2cbcb900092f0674dba9be8625f1f97e942de5
           path: .site-redesign
           persist-credentials: false
       - name: Build offline static artifact and preserve former evidence pages
@@ -39,8 +39,9 @@ jobs:
           python3 -m py_compile .site-redesign/scripts/apply-redesign.py
           python3 scripts/build-site-discovery.py _site
           python3 scripts/build-clean-urls.py _site
-          test -s _site/archive-research/environmental.html
-          test -s _site/forecast-ledger/index.html
+          test -s _site/ecological/index.html
+          test -s _site/argus/index.html
+          grep -Fq 'http-equiv="refresh"' _site/forecast-ledger/index.html
           test -s _site/subterranean-lab/index.html
       - name: Install browser test tools
         run: |

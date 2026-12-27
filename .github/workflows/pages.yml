@@ -476,7 +476,7 @@ jobs:
       - name: Checkout reviewed site design for artifact-only overlay
         uses: actions/checkout@v4
         with:
-          ref: 9effcc9fdf2167faf483597d7b6d70d4f9d07893
+          ref: dc2cbcb900092f0674dba9be8625f1f97e942de5
           path: .site-redesign
           persist-credentials: false
 
@@ -488,7 +488,11 @@ jobs:
           node --check .site-redesign/assets/site.js
           node --check .site-redesign/assets/live-evidence.js
           test -s _site/assets/illustrations/home_page.jpeg
+          test -s _site/ecological.html
+          test -s _site/argus.html
           test -s _site/forecast-ledger.html
+          grep -Fq 'http-equiv="refresh"' _site/prometheus.html
+          grep -Fq 'http-equiv="refresh"' _site/chathams.html
 
       - name: Validate and stage search and LinkedIn discovery metadata
         shell: bash
@@ -509,22 +513,25 @@ jobs:
         run: |
           set -euo pipefail
           python3 scripts/build-clean-urls.py _site
-          for slug in enviroarc subterranean weather-lab prometheus-research chathams core-technology current-research where-it-fits about; do
+          for slug in enviroarc subterranean weather-lab ecological biological environmental argus core-technology current-research where-it-fits about; do
             [[ -s "_site/$slug/index.html" ]] || { echo "Missing clean public route: $slug" >&2; exit 1; }
           done
           grep -Fq '<base href="../">' _site/subterranean/index.html
           grep -Fq 'href="subterranean/"' _site/enviroarc.html
           grep -Fq 'href="weather-lab/"' _site/enviroarc.html
-          # Prometheus has one canonical address. Remove the old redirect stub,
-          # its clean alias and the mirrored research copies so the same page
-          # cannot be reached three different ways.
-          rm -f _site/prometheus.html
-          rm -rf _site/prometheus _site/archive-research
-          for gone in _site/prometheus.html _site/prometheus _site/archive-research; do
-            [[ ! -e "$gone" ]] || { echo "Duplicate public route still present: $gone" >&2; exit 1; }
+          # Folded pages keep one clean address each and redirect to the new page.
+          for slug in chathams prometheus-research forecast-ledger physical-systems prometheus-biology prometheus; do
+            [[ -s "_site/$slug/index.html" ]] || { echo "Missing redirect route: $slug" >&2; exit 1; }
+            grep -Fq 'http-equiv="refresh"' "_site/$slug/index.html"
+            grep -Fq 'name="robots" content="noindex' "_site/$slug/index.html"
+            grep -Fq 'rel="canonical"' "_site/$slug/index.html"
           done
-          [[ -s _site/prometheus-research/index.html ]] || { echo 'Canonical Prometheus route missing' >&2; exit 1; }
-          echo 'Clean public addresses staged; Prometheus published once; legacy .html documents preserved.'
+          grep -Fq 'url=ecological/' _site/chathams.html
+          grep -Fq 'url=environmental/' _site/prometheus.html
+          grep -Fq 'url=environmental/#evidence' _site/forecast-ledger.html
+          rm -rf _site/archive-research
+          [[ ! -e _site/archive-research ]] || { echo "archive-research mirrors must not be published" >&2; exit 1; }
+          echo 'Clean public addresses staged; folded routes redirect; legacy .html documents preserved.'
 
       - name: Check new phone tablet desktop layouts and actual menu click-throughs
         shell: bash

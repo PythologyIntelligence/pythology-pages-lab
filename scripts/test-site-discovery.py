@@ -18,22 +18,47 @@ if not spec or not spec.loader:
 discovery = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(discovery)
 
+CLEAN_SCRIPT = Path(__file__).with_name("build-clean-urls.py")
+clean_spec = importlib.util.spec_from_file_location("clean_routes", CLEAN_SCRIPT)
+if not clean_spec or not clean_spec.loader:
+    raise RuntimeError("Clean URL script not importable")
+clean = importlib.util.module_from_spec(clean_spec)
+clean_spec.loader.exec_module(clean)
+
 
 class SiteDiscoveryTests(unittest.TestCase):
     def test_every_approved_page_has_canonical_and_linkedin_preview(self):
+        pages = discovery.approved_pages()
+        redirects = clean.REDIRECTS
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            for name, slug in discovery.approved_pages().items():
+            for name, slug in pages.items():
+                if name in redirects:
+                    target = discovery.DOMAIN + redirects[name]
+                    (root / name).write_text(
+                        '<!doctype html><html><head><title>Moved</title>'
+                        '<meta name="robots" content="noindex, follow">'
+                        f'<link rel="canonical" href="{target}">'
+                        f'<meta http-equiv="refresh" content="0; url={redirects[name]}">'
+                        '</head><body></body></html>',
+                        encoding='utf-8',
+                    )
+                    continue
                 (root / name).write_text(
                     '<!doctype html><html><head><title>Public Research &amp; Partners</title>'
                     '<meta name="description" content="Public observations &amp; limits">'
                     '</head><body><img src="Logo (2).jpeg"></body></html>',
-                    encoding="utf-8",
+                    encoding='utf-8',
                 )
             (root / "Logo (2).jpeg").write_bytes(b"\xff\xd8\xff\xd9")
             discovery.build(root)
-            for name, slug in discovery.approved_pages().items():
+            for name, slug in pages.items():
                 page = (root / name).read_text(encoding="utf-8")
+                if name in redirects:
+                    self.assertIn('rel="canonical"', page, name)
+                    self.assertNotIn('property="og:url"', page, name)
+                    self.assertNotIn('property="og:title"', page, name)
+                    continue
                 target = discovery.DOMAIN + ("/" + slug + "/" if slug else "/")
                 self.assertIn(f'<link rel="canonical" href="{target}">', page, name)
                 self.assertIn(f'<meta property="og:url" content="{target}">', page, name)
@@ -51,13 +76,20 @@ class SiteDiscoveryTests(unittest.TestCase):
             self.assertIn("Sitemap: https://pythology.co.nz/sitemap.xml", (root / "robots.txt").read_text())
             xml = ET.fromstring((root / "sitemap.xml").read_text())
             locs = [node.text for node in xml.findall(".//{*}loc")]
-            self.assertEqual(len(locs), len(discovery.approved_pages()))
+            expected = [discovery.DOMAIN + ("/" + slug + "/" if slug else "/")
+                        for name, slug in pages.items() if name not in redirects]
+            self.assertEqual(sorted(locs), sorted(expected))
+            self.assertEqual(len(locs), len(pages) - len(redirects))
             self.assertEqual(len(set(locs)), len(locs))
             self.assertIn("https://pythology.co.nz/physical-intelligence/", locs)
             self.assertIn("https://pythology.co.nz/environmental/", locs)
+            self.assertIn("https://pythology.co.nz/ecological/", locs)
             self.assertIn("https://pythology.co.nz/biological/", locs)
-            self.assertIn("https://pythology.co.nz/physical-systems/", locs)
+            self.assertIn("https://pythology.co.nz/argus/", locs)
             self.assertIn("https://pythology.co.nz/where-it-fits/", locs)
+            for gone in ("physical-systems/", "chathams/", "prometheus-research/",
+                         "forecast-ledger/", "prometheus-biology/", "prometheus/"):
+                self.assertNotIn("https://pythology.co.nz/" + gone, locs)
 
     def test_subpages_resolve_sibling_navigation_with_site_base(self):
         # A check on URL semantics at both custom domain and GitHub project path.

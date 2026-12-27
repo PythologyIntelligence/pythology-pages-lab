@@ -16,9 +16,12 @@ PAGES = {
     "precursor-research.html": "subterranean",
     "weather-lab.html": "weather-lab",
     "prometheus-research.html": "prometheus-research",
+    "prometheus.html": "prometheus",
     "forecast-ledger.html": "forecast-ledger",
     "subterranean-lab.html": "subterranean-lab",
     "prometheus-biology.html": "prometheus-biology",
+    "ecological.html": "ecological",
+    "argus.html": "argus",
     "environmental.html": "environmental",
     "biological.html": "biological",
     "physical-systems.html": "physical-systems",
@@ -38,8 +41,16 @@ PAGES = {
     "cerberus.html": "cerberus",
     "sentinel-command.html": "sentinel-command",
 }
-ALIASES = {"prometheus": "prometheus-research.html", "precursor-research": "precursor-research.html",
+ALIASES = {"precursor-research": "precursor-research.html",
            "extreme-weather": "weather-lab.html"}
+REDIRECTS = {
+    "chathams.html": "ecological/",
+    "prometheus-research.html": "environmental/",
+    "forecast-ledger.html": "environmental/#evidence",
+    "physical-systems.html": "environmental/",
+    "prometheus-biology.html": "biological/#prometheus-biology",
+    "prometheus.html": "environmental/",
+}
 ATTR = re.compile(r'(?P<head>\bhref\s*=\s*)(?P<quote>["\'])(?P<url>.*?)(?P=quote)', re.I | re.S)
 DOMAIN = "https://pythology.co.nz"
 
@@ -157,8 +168,16 @@ def build(out):
     assert 'href="subterranean/"' in enviro
     assert 'href="weather-lab/"' in enviro
     assert (out / "precursor-research.html").is_file()
-    print("Created", len(PAGES)-1, "clean public routes and", len(ALIASES),
-          "alternate names; all legacy .html addresses remain functional.")
+    for name, target in REDIRECTS.items():
+        for page_path in (out / name, out / PAGES[name] / "index.html"):
+            stub = page_path.read_text(encoding="utf-8")
+            if ("name=\"robots\" content=\"noindex" not in stub or
+                    "http-equiv=\"refresh\"" not in stub or
+                    "rel=\"canonical\"" not in stub or
+                    "url=" + target not in stub):
+                raise SystemExit("Redirect page invalid: " + str(page_path))
+    print("Created", len(PAGES)-1, "clean public routes,", len(REDIRECTS),
+          "redirect routes and", len(ALIASES), "alternate names; all legacy .html addresses remain functional.")
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
