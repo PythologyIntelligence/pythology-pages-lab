@@ -142,7 +142,7 @@ try {
   for(const [slug,target] of [['chathams','ecological/'],['prometheus-research','environmental/'],
     ['forecast-ledger','environmental/#evidence'],['physical-systems','environmental/'],
     ['prometheus-biology','biological/#prometheus-biology'],['prometheus','environmental/'],
-    ['ecowatch-nz','https://poseidon.pythology.co.nz/'],['poseidon','ecowatch-nz/']]) {
+    ['ecowatch-nz','https://ecowatchnz.pythology.co.nz/'],['poseidon','ecowatch-nz/']]) {
     for(const file of [slug+'.html',slug+'/index.html']) {
       const html=await readFile(path.join(root,file),'utf8');
       assert.ok(html.includes('name="robots" content="noindex'),file+' must be noindex');
