@@ -34,7 +34,8 @@ class SiteDiscoveryTests(unittest.TestCase):
             root = Path(directory)
             for name, slug in pages.items():
                 if name in redirects:
-                    target = discovery.DOMAIN + redirects[name]
+                    raw_target = redirects[name]
+                    target = raw_target if raw_target.startswith("https://") else discovery.DOMAIN + "/" + raw_target
                     (root / name).write_text(
                         '<!doctype html><html><head><title>Moved</title>'
                         '<meta name="robots" content="noindex, follow">'
@@ -88,7 +89,8 @@ class SiteDiscoveryTests(unittest.TestCase):
             self.assertIn("https://pythology.co.nz/argus/", locs)
             self.assertIn("https://pythology.co.nz/where-it-fits/", locs)
             for gone in ("physical-systems/", "chathams/", "prometheus-research/",
-                         "forecast-ledger/", "prometheus-biology/", "prometheus/"):
+                         "forecast-ledger/", "prometheus-biology/", "prometheus/",
+                         "ecowatch-nz/", "poseidon/"):
                 self.assertNotIn("https://pythology.co.nz/" + gone, locs)
 
     def test_subpages_resolve_sibling_navigation_with_site_base(self):

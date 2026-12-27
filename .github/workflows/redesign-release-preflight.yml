@@ -20,7 +20,7 @@ jobs:
       - name: Checkout pinned redesign without production branch changes
         uses: actions/checkout@v4
         with:
-          ref: dc2cbcb900092f0674dba9be8625f1f97e942de5
+          ref: 2ef8e7e1015af3d6a53d4212283486b6e24f6fe4
           path: .site-redesign
           persist-credentials: false
       - name: Build offline static artifact and preserve former evidence pages
@@ -41,6 +41,10 @@ jobs:
           python3 scripts/build-clean-urls.py _site
           test -s _site/ecological/index.html
           test -s _site/argus/index.html
+          test -s _site/ecowatch-nz/index.html
+          test -s _site/poseidon/index.html
+          grep -Fq 'http-equiv="refresh"' _site/poseidon/index.html
+          grep -Fq 'id="ecowatch-nz-protected-waters"' _site/ecological.html
           grep -Fq 'http-equiv="refresh"' _site/forecast-ledger/index.html
           test -s _site/subterranean-lab/index.html
       - name: Install browser test tools

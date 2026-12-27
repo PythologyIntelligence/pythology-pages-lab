@@ -26,6 +26,8 @@ PAGES = {
     "biological.html": "biological",
     "physical-systems.html": "physical-systems",
     "chathams.html": "chathams",
+    "ecowatch-nz.html": "ecowatch-nz",
+    "poseidon.html": "poseidon",
     "core-technology.html": "core-technology",
     "current-research.html": "current-research",
     "where-it-fits.html": "where-it-fits",
@@ -50,6 +52,8 @@ REDIRECTS = {
     "physical-systems.html": "environmental/",
     "prometheus-biology.html": "biological/#prometheus-biology",
     "prometheus.html": "environmental/",
+    "ecowatch-nz.html": "https://poseidon.pythology.co.nz/",
+    "poseidon.html": "ecowatch-nz/",
 }
 ATTR = re.compile(r'(?P<head>\bhref\s*=\s*)(?P<quote>["\'])(?P<url>.*?)(?P=quote)', re.I | re.S)
 DOMAIN = "https://pythology.co.nz"
@@ -169,11 +173,12 @@ def build(out):
     assert 'href="weather-lab/"' in enviro
     assert (out / "precursor-research.html").is_file()
     for name, target in REDIRECTS.items():
+        canonical = target if target.startswith("https://") else DOMAIN + "/" + target
         for page_path in (out / name, out / PAGES[name] / "index.html"):
             stub = page_path.read_text(encoding="utf-8")
             if ("name=\"robots\" content=\"noindex" not in stub or
                     "http-equiv=\"refresh\"" not in stub or
-                    "rel=\"canonical\"" not in stub or
+                    "rel=\"canonical\" href=\"" + canonical + "\"" not in stub or
                     "url=" + target not in stub):
                 raise SystemExit("Redirect page invalid: " + str(page_path))
     print("Created", len(PAGES)-1, "clean public routes,", len(REDIRECTS),

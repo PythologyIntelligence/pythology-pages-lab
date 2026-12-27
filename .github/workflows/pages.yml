@@ -476,7 +476,7 @@ jobs:
       - name: Checkout reviewed site design for artifact-only overlay
         uses: actions/checkout@v4
         with:
-          ref: dc2cbcb900092f0674dba9be8625f1f97e942de5
+          ref: 2ef8e7e1015af3d6a53d4212283486b6e24f6fe4
           path: .site-redesign
           persist-credentials: false
 
@@ -491,6 +491,9 @@ jobs:
           test -s _site/ecological.html
           test -s _site/argus.html
           test -s _site/forecast-ledger.html
+          test -s _site/ecowatch-nz.html
+          test -s _site/poseidon.html
+          grep -Fq 'id="ecowatch-nz-protected-waters"' _site/ecological.html
           grep -Fq 'http-equiv="refresh"' _site/prometheus.html
           grep -Fq 'http-equiv="refresh"' _site/chathams.html
 
@@ -520,7 +523,7 @@ jobs:
           grep -Fq 'href="subterranean/"' _site/enviroarc.html
           grep -Fq 'href="weather-lab/"' _site/enviroarc.html
           # Folded pages keep one clean address each and redirect to the new page.
-          for slug in chathams prometheus-research forecast-ledger physical-systems prometheus-biology prometheus; do
+          for slug in chathams prometheus-research forecast-ledger physical-systems prometheus-biology prometheus ecowatch-nz poseidon; do
             [[ -s "_site/$slug/index.html" ]] || { echo "Missing redirect route: $slug" >&2; exit 1; }
             grep -Fq 'http-equiv="refresh"' "_site/$slug/index.html"
             grep -Fq 'name="robots" content="noindex' "_site/$slug/index.html"
@@ -529,6 +532,8 @@ jobs:
           grep -Fq 'url=ecological/' _site/chathams.html
           grep -Fq 'url=environmental/' _site/prometheus.html
           grep -Fq 'url=environmental/#evidence' _site/forecast-ledger.html
+          grep -Fq 'url=https://poseidon.pythology.co.nz/' _site/ecowatch-nz.html
+          grep -Fq 'url=ecowatch-nz/' _site/poseidon.html
           rm -rf _site/archive-research
           [[ ! -e _site/archive-research ]] || { echo "archive-research mirrors must not be published" >&2; exit 1; }
           echo 'Clean public addresses staged; folded routes redirect; legacy .html documents preserved.'
