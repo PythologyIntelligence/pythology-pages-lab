@@ -20,7 +20,7 @@ jobs:
       - name: Checkout pinned redesign without production branch changes
         uses: actions/checkout@v4
         with:
-          ref: 2ef8e7e1015af3d6a53d4212283486b6e24f6fe4
+          ref: 17a1f6088f76da2d2838ed9f95e6ed72d5812048
           path: .site-redesign
           persist-credentials: false
       - name: Build offline static artifact and preserve former evidence pages

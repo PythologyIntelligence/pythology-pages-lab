@@ -52,7 +52,7 @@ REDIRECTS = {
     "physical-systems.html": "environmental/",
     "prometheus-biology.html": "biological/#prometheus-biology",
     "prometheus.html": "environmental/",
-    "ecowatch-nz.html": "https://poseidon.pythology.co.nz/",
+    "ecowatch-nz.html": "https://ecowatchnz.pythology.co.nz/",
     "poseidon.html": "ecowatch-nz/",
 }
 ATTR = re.compile(r'(?P<head>\bhref\s*=\s*)(?P<quote>["\'])(?P<url>.*?)(?P=quote)', re.I | re.S)
