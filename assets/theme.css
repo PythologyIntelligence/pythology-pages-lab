@@ -329,3 +329,15 @@ body.px-page a:focus-visible,button:focus-visible{outline:3px solid var(--px-gol
 .px-argus-note p{margin:0;font-size:15px;line-height:1.7}
 @media(max-width:760px){.px-domain-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.px-results-table td:first-child,.px-results-table td:nth-child(2){width:auto}}
 @media(max-width:460px){.px-domain-grid{grid-template-columns:1fr}.px-argus-note{padding:24px 22px}}
+
+/* stacked results cards on phones */
+@media(max-width:760px){
+.px-results-table{display:block;min-width:0;background:transparent}
+.px-results-table thead{display:none}
+.px-results-table tbody{display:grid;gap:14px}
+.px-results-table tr{display:block;background:#fff;border:1px solid #d7e5ec;border-radius:16px;padding:18px 18px 16px}
+.px-results-table td{display:block;border:0;padding:0;background:transparent!important}
+.px-results-table td:first-child{width:auto;font-size:16px;margin-bottom:8px}
+.px-results-table td:nth-child(2){width:auto;margin-bottom:10px}
+.px-results-table td:last-child{font-size:14px;line-height:1.65}
+}
