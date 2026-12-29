@@ -1,19 +1,19 @@
 {
   "causal_assessment_count": 25,
   "causal_mechanism_pack": "heat-wildfire-infrastructure.v0.1",
-  "cycle_completed_at": "2026-12-29T12:27:58+00:00",
+  "cycle_completed_at": "2026-12-29T20:14:57+00:00",
   "cycle_scoped_source": true,
-  "cycle_started_at": "2026-12-29T12:12:11+00:00",
+  "cycle_started_at": "2026-12-29T20:12:15+00:00",
   "degraded": true,
   "engine_count": 9,
   "engine_counts": {
     "atmosphere": 0,
     "cryosphere": 6,
-    "geopolitical_conflict": 14,
+    "geopolitical_conflict": 10,
     "infrastructure_risk": 0,
     "neo": 8,
     "ocean": 10,
-    "seismic": 9,
+    "seismic": 7,
     "space_weather": 1,
     "volcanic": 12,
     "wildfire_flood_landslide": 30
@@ -30,9 +30,9 @@
     "volcanic",
     "wildfire_flood_landslide"
   ],
-  "event_count": 92,
+  "event_count": 93,
   "event_intelligence": {
-    "assessment_count": 61,
+    "assessment_count": 55,
     "autonomous": true,
     "degraded": false,
     "deterministic": true,
@@ -42,11 +42,11 @@
       "active_severe_storm": 1,
       "active_wildfire": 25,
       "armed_conflict": 1,
-      "earthquake": 9,
-      "humanitarian_crisis": 13,
+      "earthquake": 7,
+      "humanitarian_crisis": 9,
       "volcanic_alert": 2
     },
-    "generated": "2026-12-29T12:33:17+00:00",
+    "generated": "2026-12-29T20:26:09+00:00",
     "model_generated": false,
     "schema": "earthnet.event-intelligence-status.v0.1",
     "supported_event_types": [
@@ -70,23 +70,23 @@
     "trend_counts": {
       "improving": 1,
       "new": 6,
-      "stable": 50,
-      "updated": 4
+      "stable": 46,
+      "updated": 2
     }
   },
   "expired_quakes_hidden": 0,
   "failed_engines": {
-    "atmosphere": "Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=40.4&longitude=-3.7&hourly=temperature_2m,apparent_temperature,precipitation,wind_speed_10m,wind_gusts_10m,cape,relative_humidity_2m,surface_pressure&forecast_days=1&timezone=UTC | Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=29.8&longitude=-95.4&hourly=temperature_2m,apparent_temperature,precipitation,wind_speed_10m,wind_gusts_10m,cape,relative_humidity_2m,surface_pressure&",
-    "infrastructure_risk": "Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=40.4&longitude=-3.7&hourly=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m&forecast_days=1&timezone=UTC | Transient provider response 429 for https://api.open-meteo.com/v1/forecast?latitude=41.9&longitude=12.5&hourly=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m&forecast_days=1&timezone=UTC | Transient provider response 429 for https://api.open-meteo.com/v1/foreca"
+    "atmosphere": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-40.9,-27.0,35.5,29.8,36.8,40.4,41.9,38.0,35.7,19.1,45.0,14.0&longitude=174.9,152.0,-97.5,-95.4,-119.4,-3.7,12.5,23.7,139.7,72.9,-35.0,0.0&hourly=temperature_2m,apparent_temperature,precipitation,wind_speed_10m,wind_gusts_10m,cape,relative_humidity_2m,surface_pressure&forecast_days=1&timezone=UTC",
+    "infrastructure_risk": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=40.4,41.9,38.0,48.9,28.6,24.7,33.4,-23.5,35.7,-33.9&longitude=-3.7,12.5,23.7,2.35,77.2,46.7,-112.1,-46.6,139.7,151.2&hourly=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m&forecast_days=1&timezone=UTC"
   },
-  "generated": "2026-12-29T12:30:24+00:00",
+  "generated": "2026-12-29T20:17:37+00:00",
   "live_data_plane": {
     "branch": "main",
-    "prepared_at": "2026-12-29T12:33:17+00:00",
+    "prepared_at": "2026-12-29T20:26:09+00:00",
     "provider": "github-repository",
     "publication_mode": "canonical_static_snapshot",
     "published": true,
-    "published_at": "2026-12-29T12:33:25+00:00",
+    "published_at": "2026-12-29T20:26:27+00:00",
     "repository": "PythologyIntelligence/pythology-pages-lab",
     "runner_local_media_assets_stripped": 5,
     "runner_local_satellite_assets_stripped": 0,
@@ -95,7 +95,7 @@
   "media": {
     "autonomous": true,
     "collected_record_count": 5,
-    "generated": "2026-12-29T12:33:17+00:00",
+    "generated": "2026-12-29T20:26:09+00:00",
     "local_image_count": 5,
     "neo_lookup_count": 0,
     "provider_errors": [],
@@ -111,7 +111,7 @@
       "degraded": true,
       "enabled": true,
       "event_type_counts": {
-        "atlas_river_state": 1
+        "atlas_river_state": 2
       },
       "feeds": {
         "atmospheric_rivers": {
@@ -136,7 +136,7 @@
         },
         "rivers": {
           "error": null,
-          "observations": 1,
+          "observations": 2,
           "ok": true
         },
         "weather_gauges": {
@@ -145,12 +145,12 @@
           "ok": true
         }
       },
-      "observation_count": 1
+      "observation_count": 2
     },
     "calibration": {
       "automatic_weight_updates": false,
-      "brier_score": 0.150812,
-      "calibrated_forecast_count": 147,
+      "brier_score": 0.150538,
+      "calibrated_forecast_count": 148,
       "confidence_bins": {
         "20-40": {
           "confirmed": 3,
@@ -163,13 +163,13 @@
           "observed_frequency": 0.286
         },
         "60-80": {
-          "confirmed": 47,
-          "count": 49,
-          "observed_frequency": 0.959
+          "confirmed": 48,
+          "count": 50,
+          "observed_frequency": 0.96
         }
       },
-      "confirmed_count": 64,
-      "hit_rate": 0.37,
+      "confirmed_count": 65,
+      "hit_rate": 0.374,
       "mechanism_calibration": {
         "heat-wildfire-infrastructure.v0.1::heat-dryness-fire-infrastructure": {
           "brier_score": 0.099918,
@@ -200,9 +200,9 @@
           "resolved_count": 21
         },
         "prometheus.official_volcanic_unrest_continuation.policy::policy-primary": {
-          "brier_score": 0.100341,
+          "brier_score": 0.100418,
           "claim_boundary": "Mechanism calibration scores prospective consequences associated with the mechanism. It does not establish causal truth from forecast outcomes alone.",
-          "consistent_count": 34,
+          "consistent_count": 35,
           "inconsistent_count": 0,
           "mean_committed_probability": 0.683,
           "mechanism_id": "policy-primary",
@@ -211,7 +211,7 @@
             "volcanic_unrest_persists_or_escalates"
           ],
           "predictive_consistency_rate": 1.0,
-          "resolved_count": 34
+          "resolved_count": 35
         },
         "prometheus.rain_to_flood.policy::policy-primary": {
           "brier_score": 0.096721,
@@ -228,13 +228,13 @@
           "resolved_count": 4
         }
       },
-      "mechanism_evaluated_forecast_count": 76,
+      "mechanism_evaluated_forecast_count": 77,
       "miss_taxonomy_counts": {
         "evidence_error": 44,
         "pure_chance": 1
       },
       "not_observed_count": 109,
-      "resolved_count": 173
+      "resolved_count": 174
     },
     "claim_boundary": "Prometheus is in live validation. A forecast is a falsifiable, timestamped research assessment, not an official warning or emergency instruction. Mechanism-level scoring measures prospective predictive consistency; a hit does not prove causation and a miss does not automatically falsify the mechanism. Engines without a pre-declared testable policy contribute memory but do not generate speculative forecasts.",
     "ecowatch": {
@@ -259,34 +259,34 @@
         "observations": 27,
         "ok": true
       },
-      "generated": "2026-12-28T17:05:27.395Z",
-      "material_count": 13,
+      "generated": "2026-12-29T17:09:42.472Z",
+      "material_count": 14,
       "observation_count": 27,
       "period": "2026-11"
     },
     "evidence": {
-      "forecast_receipts_created": 1,
-      "ledger_records": 356,
-      "outcome_receipts_created": 0
+      "forecast_receipts_created": 0,
+      "ledger_records": 357,
+      "outcome_receipts_created": 1
     },
     "evidence_git": {
       "commit": null,
       "error": null,
       "state": "not_github_actions"
     },
-    "generated": "2026-12-29T12:31:12+00:00",
+    "generated": "2026-12-29T20:20:43+00:00",
     "ledger_records_appended": 1,
     "mode": "live_validation",
     "model_version": "prometheus-core.v0.2",
-    "new_forecast_count": 1,
+    "new_forecast_count": 0,
     "observation_sources": {
-      "atlas": 1,
-      "earthnet": 92,
+      "atlas": 2,
+      "earthnet": 93,
       "ecowatch": 27,
       "seismic": 18
     },
-    "open_forecast_count": 1,
-    "resolved_forecast_count": 0,
+    "open_forecast_count": 0,
+    "resolved_forecast_count": 1,
     "slack": "disabled",
     "slack_error": null,
     "slack_messages_sent": 0
@@ -297,15 +297,15 @@
     "cache_hit": false,
     "degraded": false,
     "error": null,
-    "generated": "2026-12-29T12:32:55+00:00",
+    "generated": "2026-12-29T20:25:33+00:00",
     "geography_mismatch_removed": 1,
     "image_event_count": 1,
     "lookback_hours": 96,
-    "matched_event_count": 18,
-    "matched_report_count": 23,
-    "primary_geopolitical_context_count": 14,
+    "matched_event_count": 13,
+    "matched_report_count": 16,
+    "primary_geopolitical_context_count": 10,
     "provider": "ReliefWeb / UN OCHA",
-    "reports_considered": 40,
+    "reports_considered": 46,
     "schema": "earthnet.reliefweb-status.v0.1"
   },
   "satellite": {
@@ -320,6 +320,6 @@
   },
   "schema": "earthnet.snapshot.v3",
   "source_file": "current_cycle_events.jsonl",
-  "source_record_count": 92,
+  "source_record_count": 93,
   "success": false
 }
