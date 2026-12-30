@@ -1,7 +1,40 @@
 {
   "active": true,
-  "alert_count": 2,
+  "alert_count": 3,
   "alerts": [
+    {
+      "candidate": false,
+      "families": [
+        "volcanic seismicity"
+      ],
+      "id": "86127db9360393ef",
+      "kinds": [
+        "volcanic"
+      ],
+      "latitude": -37.52,
+      "longitude": 177.18,
+      "measurements": [
+        {
+          "direction": "higher",
+          "family": "volcanic seismicity",
+          "score_sigma": null,
+          "summary": "4 reviewed events in 2 days · 4.8× guarded baseline rate"
+        }
+      ],
+      "name": "Whakaari / White Island",
+      "observed_at": "2026-12-30T11:37:04+00:00",
+      "official_status": {
+        "aviation_colour_code": "Yellow",
+        "level": 2
+      },
+      "research_only": true,
+      "safety": "EarthNet research signal only — not an eruption prediction or public warning. GeoNet and NEMA remain the authoritative sources for volcanic status and safety in New Zealand.",
+      "summary": "volcanic seismicity: 4 reviewed events in 2 days · 4.8× guarded baseline rate",
+      "suppressed_families": [],
+      "suppression_candidate": false,
+      "title": "Volcanic activity change — Whakaari / White Island",
+      "volcano_id": "whakaariwhiteisland"
+    },
     {
       "candidate": false,
       "families": [
@@ -22,7 +55,7 @@
         }
       ],
       "name": "Ruapehu",
-      "observed_at": "2026-12-29T23:37:19+00:00",
+      "observed_at": "2026-12-30T11:37:04+00:00",
       "official_status": {
         "aviation_colour_code": "Green",
         "level": 1
@@ -55,7 +88,7 @@
         }
       ],
       "name": "Raoul Island",
-      "observed_at": "2026-12-29T23:37:19+00:00",
+      "observed_at": "2026-12-30T11:37:04+00:00",
       "official_status": {
         "aviation_colour_code": "Green",
         "level": 0
@@ -71,7 +104,7 @@
       "volcano_id": "kermadec-islands"
     }
   ],
-  "generated": "2026-12-29T23:45:23+00:00",
+  "generated": "2026-12-30T11:38:57+00:00",
   "research_only": true,
   "safety": "EarthNet research signal only — not an eruption prediction or public warning. GeoNet and NEMA remain the authoritative sources for volcanic status and safety in New Zealand.",
   "schema": "earthnet.volcano-pulse-web.v0.1"
