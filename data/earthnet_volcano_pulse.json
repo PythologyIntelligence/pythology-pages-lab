@@ -1,40 +1,7 @@
 {
   "active": true,
-  "alert_count": 2,
+  "alert_count": 1,
   "alerts": [
-    {
-      "candidate": false,
-      "families": [
-        "volcanic seismicity"
-      ],
-      "id": "86127db9360393ef",
-      "kinds": [
-        "volcanic"
-      ],
-      "latitude": -37.52,
-      "longitude": 177.18,
-      "measurements": [
-        {
-          "direction": "higher",
-          "family": "volcanic seismicity",
-          "score_sigma": null,
-          "summary": "5 reviewed events in 2 days · 6.0× guarded baseline rate"
-        }
-      ],
-      "name": "Whakaari / White Island",
-      "observed_at": "2026-12-30T23:37:03+00:00",
-      "official_status": {
-        "aviation_colour_code": "Yellow",
-        "level": 2
-      },
-      "research_only": true,
-      "safety": "EarthNet research signal only — not an eruption prediction or public warning. GeoNet and NEMA remain the authoritative sources for volcanic status and safety in New Zealand.",
-      "summary": "volcanic seismicity: 5 reviewed events in 2 days · 6.0× guarded baseline rate",
-      "suppressed_families": [],
-      "suppression_candidate": false,
-      "title": "Volcanic activity change — Whakaari / White Island",
-      "volcano_id": "whakaariwhiteisland"
-    },
     {
       "candidate": false,
       "families": [
@@ -51,25 +18,25 @@
           "direction": "higher",
           "family": "volcanic seismicity",
           "score_sigma": null,
-          "summary": "5 reviewed events in 2 days · 2.0× guarded baseline rate"
+          "summary": "6 reviewed events in 2 days · 2.4× guarded baseline rate"
         }
       ],
       "name": "Ruapehu",
-      "observed_at": "2026-12-30T23:37:03+00:00",
+      "observed_at": "2026-12-31T11:37:03+00:00",
       "official_status": {
         "aviation_colour_code": "Green",
         "level": 1
       },
       "research_only": true,
       "safety": "EarthNet research signal only — not an eruption prediction or public warning. GeoNet and NEMA remain the authoritative sources for volcanic status and safety in New Zealand.",
-      "summary": "volcanic seismicity: 5 reviewed events in 2 days · 2.0× guarded baseline rate",
+      "summary": "volcanic seismicity: 6 reviewed events in 2 days · 2.4× guarded baseline rate",
       "suppressed_families": [],
       "suppression_candidate": false,
       "title": "Volcanic activity change — Ruapehu",
       "volcano_id": "ruapehu"
     }
   ],
-  "generated": "2026-12-30T23:38:45+00:00",
+  "generated": "2026-12-31T11:38:54+00:00",
   "research_only": true,
   "safety": "EarthNet research signal only — not an eruption prediction or public warning. GeoNet and NEMA remain the authoritative sources for volcanic status and safety in New Zealand.",
   "schema": "earthnet.volcano-pulse-web.v0.1"
