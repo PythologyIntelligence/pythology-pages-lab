@@ -5,38 +5,38 @@
     {
       "candidate": false,
       "families": [
-        "volcanic seismicity"
+        "ground deformation"
       ],
-      "id": "cc0f91b118f6f70a",
+      "id": "d5af5fa3b431bdb0",
       "kinds": [
         "volcanic"
       ],
-      "latitude": -39.28,
-      "longitude": 175.57,
+      "latitude": -29.27,
+      "longitude": -177.92,
       "measurements": [
         {
           "direction": "higher",
-          "family": "volcanic seismicity",
-          "score_sigma": null,
-          "summary": "6 reviewed events in 2 days · 2.4× guarded baseline rate"
+          "family": "ground deformation",
+          "score_sigma": 4.2784810126582276,
+          "summary": "4.28σ higher vs its 30-day baseline"
         }
       ],
-      "name": "Ruapehu",
-      "observed_at": "2026-12-31T11:37:03+00:00",
+      "name": "Raoul Island",
+      "observed_at": "2026-12-31T23:37:03+00:00",
       "official_status": {
         "aviation_colour_code": "Green",
-        "level": 1
+        "level": 0
       },
       "research_only": true,
       "safety": "EarthNet research signal only — not an eruption prediction or public warning. GeoNet and NEMA remain the authoritative sources for volcanic status and safety in New Zealand.",
-      "summary": "volcanic seismicity: 6 reviewed events in 2 days · 2.4× guarded baseline rate",
+      "summary": "ground deformation: 4.28σ higher vs its 30-day baseline",
       "suppressed_families": [],
       "suppression_candidate": false,
-      "title": "Volcanic activity change — Ruapehu",
-      "volcano_id": "ruapehu"
+      "title": "Volcanic activity change — Raoul Island",
+      "volcano_id": "kermadec-islands"
     }
   ],
-  "generated": "2026-12-31T11:38:54+00:00",
+  "generated": "2026-12-31T23:38:47+00:00",
   "research_only": true,
   "safety": "EarthNet research signal only — not an eruption prediction or public warning. GeoNet and NEMA remain the authoritative sources for volcanic status and safety in New Zealand.",
   "schema": "earthnet.volcano-pulse-web.v0.1"
