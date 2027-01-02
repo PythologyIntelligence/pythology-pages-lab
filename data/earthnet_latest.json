@@ -1,25 +1,25 @@
 [
   {
-    "at": "2027-01-01T20:12:15+00:00",
+    "at": "2027-01-02T04:12:27+00:00",
     "causal": null,
     "cf": 0.75,
-    "d": "SST: 30.2°C (anomaly +4.2°C — EXTREME warm anomaly). Waves: 2.7 m max. Current: avg 3.39 m/s. Core ENSO monitoring region. SST anomaly here defines El Niño/La Niña state.",
+    "d": "SST: 30.6°C (anomaly +4.5°C — EXTREME warm anomaly). Waves: 2.4 m max. Current: avg 3.81 m/s. Core ENSO monitoring region. SST anomaly here defines El Niño/La Niña state.",
     "e": "ocean",
     "et": "sst_anomaly",
     "f": {
       "anomaly_class": "EXTREME warm anomaly",
-      "avg_current_ms": 3.39,
-      "avg_sst_c": 30.18,
+      "avg_current_ms": 3.81,
+      "avg_sst_c": 30.55,
       "baseline_sst_c": 26.0,
       "context": "Core ENSO monitoring region. SST anomaly here defines El Niño/La Niña state.",
-      "max_current_ms": 3.9,
-      "max_sst_c": 30.5,
-      "max_swell_m": 2.5,
-      "max_wave_m": 2.72,
+      "max_current_ms": 4.3,
+      "max_sst_c": 31.0,
+      "max_swell_m": 2.0,
+      "max_wave_m": 2.44,
       "source": "Open-Meteo Marine",
-      "sst_anomaly_c": 4.18
+      "sst_anomaly_c": 4.55
     },
-    "id": "57abb392b79c9dbf",
+    "id": "2780b35baf09cc3a",
     "la": 0.0,
     "lo": -140.0,
     "media": [],
@@ -32,26 +32,26 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:15+00:00",
+    "at": "2027-01-02T04:12:27+00:00",
     "causal": null,
     "cf": 0.75,
-    "d": "SST: 18.9°C (anomaly +4.9°C — EXTREME warm anomaly). Waves: 3.6 m max. Current: avg 1.60 m/s. Regional marine conditions near NZ. Marine heatwaves affect fisheries and weather.",
+    "d": "SST: 18.8°C (anomaly +4.8°C — EXTREME warm anomaly). Waves: 3.1 m max. Current: avg 1.00 m/s. Regional marine conditions near NZ. Marine heatwaves affect fisheries and weather.",
     "e": "ocean",
     "et": "sst_anomaly",
     "f": {
       "anomaly_class": "EXTREME warm anomaly",
-      "avg_current_ms": 1.6,
-      "avg_sst_c": 18.92,
+      "avg_current_ms": 1.0,
+      "avg_sst_c": 18.8,
       "baseline_sst_c": 14.0,
       "context": "Regional marine conditions near NZ. Marine heatwaves affect fisheries and weather.",
-      "max_current_ms": 1.9,
-      "max_sst_c": 19.0,
-      "max_swell_m": 3.44,
-      "max_wave_m": 3.62,
+      "max_current_ms": 1.5,
+      "max_sst_c": 18.9,
+      "max_swell_m": 2.78,
+      "max_wave_m": 3.08,
       "source": "Open-Meteo Marine",
-      "sst_anomaly_c": 4.92
+      "sst_anomaly_c": 4.8
     },
-    "id": "d4cfd27100cd905b",
+    "id": "e016d0660f5d23eb",
     "la": -40.0,
     "lo": 165.0,
     "media": [],
@@ -64,7 +64,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:11+00:00",
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Near pass (very small) — 2026 YM3 (~6–14 m). Closest approach: 614,741 km (1.60 lunar distances) at 7.3 km/s. Approach time: 2027-01-02T05:10:00+00:00. A close approach listing is not itself an impact prediction.",
@@ -114,26 +114,26 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:15+00:00",
+    "at": "2027-01-02T04:12:27+00:00",
     "causal": null,
     "cf": 0.75,
-    "d": "SST: 6.4°C (anomaly -3.6°C — EXTREME cold anomaly). Waves: 3.1 m max. Current: avg 0.53 m/s. AMOC cold blob region. Anomalous cooling here is a fingerprint of AMOC weakening.",
+    "d": "SST: 6.4°C (anomaly -3.6°C — EXTREME cold anomaly). Waves: 3.1 m max. Current: avg 0.47 m/s. AMOC cold blob region. Anomalous cooling here is a fingerprint of AMOC weakening.",
     "e": "ocean",
     "et": "sst_anomaly",
     "f": {
       "anomaly_class": "EXTREME cold anomaly",
-      "avg_current_ms": 0.53,
+      "avg_current_ms": 0.47,
       "avg_sst_c": 6.4,
       "baseline_sst_c": 10.0,
       "context": "AMOC cold blob region. Anomalous cooling here is a fingerprint of AMOC weakening.",
       "max_current_ms": 0.8,
       "max_sst_c": 6.4,
-      "max_swell_m": 2.22,
-      "max_wave_m": 3.08,
+      "max_swell_m": 2.14,
+      "max_wave_m": 3.14,
       "source": "Open-Meteo Marine",
       "sst_anomaly_c": -3.6
     },
-    "id": "8366eb10d41e063c",
+    "id": "f13bbdb2f7258f5a",
     "la": 55.0,
     "lo": -35.0,
     "media": [],
@@ -146,7 +146,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:11+00:00",
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Near pass (small) — 2026 XP5 (~20–51 m). Closest approach: 843,391 km (2.19 lunar distances) at 7.2 km/s. Approach time: 2027-01-03T15:40:00+00:00. A close approach listing is not itself an impact prediction.",
@@ -177,21 +177,7 @@
     "id": "jpl-cad-2026 XP5-2027-Jan-03-15:40",
     "la": null,
     "lo": null,
-    "media": [
-      {
-        "attribution": "NASA/JPL-Caltech",
-        "captured_for_event_at": "2027-01-01T20:13:30+00:00",
-        "claim_boundary": "EarthNet will not substitute a generic asteroid image for this named object. Close-approach geometry remains sourced from NASA/JPL CNEOS.",
-        "designation": "2026 XP5",
-        "media_type": "source_note",
-        "provider": "NASA/JPL CNEOS",
-        "representation": "no_verified_object_image",
-        "schema": "earthnet.media.v0.1",
-        "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XP5",
-        "title": "No verified NASA image matched 2026 XP5",
-        "verified_object_match": false
-      }
-    ],
+    "media": [],
     "r": "Near Earth",
     "schema": "earthnet.event.v3",
     "sources": [
@@ -210,7 +196,39 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:11+00:00",
+    "at": "2027-01-02T04:12:27+00:00",
+    "causal": null,
+    "cf": 0.75,
+    "d": "SST: 12.6°C (anomaly -3.4°C — EXTREME cold anomaly). Waves: 3.2 m max. Current: avg 1.03 m/s. Primary AMOC monitoring point. Weakening current velocity signals potential AMOC slowdown.",
+    "e": "ocean",
+    "et": "sst_anomaly",
+    "f": {
+      "anomaly_class": "EXTREME cold anomaly",
+      "avg_current_ms": 1.03,
+      "avg_sst_c": 12.6,
+      "baseline_sst_c": 16.0,
+      "context": "Primary AMOC monitoring point. Weakening current velocity signals potential AMOC slowdown.",
+      "max_current_ms": 1.4,
+      "max_sst_c": 12.6,
+      "max_swell_m": 2.06,
+      "max_wave_m": 3.22,
+      "source": "Open-Meteo Marine",
+      "sst_anomaly_c": -3.4
+    },
+    "id": "6349468c2a64586a",
+    "la": 45.0,
+    "lo": -35.0,
+    "media": [],
+    "r": "North Atlantic Current",
+    "schema": "earthnet.event.v3",
+    "sources": [],
+    "status": "active",
+    "sv": 88.0,
+    "t": "North Atlantic Current",
+    "until": null
+  },
+  {
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Moderate pass (very small) — 2026 YS3 (~9–23 m). Closest approach: 1,262,492 km (3.28 lunar distances) at 3.8 km/s. Approach time: 2027-01-05T06:01:00+00:00. A close approach listing is not itself an impact prediction.",
@@ -260,64 +278,73 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:12+00:00",
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
-    "cf": 0.75,
-    "d": "Tokyo, Japan: wind gusts up to 86 km/h.",
-    "e": "atmosphere",
-    "et": "severe_wind_risk",
+    "cf": 0.9,
+    "d": "Moderate pass (small) — 2027 AB (~17–42 m). Closest approach: 1,647,866 km (4.29 lunar distances) at 12.5 km/s. Approach time: 2027-01-04T10:31:00+00:00. A close approach listing is not itself an impact prediction.",
+    "e": "neo",
+    "et": "close_approach",
     "f": {
-      "max_gust_kmh": 86.4,
-      "source": "Open-Meteo"
+      "approach_time": "2027-01-04T10:31:00+00:00",
+      "approach_time_raw": "2027-Jan-04 10:31",
+      "designation": "2027 AB",
+      "distance_au": 0.0110153067036154,
+      "distance_km": 1647866,
+      "estimated_diameter_max_m": 42.4,
+      "estimated_diameter_min_m": 16.9,
+      "estimated_size": "~17–42 m",
+      "h_magnitude": 25.978,
+      "impact_risk_note": "NASA/JPL close approach data records proximity. It does not by itself indicate that an Earth impact is predicted.",
+      "lunar_distances": 4.29,
+      "official_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2027%20AB",
+      "source": "NASA/JPL CNEOS",
+      "source_urls": [
+        "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2027%20AB",
+        "https://cneos.jpl.nasa.gov/ca/"
+      ],
+      "status": "scheduled close approach",
+      "threat_class": "Moderate pass (small)",
+      "velocity_kms": 12.5386763079921
     },
-    "id": "9e80c3c80bd726a9",
-    "la": 35.7,
-    "lo": 139.7,
-    "media": [],
-    "r": "Tokyo, Japan",
+    "id": "jpl-cad-2027 AB-2027-Jan-04-10:31",
+    "la": null,
+    "lo": null,
+    "media": [
+      {
+        "attribution": "NASA/JPL-Caltech",
+        "captured_for_event_at": "2027-01-02T04:13:02+00:00",
+        "claim_boundary": "EarthNet will not substitute a generic asteroid image for this named object. Close-approach geometry remains sourced from NASA/JPL CNEOS.",
+        "designation": "2027 AB",
+        "media_type": "source_note",
+        "provider": "NASA/JPL CNEOS",
+        "representation": "no_verified_object_image",
+        "schema": "earthnet.media.v0.1",
+        "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2027%20AB",
+        "title": "No verified NASA image matched 2027 AB",
+        "verified_object_match": false
+      }
+    ],
+    "r": "Near Earth",
     "schema": "earthnet.event.v3",
-    "sources": [],
-    "status": "active",
-    "sv": 86.4,
-    "t": "Severe wind — Tokyo, Japan",
+    "sources": [
+      {
+        "name": "NASA/JPL CNEOS",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2027%20AB"
+      },
+      {
+        "name": "NASA/JPL CNEOS evidence",
+        "url": "https://cneos.jpl.nasa.gov/ca/"
+      }
+    ],
+    "status": "scheduled close approach",
+    "sv": 82.37550927421536,
+    "t": "2027 AB — Moderate pass (small)",
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:15+00:00",
-    "causal": null,
-    "cf": 0.75,
-    "d": "SST: 12.7°C (anomaly -3.3°C — EXTREME cold anomaly). Waves: 3.0 m max. Current: avg 1.14 m/s. Primary AMOC monitoring point. Weakening current velocity signals potential AMOC slowdown.",
-    "e": "ocean",
-    "et": "sst_anomaly",
-    "f": {
-      "anomaly_class": "EXTREME cold anomaly",
-      "avg_current_ms": 1.14,
-      "avg_sst_c": 12.7,
-      "baseline_sst_c": 16.0,
-      "context": "Primary AMOC monitoring point. Weakening current velocity signals potential AMOC slowdown.",
-      "max_current_ms": 1.5,
-      "max_sst_c": 12.8,
-      "max_swell_m": 2.24,
-      "max_wave_m": 3.0,
-      "source": "Open-Meteo Marine",
-      "sst_anomaly_c": -3.3
-    },
-    "id": "48aea9b4d1c2bf94",
-    "la": 45.0,
-    "lo": -35.0,
-    "media": [],
-    "r": "North Atlantic Current",
-    "schema": "earthnet.event.v3",
-    "sources": [],
-    "status": "active",
-    "sv": 86.0,
-    "t": "North Atlantic Current",
-    "until": null
-  },
-  {
-    "at": "2027-01-01T20:12:12+00:00",
+    "at": "2027-01-02T04:12:24+00:00",
     "causal": {
-      "assessment_id": "6e50cc7497e4e949a3",
+      "assessment_id": "dee18e42a91177a9a0",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -331,7 +358,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Heat is elevated; downstream impacts are not yet independently corroborated",
       "hypotheses": [
         {
@@ -370,24 +397,24 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "41c210186382ee61",
+      "target_event_id": "87236b4e5e529718",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
       ]
     },
     "cf": 0.8,
-    "d": "Mumbai, India: 36.1°C (feels like 37.6°C). Min humidity 28%. Notable heat — monitor for escalation",
+    "d": "Mumbai, India: 36.7°C (feels like 38.0°C). Min humidity 25%. Notable heat — monitor for escalation",
     "e": "atmosphere",
     "et": "heat_risk",
     "f": {
       "heat_impact": "Notable heat — monitor for escalation",
-      "max_apparent_c": 37.6,
-      "max_temp_c": 36.1,
-      "min_humidity_pct": 28,
+      "max_apparent_c": 38.0,
+      "max_temp_c": 36.7,
+      "min_humidity_pct": 25,
       "source": "Open-Meteo"
     },
-    "id": "41c210186382ee61",
+    "id": "87236b4e5e529718",
     "la": 19.1,
     "lo": 72.9,
     "media": [],
@@ -395,143 +422,12 @@
     "schema": "earthnet.event.v3",
     "sources": [],
     "status": "active",
-    "sv": 79.42000000000002,
+    "sv": 80.74000000000001,
     "t": "Heat risk — Mumbai, India",
     "until": null
   },
   {
-    "at": "2026-12-31T17:44:14+00:00",
-    "causal": null,
-    "cf": 0.7200000000000001,
-    "d": "ReliefWeb-curated reporting indicates humanitarian crisis affecting Haiti. Latest report: Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026). EarthNet found 1 relevant report from 1 humanitarian source",
-    "e": "geopolitical_conflict",
-    "et": "humanitarian_crisis",
-    "f": {
-      "evidence_boundary": "Reported and curated regional intelligence; not tactical military tracking and not independent proof of every claim in source reporting.",
-      "impact_domains": [
-        "health",
-        "population",
-        "transport",
-        "water"
-      ],
-      "latest_report_id": "4244915",
-      "latest_report_title": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)",
-      "location_precision": "country_or_region",
-      "media_domains": [],
-      "media_signal_count": 0,
-      "official_url": "https://reliefweb.int/node/4244915",
-      "reliefweb": {
-        "attribution_required": true,
-        "evidence_boundary": "This geopolitical event was created from the cited ReliefWeb report. EarthNet preserves that primary attribution and does not substitute a fuzzy secondary match.",
-        "image": null,
-        "latest_report_date": "2026-12-31T17:44:14+00:00",
-        "latest_report_title": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)",
-        "latest_report_url": "https://reliefweb.int/node/4244915",
-        "match_score": 100.0,
-        "matched_at": "2026-12-31T17:44:14+00:00",
-        "primary_event_context": true,
-        "provider": "ReliefWeb / UN OCHA",
-        "report_count": 1,
-        "reports": [
-          {
-            "countries": [
-              "Haiti"
-            ],
-            "date": "2026-12-31T17:44:14+00:00",
-            "id": "4244915",
-            "image": null,
-            "match_score": 100.0,
-            "primary_event_record": true,
-            "sources": [
-              "UN Office for the Coordination of Humanitarian Affairs"
-            ],
-            "summary": "ReliefWeb-curated reporting indicates humanitarian crisis affecting Haiti. Latest report: Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026). EarthNet found 1 relevant report from 1 humanitarian source",
-            "title": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)",
-            "url": "https://reliefweb.int/node/4244915"
-          }
-        ],
-        "schema": "earthnet.reliefweb.v0.1",
-        "source_organisations": [
-          "UN Office for the Coordination of Humanitarian Affairs"
-        ],
-        "source_text": "UN Office for the Coordination of Humanitarian Affairs",
-        "summary": "ReliefWeb-curated reporting indicates humanitarian crisis affecting Haiti. Latest report: Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026). EarthNet found 1 relevant report from 1 humanitarian source"
-      },
-      "report_count": 1,
-      "source": "ReliefWeb / UN OCHA + GDELT source discovery",
-      "source_count": 1,
-      "source_record_id": "haiti:humanitarian_crisis",
-      "source_urls": [
-        "https://reliefweb.int/node/4244915"
-      ],
-      "sources": [
-        "UN Office for the Coordination of Humanitarian Affairs"
-      ],
-      "status": "escalating",
-      "tactical_tracking": false,
-      "trend": "escalating",
-      "verification_status": "curated humanitarian report"
-    },
-    "id": "geopolitical-13ae6fa6e3f626ca7d",
-    "intelligence": {
-      "change": "No material change is confirmed since the previous successful EarthNet cycle.",
-      "change_reasons": [
-        "No material change is confirmed since the previous successful EarthNet cycle."
-      ],
-      "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "geopolitical-13ae6fa6e3f626ca7d",
-      "event_key": "bb02abd7669c80e2b802457d",
-      "evidence": {
-        "evidence_types": [
-          "provider_event_record",
-          "attributed_humanitarian_reporting"
-        ],
-        "freshness": "recent",
-        "latest_evidence_at": "2026-12-31T17:44:14+00:00",
-        "limitations": [],
-        "provider_count": 3,
-        "providers": [
-          "ReliefWeb / UN OCHA + GDELT source discovery",
-          "ReliefWeb / UN OCHA",
-          "UN Office for the Coordination of Humanitarian Affairs"
-        ],
-        "reliefweb_report_count": 1,
-        "satellite_observation_count": 0,
-        "strength": "multi-source",
-        "visual_record_count": 0
-      },
-      "generated_at": "2027-01-01T20:13:30+00:00",
-      "impact": "Humanitarian or civilian consequences are being reported. Latest matched report: “Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)”. Sources include UN Office for the Coordination of Humanitarian Affairs. EarthNet does not treat a single report as proof of every underlying claim.",
-      "mode": "deterministic_evidence_synthesis",
-      "model_generated": false,
-      "schema": "earthnet.event-intelligence.v0.1",
-      "situation": "EarthNet is tracking humanitarian crisis — haiti affecting Haiti; the current event status is escalating. 1 recent ReliefWeb report is matched to this event. Latest matched report: Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026).",
-      "trend": "stable",
-      "uncertainty": "Reporting may be incomplete, delayed, politically contested or difficult to independently verify.",
-      "watch_next": [
-        "Displacement, access and essential-service conditions",
-        "Food, health, shelter and protection requirements",
-        "New multi-source reports and verified operational changes"
-      ]
-    },
-    "la": null,
-    "lo": null,
-    "media": [],
-    "r": "Haiti",
-    "schema": "earthnet.event.v3",
-    "sources": [
-      {
-        "name": "ReliefWeb / UN OCHA + GDELT source discovery",
-        "url": "https://reliefweb.int/node/4244915"
-      }
-    ],
-    "status": "escalating",
-    "sv": 76.0,
-    "t": "Humanitarian Crisis — Haiti",
-    "until": null
-  },
-  {
-    "at": "2027-01-01T20:12:22+00:00",
+    "at": "2027-01-02T04:12:32+00:00",
     "causal": null,
     "cf": 0.85,
     "d": "The Drought notification level is Orange",
@@ -542,7 +438,7 @@
       "gdacs_event_type": "DR",
       "source": "GDACS"
     },
-    "id": "731d5009ecc37145",
+    "id": "0ae4bf4d050bd345",
     "la": 14.402,
     "lo": -88.561,
     "media": [],
@@ -555,7 +451,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:22+00:00",
+    "at": "2027-01-02T04:12:32+00:00",
     "causal": null,
     "cf": 0.85,
     "d": "The Drought notification level is Orange . ReliefWeb humanitarian context: **Nigeria** *Borno State begins relocating over 1,000 IDPs amid protection concerns* On 27 December, humanitarian partners reported that the Borno State Government had begun relocating over 1,000 internally displaced people from Konduga camp to their communities of origin in Bama LGA, providing cash, food and essential household items. The relocation, ongoing as of 29 December, follows the reported closure of four ma",
@@ -572,7 +468,7 @@
         "latest_report_title": "West and Central Africa: Latest Events at a glance (22–28 December 2026)",
         "latest_report_url": "https://reliefweb.int/node/4244814",
         "match_score": 17.0,
-        "matched_at": "2027-01-01T20:13:27+00:00",
+        "matched_at": "2027-01-02T04:12:59+00:00",
         "provider": "ReliefWeb / UN OCHA",
         "report_count": 3,
         "reports": [
@@ -631,7 +527,7 @@
       },
       "source": "GDACS"
     },
-    "id": "40c3ddefd6875f83",
+    "id": "3cd8d61669e81ad5",
     "la": 8.351,
     "lo": 31.169,
     "media": [],
@@ -657,10 +553,10 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:22+00:00",
+    "at": "2027-01-02T04:12:32+00:00",
     "causal": null,
     "cf": 0.85,
-    "d": "The Drought notification level is Orange . ReliefWeb humanitarian context: **Situation:** Heavy rains on 24–25 December 2026 triggered deadly landslides and flooding in Ecuador’s northern Esmeraldas Province, compounding a nationwide El Niño emergency with a reported oil spill in the Teaone and Esmeraldas rivers. At least 17 people have been killed in Esmeraldas and Atacames cantons—with missing persons expected to push the toll higher—and 53,752 people have been affected. Nationally, El Ni",
+    "d": "The Drought notification level is Orange . ReliefWeb humanitarian context: - **Floods:** the Piura River overflowed in Tambogrande and reached almost twice the red alert level on 28 December. Evacuation was advised in critical areas, including parts of La Arena and La Unión. - **Access:** Tambogrande, the hardest-hit district, is cut off. The road between Piura and Tumbes has been closed since 29 December. - **Water:** over 70,000 families in Piura city have gone more than 15 days without r",
     "e": "wildfire_flood_landslide",
     "et": "gdacs_drought",
     "f": {
@@ -669,34 +565,15 @@
       "reliefweb": {
         "attribution_required": true,
         "evidence_boundary": "ReliefWeb provides curated humanitarian reporting and source attribution. EarthNet uses it as contextual evidence, not as independent verification of every claim.",
-        "image": {
-          "copyright": "UNICEF",
-          "thumbnail_url": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/images/reports/0e/bf/0ebfb836-1fa3-4b29-8717-fa053f0a2ec2.webp",
-          "url": "https://reliefweb.int/sites/default/files/styles/large/public/images/reports/0e/bf/0ebfb836-1fa3-4b29-8717-fa053f0a2ec2.webp"
-        },
-        "latest_report_date": "2026-12-30T02:20:06+00:00",
-        "latest_report_title": "Ecuador Floods and Oil Spill El Niño: Emergency in Esmeraldas Province: Flash Update #1 (December 29th 2026)",
-        "latest_report_url": "https://reliefweb.int/node/4244729",
-        "match_score": 16.25,
-        "matched_at": "2027-01-01T20:13:27+00:00",
+        "image": null,
+        "latest_report_date": "2026-12-31T02:45:48+00:00",
+        "latest_report_title": "Heavy Rains and Floods Associated with the El Niño Phenomenon in Peru - Situation Report No. 2 December 30th, 2026)",
+        "latest_report_url": "https://reliefweb.int/node/4244845",
+        "match_score": 15.25,
+        "matched_at": "2027-01-02T04:12:59+00:00",
         "provider": "ReliefWeb / UN OCHA",
-        "report_count": 3,
+        "report_count": 2,
         "reports": [
-          {
-            "countries": [
-              "Ecuador"
-            ],
-            "date": "2026-12-30T02:20:06+00:00",
-            "id": "4244729",
-            "image": null,
-            "match_score": 16.25,
-            "sources": [
-              "ChildFund International"
-            ],
-            "summary": "**Situation:** Heavy rains on 24–25 December 2026 triggered deadly landslides and flooding in Ecuador’s northern Esmeraldas Province, compounding a nationwide El Niño emergency with a reported oil spill in the Teaone and Esmeraldas rivers. At least 17 people have been killed in Esmeraldas and Atacames cantons—with missing persons expected to push the toll higher—and 53,752 people have been affected. Nationally, El Niño rains impacted 380,408 people as of 27 December, up 56% from 241,794 on 14 December (SNGR). **Key Impacts & Risks** - **Oil Spill & Water:** Hydrocarbons entered homes in Isla Luis Vargas Torres, La Propicia, and southern Esmeraldas neighborhoods, prompting health complaints without consolidated exposure data; Petroecuador suspended Esmeraldas refinery operations as a precau",
-            "title": "Ecuador Floods and Oil Spill El Niño: Emergency in Esmeraldas Province: Flash Update #1 (December 29th 2026)",
-            "url": "https://reliefweb.int/node/4244729"
-          },
           {
             "countries": [
               "Peru"
@@ -716,32 +593,28 @@
             "countries": [
               "Ecuador"
             ],
-            "date": "2026-12-28T22:03:06+00:00",
-            "id": "4244626",
-            "image": {
-              "copyright": "UNICEF",
-              "thumbnail_url": "https://reliefweb.int/sites/default/files/styles/thumbnail/public/images/reports/0e/bf/0ebfb836-1fa3-4b29-8717-fa053f0a2ec2.webp",
-              "url": "https://reliefweb.int/sites/default/files/styles/large/public/images/reports/0e/bf/0ebfb836-1fa3-4b29-8717-fa053f0a2ec2.webp"
-            },
-            "match_score": 14.75,
+            "date": "2026-12-30T02:20:06+00:00",
+            "id": "4244729",
+            "image": null,
+            "match_score": 14.25,
             "sources": [
-              "UN Children's Fund"
+              "ChildFund International"
             ],
-            "summary": "Children face growing humanitarian needs as floods hit Ecuador",
-            "title": "Children face growing humanitarian needs as floods hit Ecuador",
-            "url": "https://reliefweb.int/node/4244626"
+            "summary": "**Situation:** Heavy rains on 24–25 December 2026 triggered deadly landslides and flooding in Ecuador’s northern Esmeraldas Province, compounding a nationwide El Niño emergency with a reported oil spill in the Teaone and Esmeraldas rivers. At least 17 people have been killed in Esmeraldas and Atacames cantons—with missing persons expected to push the toll higher—and 53,752 people have been affected. Nationally, El Niño rains impacted 380,408 people as of 27 December, up 56% from 241,794 on 14 December (SNGR). **Key Impacts & Risks** - **Oil Spill & Water:** Hydrocarbons entered homes in Isla Luis Vargas Torres, La Propicia, and southern Esmeraldas neighborhoods, prompting health complaints without consolidated exposure data; Petroecuador suspended Esmeraldas refinery operations as a precau",
+            "title": "Ecuador Floods and Oil Spill El Niño: Emergency in Esmeraldas Province: Flash Update #1 (December 29th 2026)",
+            "url": "https://reliefweb.int/node/4244729"
           }
         ],
         "schema": "earthnet.reliefweb.v0.1",
         "source_organisations": [
-          "ChildFund International"
+          "Plan International"
         ],
-        "source_text": "ChildFund International",
-        "summary": "**Situation:** Heavy rains on 24–25 December 2026 triggered deadly landslides and flooding in Ecuador’s northern Esmeraldas Province, compounding a nationwide El Niño emergency with a reported oil spill in the Teaone and Esmeraldas rivers. At least 17 people have been killed in Esmeraldas and Atacames cantons—with missing persons expected to push the toll higher—and 53,752 people have been affected. Nationally, El Niño rains impacted 380,408 people as of 27 December, up 56% from 241,794 on 14 December (SNGR). **Key Impacts & Risks** - **Oil Spill & Water:** Hydrocarbons entered homes in Isla Luis Vargas Torres, La Propicia, and southern Esmeraldas neighborhoods, prompting health complaints without consolidated exposure data; Petroecuador suspended Esmeraldas refinery operations as a precau"
+        "source_text": "Plan International",
+        "summary": "- **Floods:** the Piura River overflowed in Tambogrande and reached almost twice the red alert level on 28 December. Evacuation was advised in critical areas, including parts of La Arena and La Unión. - **Access:** Tambogrande, the hardest-hit district, is cut off. The road between Piura and Tumbes has been closed since 29 December. - **Water:** over 70,000 families in Piura city have gone more than 15 days without regular running water. - **Food:** in 20 of the 51 communities consulted, most families have food for 2 days or less. - **Shelters:** families in Tambogrande lack privacy, enough toilets and lighting. This raises the risk of violence, especially for girls and women. - **Dengue:** in Piura, 10 of the 11 children under 10 who died were girls. - **Education:** schools may be used a"
       },
       "source": "GDACS"
     },
-    "id": "c2964dd46d272cdd",
+    "id": "8470654c984e510b",
     "la": 9.161,
     "lo": -79.547,
     "media": [],
@@ -750,15 +623,11 @@
     "sources": [
       {
         "name": "ReliefWeb humanitarian context",
-        "url": "https://reliefweb.int/node/4244729"
-      },
-      {
-        "name": "ReliefWeb humanitarian context",
         "url": "https://reliefweb.int/node/4244845"
       },
       {
         "name": "ReliefWeb humanitarian context",
-        "url": "https://reliefweb.int/node/4244626"
+        "url": "https://reliefweb.int/node/4244729"
       }
     ],
     "status": "active",
@@ -767,7 +636,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:22+00:00",
+    "at": "2027-01-02T04:12:32+00:00",
     "causal": null,
     "cf": 0.85,
     "d": "The  Drought notification level is Orange.",
@@ -778,7 +647,7 @@
       "gdacs_event_type": "DR",
       "source": "GDACS"
     },
-    "id": "16f51d845c41b1e2",
+    "id": "1512a61faf2b2ae1",
     "la": 13.746,
     "lo": 107.999,
     "media": [],
@@ -791,7 +660,39 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:11+00:00",
+    "at": "2027-01-02T04:12:27+00:00",
+    "causal": null,
+    "cf": 0.75,
+    "d": "SST: 5.3°C (anomaly +1.3°C — warm anomaly). Waves: 6.2 m max. Current: avg 1.40 m/s. Antarctic Circumpolar Current gateway. Temperature and current signals.",
+    "e": "ocean",
+    "et": "high_seas",
+    "f": {
+      "anomaly_class": "warm anomaly",
+      "avg_current_ms": 1.4,
+      "avg_sst_c": 5.3,
+      "baseline_sst_c": 4.0,
+      "context": "Antarctic Circumpolar Current gateway. Temperature and current signals.",
+      "max_current_ms": 1.9,
+      "max_sst_c": 5.4,
+      "max_swell_m": 3.44,
+      "max_wave_m": 6.16,
+      "source": "Open-Meteo Marine",
+      "sst_anomaly_c": 1.3
+    },
+    "id": "1f30c7ee4f42d90e",
+    "la": -58.0,
+    "lo": -65.0,
+    "media": [],
+    "r": "Southern Ocean (Drake Passage)",
+    "schema": "earthnet.event.v3",
+    "sources": [],
+    "status": "active",
+    "sv": 73.92,
+    "t": "Southern Ocean (Drake Passage)",
+    "until": null
+  },
+  {
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Moderate pass (very small) — 2026 YT3 (~12–30 m). Closest approach: 2,793,592 km (7.27 lunar distances) at 6.0 km/s. Approach time: 2027-01-02T09:59:00+00:00. A close approach listing is not itself an impact prediction.",
@@ -841,9 +742,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:24+00:00",
+    "at": "2027-01-02T04:12:34+00:00",
     "causal": {
-      "assessment_id": "58fbcd0f56cdfc86f7",
+      "assessment_id": "9a541ff7f3e0e0a50c",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -857,7 +758,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Heat is the primary modeled driver of the current infrastructure stress signal",
       "hypotheses": [
         {
@@ -898,7 +799,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "provisional",
       "supporting_evidence": [],
-      "target_event_id": "05a6dc3acfca4b28",
+      "target_event_id": "216c46a4ad7752ed",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports",
@@ -906,19 +807,19 @@
       ]
     },
     "cf": 0.7,
-    "d": "São Paulo, Brazil (pop. 22.0M): 33.3°C (feels like 38.3°C). Heat stress level: EXTREME CAUTION. Heat cramps/exhaustion possible. Vulnerable populations (elderly, children, outdoor workers) at elevated risk. Tropical megacity. Flooding and heat stress.",
+    "d": "São Paulo, Brazil (pop. 22.0M): 30.3°C (feels like 34.9°C). Heat stress level: EXTREME CAUTION. Heat cramps/exhaustion possible. Vulnerable populations (elderly, children, outdoor workers) at elevated risk. Tropical megacity. Flooding and heat stress.",
     "e": "infrastructure",
     "et": "medical_heat_stress",
     "f": {
       "heat_stress_level": "EXTREME CAUTION",
-      "max_apparent_c": 38.3,
-      "max_temp_c": 33.3,
+      "max_apparent_c": 34.9,
+      "max_temp_c": 30.3,
       "medical_impact": "Heat cramps/exhaustion possible. Vulnerable populations (elderly, children, outdoor workers) at elevated risk.",
-      "min_humidity_pct": 37,
+      "min_humidity_pct": 49,
       "population_millions": 22.0,
       "source": "Open-Meteo + infrastructure model"
     },
-    "id": "05a6dc3acfca4b28",
+    "id": "216c46a4ad7752ed",
     "la": -23.5,
     "lo": -46.6,
     "media": [],
@@ -931,7 +832,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:11+00:00",
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Moderate pass (very small) — 2026 YX2 (~7–18 m). Closest approach: 2,884,865 km (7.50 lunar distances) at 7.4 km/s. Approach time: 2027-01-03T21:03:00+00:00. A close approach listing is not itself an impact prediction.",
@@ -962,21 +863,7 @@
     "id": "jpl-cad-2026 YX2-2027-Jan-03-21:03",
     "la": null,
     "lo": null,
-    "media": [
-      {
-        "attribution": "NASA/JPL-Caltech",
-        "captured_for_event_at": "2027-01-01T20:13:30+00:00",
-        "claim_boundary": "EarthNet will not substitute a generic asteroid image for this named object. Close-approach geometry remains sourced from NASA/JPL CNEOS.",
-        "designation": "2026 YX2",
-        "media_type": "source_note",
-        "provider": "NASA/JPL CNEOS",
-        "representation": "no_verified_object_image",
-        "schema": "earthnet.media.v0.1",
-        "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YX2",
-        "title": "No verified NASA image matched 2026 YX2",
-        "verified_object_match": false
-      }
-    ],
+    "media": [],
     "r": "Near Earth",
     "schema": "earthnet.event.v3",
     "sources": [
@@ -995,7 +882,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:11+00:00",
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Moderate pass (very small) — 2026 YX3 (~15–37 m). Closest approach: 2,907,101 km (7.56 lunar distances) at 6.1 km/s. Approach time: 2027-01-06T02:35:00+00:00. A close approach listing is not itself an impact prediction.",
@@ -1026,21 +913,7 @@
     "id": "jpl-cad-2026 YX3-2027-Jan-06-02:35",
     "la": null,
     "lo": null,
-    "media": [
-      {
-        "attribution": "NASA/JPL-Caltech",
-        "captured_for_event_at": "2027-01-01T20:13:30+00:00",
-        "claim_boundary": "EarthNet will not substitute a generic asteroid image for this named object. Close-approach geometry remains sourced from NASA/JPL CNEOS.",
-        "designation": "2026 YX3",
-        "media_type": "source_note",
-        "provider": "NASA/JPL CNEOS",
-        "representation": "no_verified_object_image",
-        "schema": "earthnet.media.v0.1",
-        "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YX3",
-        "title": "No verified NASA image matched 2026 YX3",
-        "verified_object_match": false
-      }
-    ],
+    "media": [],
     "r": "Near Earth",
     "schema": "earthnet.event.v3",
     "sources": [
@@ -1059,7 +932,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:11+00:00",
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Moderate pass (very small) — 2027 AA (~11–28 m). Closest approach: 2,982,057 km (7.76 lunar distances) at 13.3 km/s. Approach time: 2027-01-05T01:03:00+00:00. A close approach listing is not itself an impact prediction.",
@@ -1090,21 +963,7 @@
     "id": "jpl-cad-2027 AA-2027-Jan-05-01:03",
     "la": null,
     "lo": null,
-    "media": [
-      {
-        "attribution": "NASA/JPL-Caltech",
-        "captured_for_event_at": "2027-01-01T20:13:30+00:00",
-        "claim_boundary": "EarthNet will not substitute a generic asteroid image for this named object. Close-approach geometry remains sourced from NASA/JPL CNEOS.",
-        "designation": "2027 AA",
-        "media_type": "source_note",
-        "provider": "NASA/JPL CNEOS",
-        "representation": "no_verified_object_image",
-        "schema": "earthnet.media.v0.1",
-        "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2027%20AA",
-        "title": "No verified NASA image matched 2027 AA",
-        "verified_object_match": false
-      }
-    ],
+    "media": [],
     "r": "Near Earth",
     "schema": "earthnet.event.v3",
     "sources": [
@@ -1121,6 +980,93 @@
     "sv": 68.1058908930192,
     "t": "2027 AA — Moderate pass (very small)",
     "until": null
+  },
+  {
+    "at": "2027-01-01T20:35:32+00:00",
+    "causal": null,
+    "cf": 0.95,
+    "d": "M5.2 — 117 km SSE of Pangai, Tonga. Depth: 10.0 km (very shallow)",
+    "e": "seismic",
+    "et": "earthquake",
+    "f": {
+      "depth_class": "very shallow",
+      "depth_km": 10,
+      "felt_reports": 0,
+      "impact_summary": "Moderate earthquake; widely felt shaking is possible. Shallow depth can make shaking feel sharper close to the epicentre.",
+      "magnitude": 5.2,
+      "max_mmi": 0.0,
+      "network": "us",
+      "observed_at": "2027-01-01T20:35:32+00:00",
+      "official_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0",
+      "place": "117 km SSE of Pangai, Tonga",
+      "significance": 416,
+      "source": "USGS",
+      "source_record_id": "us7000u9t0",
+      "source_urls": [
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0"
+      ],
+      "status": "reviewed",
+      "tsunami": false,
+      "updated_at": "2027-01-01T20:53:06+00:00",
+      "visible_until": "2027-01-02T20:35:32+00:00"
+    },
+    "id": "usgs-us7000u9t0",
+    "intelligence": {
+      "change": "This is the first cycle in which the event appears in the Event Intelligence baseline; direction is not established yet.",
+      "change_reasons": [
+        "This event has entered the current EarthNet intelligence baseline."
+      ],
+      "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
+      "event_id": "usgs-us7000u9t0",
+      "event_key": "38af04479d3151dc5ccf988f",
+      "evidence": {
+        "evidence_types": [
+          "provider_event_record"
+        ],
+        "freshness": "current",
+        "latest_evidence_at": "2027-01-01T20:53:06+00:00",
+        "limitations": [
+          "No matched humanitarian situation report is attached.",
+          "Independent corroboration is limited in the current evidence packet."
+        ],
+        "provider_count": 1,
+        "providers": [
+          "USGS"
+        ],
+        "reliefweb_report_count": 0,
+        "satellite_observation_count": 0,
+        "strength": "single-source",
+        "visual_record_count": 0
+      },
+      "generated_at": "2027-01-02T04:13:02+00:00",
+      "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
+      "mode": "deterministic_evidence_synthesis",
+      "model_generated": false,
+      "schema": "earthnet.event-intelligence.v0.1",
+      "situation": "An earthquake has been recorded in 117 km SSE of Pangai, Tonga at magnitude 5.2 and depth 10 km. Maximum reported intensity is MMI 0. The provider currently records 0 felt reports.",
+      "trend": "new",
+      "uncertainty": "The current assessment relies on limited independent corroboration. Damage and service impacts are not yet supported by matched humanitarian reporting.",
+      "watch_next": [
+        "Aftershocks and official magnitude or intensity revisions",
+        "Tsunami information and civil-defence instructions",
+        "Confirmed damage, injuries and service disruption"
+      ]
+    },
+    "la": -20.7776,
+    "lo": -173.8909,
+    "media": [],
+    "r": "117 km SSE of Pangai, Tonga",
+    "schema": "earthnet.event.v3",
+    "sources": [
+      {
+        "name": "USGS",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0"
+      }
+    ],
+    "status": "reviewed",
+    "sv": 67.4,
+    "t": "M5.2 — 117 km SSE of Pangai, Tonga",
+    "until": "2027-01-02T20:35:32+00:00"
   },
   {
     "at": "2027-01-01T06:44:49+00:00",
@@ -1179,7 +1125,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -1208,134 +1154,6 @@
     "sv": 66.19999999999999,
     "t": "M5.1 — Macquarie Island region",
     "until": "2027-01-02T06:44:49+00:00"
-  },
-  {
-    "at": "2026-12-31T17:58:22+00:00",
-    "causal": null,
-    "cf": 0.7200000000000001,
-    "d": "ReliefWeb-curated reporting indicates humanitarian crisis affecting Mozambique. Latest report: BALAMA CCCM COMMUNITY CONSULTATION REPORT. EarthNet found 1 relevant report from 1 humanitarian source",
-    "e": "geopolitical_conflict",
-    "et": "humanitarian_crisis",
-    "f": {
-      "evidence_boundary": "Reported and curated regional intelligence; not tactical military tracking and not independent proof of every claim in source reporting.",
-      "impact_domains": [
-        "population"
-      ],
-      "latest_report_id": "4244916",
-      "latest_report_title": "BALAMA CCCM COMMUNITY CONSULTATION REPORT",
-      "location_precision": "country_or_region",
-      "media_domains": [],
-      "media_signal_count": 0,
-      "official_url": "https://reliefweb.int/node/4244916",
-      "reliefweb": {
-        "attribution_required": true,
-        "evidence_boundary": "This geopolitical event was created from the cited ReliefWeb report. EarthNet preserves that primary attribution and does not substitute a fuzzy secondary match.",
-        "image": null,
-        "latest_report_date": "2026-12-31T17:58:22+00:00",
-        "latest_report_title": "BALAMA CCCM COMMUNITY CONSULTATION REPORT",
-        "latest_report_url": "https://reliefweb.int/node/4244916",
-        "match_score": 100.0,
-        "matched_at": "2026-12-31T17:58:22+00:00",
-        "primary_event_context": true,
-        "provider": "ReliefWeb / UN OCHA",
-        "report_count": 1,
-        "reports": [
-          {
-            "countries": [
-              "Mozambique"
-            ],
-            "date": "2026-12-31T17:58:22+00:00",
-            "id": "4244916",
-            "image": null,
-            "match_score": 100.0,
-            "primary_event_record": true,
-            "sources": [
-              "International Organization for Migration"
-            ],
-            "summary": "ReliefWeb-curated reporting indicates humanitarian crisis affecting Mozambique. Latest report: BALAMA CCCM COMMUNITY CONSULTATION REPORT. EarthNet found 1 relevant report from 1 humanitarian source",
-            "title": "BALAMA CCCM COMMUNITY CONSULTATION REPORT",
-            "url": "https://reliefweb.int/node/4244916"
-          }
-        ],
-        "schema": "earthnet.reliefweb.v0.1",
-        "source_organisations": [
-          "International Organization for Migration"
-        ],
-        "source_text": "International Organization for Migration",
-        "summary": "ReliefWeb-curated reporting indicates humanitarian crisis affecting Mozambique. Latest report: BALAMA CCCM COMMUNITY CONSULTATION REPORT. EarthNet found 1 relevant report from 1 humanitarian source"
-      },
-      "report_count": 1,
-      "source": "ReliefWeb / UN OCHA + GDELT source discovery",
-      "source_count": 1,
-      "source_record_id": "mozambique:humanitarian_crisis",
-      "source_urls": [
-        "https://reliefweb.int/node/4244916"
-      ],
-      "sources": [
-        "International Organization for Migration"
-      ],
-      "status": "active_or_developing",
-      "tactical_tracking": false,
-      "trend": "active_or_developing",
-      "verification_status": "curated humanitarian report"
-    },
-    "id": "geopolitical-518e4f0e50efa2fb6b",
-    "intelligence": {
-      "change": "Provider reporting changed materially.",
-      "change_reasons": [
-        "Provider reporting changed materially."
-      ],
-      "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "geopolitical-518e4f0e50efa2fb6b",
-      "event_key": "bfa8ded378844c8d56e85299",
-      "evidence": {
-        "evidence_types": [
-          "provider_event_record",
-          "attributed_humanitarian_reporting"
-        ],
-        "freshness": "recent",
-        "latest_evidence_at": "2026-12-31T17:58:22+00:00",
-        "limitations": [],
-        "provider_count": 3,
-        "providers": [
-          "ReliefWeb / UN OCHA + GDELT source discovery",
-          "ReliefWeb / UN OCHA",
-          "International Organization for Migration"
-        ],
-        "reliefweb_report_count": 1,
-        "satellite_observation_count": 0,
-        "strength": "multi-source",
-        "visual_record_count": 0
-      },
-      "generated_at": "2027-01-01T20:13:30+00:00",
-      "impact": "Humanitarian or civilian consequences are being reported. Latest matched report: “BALAMA CCCM COMMUNITY CONSULTATION REPORT”. Sources include International Organization for Migration. EarthNet does not treat a single report as proof of every underlying claim.",
-      "mode": "deterministic_evidence_synthesis",
-      "model_generated": false,
-      "schema": "earthnet.event-intelligence.v0.1",
-      "situation": "EarthNet is tracking humanitarian crisis — mozambique affecting Mozambique; the current event status is active_or_developing. 1 recent ReliefWeb report is matched to this event. Latest matched report: BALAMA CCCM COMMUNITY CONSULTATION REPORT.",
-      "trend": "updated",
-      "uncertainty": "Reporting may be incomplete, delayed, politically contested or difficult to independently verify.",
-      "watch_next": [
-        "Displacement, access and essential-service conditions",
-        "Food, health, shelter and protection requirements",
-        "New multi-source reports and verified operational changes"
-      ]
-    },
-    "la": null,
-    "lo": null,
-    "media": [],
-    "r": "Mozambique",
-    "schema": "earthnet.event.v3",
-    "sources": [
-      {
-        "name": "ReliefWeb / UN OCHA + GDELT source discovery",
-        "url": "https://reliefweb.int/node/4244916"
-      }
-    ],
-    "status": "active_or_developing",
-    "sv": 66.0,
-    "t": "Humanitarian Crisis — Mozambique",
-    "until": null
   },
   {
     "at": "2027-01-01T06:54:15+00:00",
@@ -1394,7 +1212,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -1423,6 +1241,267 @@
     "sv": 65.0,
     "t": "M5.0 — southeast of the Loyalty Islands",
     "until": "2027-01-02T06:54:15+00:00"
+  },
+  {
+    "at": "2027-01-01T22:43:33+00:00",
+    "causal": null,
+    "cf": 0.95,
+    "d": "M5.4 — 80 km WNW of Kirakira, Solomon Islands. Depth: 48.9 km (shallow). Maximum reported intensity: MMI 4.2",
+    "e": "seismic",
+    "et": "earthquake",
+    "f": {
+      "depth_class": "shallow",
+      "depth_km": 48.88,
+      "felt_reports": 0,
+      "impact_summary": "Moderate earthquake; widely felt shaking is possible.",
+      "magnitude": 5.4,
+      "max_mmi": 4.22,
+      "network": "us",
+      "observed_at": "2027-01-01T22:43:33+00:00",
+      "official_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn",
+      "place": "80 km WNW of Kirakira, Solomon Islands",
+      "significance": 449,
+      "source": "USGS",
+      "source_record_id": "us7000u9tn",
+      "source_urls": [
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn"
+      ],
+      "status": "reviewed",
+      "tsunami": false,
+      "updated_at": "2027-01-02T00:50:35+00:00",
+      "visible_until": "2027-01-02T22:43:33+00:00"
+    },
+    "id": "usgs-us7000u9tn",
+    "intelligence": {
+      "change": "This is the first cycle in which the event appears in the Event Intelligence baseline; direction is not established yet.",
+      "change_reasons": [
+        "This event has entered the current EarthNet intelligence baseline."
+      ],
+      "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
+      "event_id": "usgs-us7000u9tn",
+      "event_key": "016674ea3f5bde3d620f3004",
+      "evidence": {
+        "evidence_types": [
+          "provider_event_record"
+        ],
+        "freshness": "live",
+        "latest_evidence_at": "2027-01-02T00:50:35+00:00",
+        "limitations": [
+          "No matched humanitarian situation report is attached.",
+          "Independent corroboration is limited in the current evidence packet."
+        ],
+        "provider_count": 1,
+        "providers": [
+          "USGS"
+        ],
+        "reliefweb_report_count": 0,
+        "satellite_observation_count": 0,
+        "strength": "single-source",
+        "visual_record_count": 0
+      },
+      "generated_at": "2027-01-02T04:13:02+00:00",
+      "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
+      "mode": "deterministic_evidence_synthesis",
+      "model_generated": false,
+      "schema": "earthnet.event-intelligence.v0.1",
+      "situation": "An earthquake has been recorded in 80 km WNW of Kirakira, Solomon Islands at magnitude 5.4 and depth 49 km. Maximum reported intensity is MMI 4.22. The provider currently records 0 felt reports.",
+      "trend": "new",
+      "uncertainty": "The current assessment relies on limited independent corroboration. Damage and service impacts are not yet supported by matched humanitarian reporting.",
+      "watch_next": [
+        "Aftershocks and official magnitude or intensity revisions",
+        "Tsunami information and civil-defence instructions",
+        "Confirmed damage, injuries and service disruption"
+      ]
+    },
+    "la": -10.2383,
+    "lo": 161.2215,
+    "media": [],
+    "r": "80 km WNW of Kirakira, Solomon Islands",
+    "schema": "earthnet.event.v3",
+    "sources": [
+      {
+        "name": "USGS",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn"
+      }
+    ],
+    "status": "reviewed",
+    "sv": 64.80000000000001,
+    "t": "M5.4 — 80 km WNW of Kirakira, Solomon Islands",
+    "until": "2027-01-02T22:43:33+00:00"
+  },
+  {
+    "at": "2027-01-01T23:45:11+00:00",
+    "causal": null,
+    "cf": 0.95,
+    "d": "M4.9 — 19 km NNE of Nanxi, China. Depth: 10.0 km (very shallow)",
+    "e": "seismic",
+    "et": "earthquake",
+    "f": {
+      "depth_class": "very shallow",
+      "depth_km": 10,
+      "felt_reports": 0,
+      "impact_summary": "Light-to-moderate earthquake; may wake people and be clearly felt nearby. Shallow depth can make shaking feel sharper close to the epicentre.",
+      "magnitude": 4.9,
+      "max_mmi": 0.0,
+      "network": "us",
+      "observed_at": "2027-01-01T23:45:11+00:00",
+      "official_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz",
+      "place": "19 km NNE of Nanxi, China",
+      "significance": 369,
+      "source": "USGS",
+      "source_record_id": "us7000u9tz",
+      "source_urls": [
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz"
+      ],
+      "status": "reviewed",
+      "tsunami": false,
+      "updated_at": "2027-01-02T00:24:20+00:00",
+      "visible_until": "2027-01-02T23:45:11+00:00"
+    },
+    "id": "usgs-us7000u9tz",
+    "intelligence": {
+      "change": "This is the first cycle in which the event appears in the Event Intelligence baseline; direction is not established yet.",
+      "change_reasons": [
+        "This event has entered the current EarthNet intelligence baseline."
+      ],
+      "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
+      "event_id": "usgs-us7000u9tz",
+      "event_key": "87897a9c4258740890d00d20",
+      "evidence": {
+        "evidence_types": [
+          "provider_event_record"
+        ],
+        "freshness": "live",
+        "latest_evidence_at": "2027-01-02T00:24:20+00:00",
+        "limitations": [
+          "No matched humanitarian situation report is attached.",
+          "Independent corroboration is limited in the current evidence packet."
+        ],
+        "provider_count": 1,
+        "providers": [
+          "USGS"
+        ],
+        "reliefweb_report_count": 0,
+        "satellite_observation_count": 0,
+        "strength": "single-source",
+        "visual_record_count": 0
+      },
+      "generated_at": "2027-01-02T04:13:02+00:00",
+      "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
+      "mode": "deterministic_evidence_synthesis",
+      "model_generated": false,
+      "schema": "earthnet.event-intelligence.v0.1",
+      "situation": "An earthquake has been recorded in 19 km NNE of Nanxi, China at magnitude 4.9 and depth 10 km. Maximum reported intensity is MMI 0. The provider currently records 0 felt reports.",
+      "trend": "new",
+      "uncertainty": "The current assessment relies on limited independent corroboration. Damage and service impacts are not yet supported by matched humanitarian reporting.",
+      "watch_next": [
+        "Aftershocks and official magnitude or intensity revisions",
+        "Tsunami information and civil-defence instructions",
+        "Confirmed damage, injuries and service disruption"
+      ]
+    },
+    "la": 28.9925,
+    "lo": 105.0858,
+    "media": [],
+    "r": "19 km NNE of Nanxi, China",
+    "schema": "earthnet.event.v3",
+    "sources": [
+      {
+        "name": "USGS",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz"
+      }
+    ],
+    "status": "reviewed",
+    "sv": 63.800000000000004,
+    "t": "M4.9 — 19 km NNE of Nanxi, China",
+    "until": "2027-01-02T23:45:11+00:00"
+  },
+  {
+    "at": "2027-01-01T21:47:52+00:00",
+    "causal": null,
+    "cf": 0.95,
+    "d": "M4.9 — 202 km NW of Oula Xiuma, China. Depth: 10.0 km (very shallow)",
+    "e": "seismic",
+    "et": "earthquake",
+    "f": {
+      "depth_class": "very shallow",
+      "depth_km": 10,
+      "felt_reports": 0,
+      "impact_summary": "Light-to-moderate earthquake; may wake people and be clearly felt nearby. Shallow depth can make shaking feel sharper close to the epicentre.",
+      "magnitude": 4.9,
+      "max_mmi": 0.0,
+      "network": "us",
+      "observed_at": "2027-01-01T21:47:52+00:00",
+      "official_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td",
+      "place": "202 km NW of Oula Xiuma, China",
+      "significance": 369,
+      "source": "USGS",
+      "source_record_id": "us7000u9td",
+      "source_urls": [
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td"
+      ],
+      "status": "reviewed",
+      "tsunami": false,
+      "updated_at": "2027-01-01T22:41:42+00:00",
+      "visible_until": "2027-01-02T21:47:52+00:00"
+    },
+    "id": "usgs-us7000u9td",
+    "intelligence": {
+      "change": "This is the first cycle in which the event appears in the Event Intelligence baseline; direction is not established yet.",
+      "change_reasons": [
+        "This event has entered the current EarthNet intelligence baseline."
+      ],
+      "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
+      "event_id": "usgs-us7000u9td",
+      "event_key": "e1bcd703edab3b7d453e65a7",
+      "evidence": {
+        "evidence_types": [
+          "provider_event_record"
+        ],
+        "freshness": "live",
+        "latest_evidence_at": "2027-01-01T22:41:42+00:00",
+        "limitations": [
+          "No matched humanitarian situation report is attached.",
+          "Independent corroboration is limited in the current evidence packet."
+        ],
+        "provider_count": 1,
+        "providers": [
+          "USGS"
+        ],
+        "reliefweb_report_count": 0,
+        "satellite_observation_count": 0,
+        "strength": "single-source",
+        "visual_record_count": 0
+      },
+      "generated_at": "2027-01-02T04:13:02+00:00",
+      "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
+      "mode": "deterministic_evidence_synthesis",
+      "model_generated": false,
+      "schema": "earthnet.event-intelligence.v0.1",
+      "situation": "An earthquake has been recorded in 202 km NW of Oula Xiuma, China at magnitude 4.9 and depth 10 km. Maximum reported intensity is MMI 0. The provider currently records 0 felt reports.",
+      "trend": "new",
+      "uncertainty": "The current assessment relies on limited independent corroboration. Damage and service impacts are not yet supported by matched humanitarian reporting.",
+      "watch_next": [
+        "Aftershocks and official magnitude or intensity revisions",
+        "Tsunami information and civil-defence instructions",
+        "Confirmed damage, injuries and service disruption"
+      ]
+    },
+    "la": 35.4575,
+    "lo": 99.4624,
+    "media": [],
+    "r": "202 km NW of Oula Xiuma, China",
+    "schema": "earthnet.event.v3",
+    "sources": [
+      {
+        "name": "USGS",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td"
+      }
+    ],
+    "status": "reviewed",
+    "sv": 63.800000000000004,
+    "t": "M4.9 — 202 km NW of Oula Xiuma, China",
+    "until": "2027-01-02T21:47:52+00:00"
   },
   {
     "at": "2027-01-01T07:57:01+00:00",
@@ -1481,7 +1560,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -1510,93 +1589,6 @@
     "sv": 59.0,
     "t": "M4.5 — 297 km ESE of Katobu, Indonesia",
     "until": "2027-01-02T07:57:01+00:00"
-  },
-  {
-    "at": "2026-12-31T22:47:42+00:00",
-    "causal": null,
-    "cf": 0.95,
-    "d": "M4.8 — 92 km SSE of Lakatoro, Vanuatu. Depth: 72.8 km (intermediate)",
-    "e": "seismic",
-    "et": "earthquake",
-    "f": {
-      "depth_class": "intermediate",
-      "depth_km": 72.812,
-      "felt_reports": 0,
-      "impact_summary": "Light-to-moderate earthquake; may wake people and be clearly felt nearby.",
-      "magnitude": 4.8,
-      "max_mmi": 0.0,
-      "network": "us",
-      "observed_at": "2026-12-31T22:47:42+00:00",
-      "official_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8",
-      "place": "92 km SSE of Lakatoro, Vanuatu",
-      "significance": 354,
-      "source": "USGS",
-      "source_record_id": "us7000u9p8",
-      "source_urls": [
-        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8"
-      ],
-      "status": "reviewed",
-      "tsunami": false,
-      "updated_at": "2026-12-31T23:15:29+00:00",
-      "visible_until": "2027-01-01T22:47:42+00:00"
-    },
-    "id": "usgs-us7000u9p8",
-    "intelligence": {
-      "change": "No material change is confirmed since the previous successful EarthNet cycle.",
-      "change_reasons": [
-        "No material change is confirmed since the previous successful EarthNet cycle."
-      ],
-      "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "usgs-us7000u9p8",
-      "event_key": "19f3343048e6160847a15809",
-      "evidence": {
-        "evidence_types": [
-          "provider_event_record"
-        ],
-        "freshness": "current",
-        "latest_evidence_at": "2026-12-31T23:15:29+00:00",
-        "limitations": [
-          "No matched humanitarian situation report is attached.",
-          "Independent corroboration is limited in the current evidence packet."
-        ],
-        "provider_count": 1,
-        "providers": [
-          "USGS"
-        ],
-        "reliefweb_report_count": 0,
-        "satellite_observation_count": 0,
-        "strength": "single-source",
-        "visual_record_count": 0
-      },
-      "generated_at": "2027-01-01T20:13:30+00:00",
-      "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
-      "mode": "deterministic_evidence_synthesis",
-      "model_generated": false,
-      "schema": "earthnet.event-intelligence.v0.1",
-      "situation": "An earthquake has been recorded in 92 km SSE of Lakatoro, Vanuatu at magnitude 4.8 and depth 73 km. Maximum reported intensity is MMI 0. The provider currently records 0 felt reports.",
-      "trend": "stable",
-      "uncertainty": "The current assessment relies on limited independent corroboration. Damage and service impacts are not yet supported by matched humanitarian reporting.",
-      "watch_next": [
-        "Aftershocks and official magnitude or intensity revisions",
-        "Tsunami information and civil-defence instructions",
-        "Confirmed damage, injuries and service disruption"
-      ]
-    },
-    "la": -16.8127,
-    "lo": 167.8677,
-    "media": [],
-    "r": "92 km SSE of Lakatoro, Vanuatu",
-    "schema": "earthnet.event.v3",
-    "sources": [
-      {
-        "name": "USGS",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8"
-      }
-    ],
-    "status": "reviewed",
-    "sv": 57.599999999999994,
-    "t": "M4.8 — 92 km SSE of Lakatoro, Vanuatu",
-    "until": "2027-01-01T22:47:42+00:00"
   },
   {
     "at": "2027-01-01T08:21:52+00:00",
@@ -1655,7 +1647,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -1742,7 +1734,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include ash exposure, aviation disruption, lava, pyroclastic activity or lahars; the active hazard mix is not fully specified in the current feed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -1774,63 +1766,104 @@
     "until": null
   },
   {
-    "at": "2027-01-01T11:37:03+00:00",
+    "at": "2027-01-01T21:16:51+00:00",
     "causal": null,
-    "cf": 0.75,
-    "d": "Guarded VolcanoPulse state change. Significant monitoring families: ground deformation.",
-    "e": "volcanic",
-    "et": "volcano_pulse_state",
+    "cf": 0.95,
+    "d": "M4.5 — 8 km SSE of Piedecuesta, Colombia. Depth: 142.3 km (intermediate)",
+    "e": "seismic",
+    "et": "earthquake",
     "f": {
-      "candidate": false,
-      "claim_boundary": "Research monitoring-state signal only; not an eruption probability, eruption forecast or public warning.",
-      "confidence_semantics": "evidence_or_data_confidence_not_event_probability",
-      "official_status": {
-        "activity": "No volcanic unrest.",
-        "aviation_colour_code": "Green",
-        "hazards": "Volcanic environment hazards.",
-        "level": 0,
-        "source_url": "https://api.geonet.org.nz/volcano/val",
-        "volcano_id": "kermadecislands",
-        "volcano_title": "Rangitāhua/Kermadec Islands"
-      },
-      "operational": false,
-      "promotion_policy": "earthnet.environmental-context-public.v0.1",
-      "public_context": true,
-      "pulse_classification": "significant_single_family_change",
-      "research_only": false,
-      "severity_semantics": "research_attention_score_not_hazard_declaration",
-      "significant_families": [
-        "ground deformation"
+      "depth_class": "intermediate",
+      "depth_km": 142.272,
+      "felt_reports": 0,
+      "impact_summary": "Light-to-moderate earthquake; may wake people and be clearly felt nearby.",
+      "magnitude": 4.5,
+      "max_mmi": 0.0,
+      "network": "us",
+      "observed_at": "2027-01-01T21:16:51+00:00",
+      "official_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8",
+      "place": "8 km SSE of Piedecuesta, Colombia",
+      "significance": 312,
+      "source": "USGS",
+      "source_record_id": "us7000u9t8",
+      "source_urls": [
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8"
       ],
-      "source": "EarthNet VolcanoPulse / GeoNet",
-      "source_research_only": true,
-      "suppressed_families": [],
-      "suppression_candidate": false
+      "status": "reviewed",
+      "tsunami": false,
+      "updated_at": "2027-01-01T22:29:39+00:00",
+      "visible_until": "2027-01-02T21:16:51+00:00"
     },
-    "id": "volcano-pulse-kermadec-islands-f0c4ce9064a42071d4a2",
-    "la": -29.27,
-    "lo": -177.92,
+    "id": "usgs-us7000u9t8",
+    "intelligence": {
+      "change": "This is the first cycle in which the event appears in the Event Intelligence baseline; direction is not established yet.",
+      "change_reasons": [
+        "This event has entered the current EarthNet intelligence baseline."
+      ],
+      "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
+      "event_id": "usgs-us7000u9t8",
+      "event_key": "35da3fbf174e6f15362a20cd",
+      "evidence": {
+        "evidence_types": [
+          "provider_event_record"
+        ],
+        "freshness": "live",
+        "latest_evidence_at": "2027-01-01T22:29:39+00:00",
+        "limitations": [
+          "No matched humanitarian situation report is attached.",
+          "Independent corroboration is limited in the current evidence packet."
+        ],
+        "provider_count": 1,
+        "providers": [
+          "USGS"
+        ],
+        "reliefweb_report_count": 0,
+        "satellite_observation_count": 0,
+        "strength": "single-source",
+        "visual_record_count": 0
+      },
+      "generated_at": "2027-01-02T04:13:02+00:00",
+      "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
+      "mode": "deterministic_evidence_synthesis",
+      "model_generated": false,
+      "schema": "earthnet.event-intelligence.v0.1",
+      "situation": "An earthquake has been recorded in 8 km SSE of Piedecuesta, Colombia at magnitude 4.5 and depth 142 km. Maximum reported intensity is MMI 0. The provider currently records 0 felt reports.",
+      "trend": "new",
+      "uncertainty": "The current assessment relies on limited independent corroboration. Damage and service impacts are not yet supported by matched humanitarian reporting.",
+      "watch_next": [
+        "Aftershocks and official magnitude or intensity revisions",
+        "Tsunami information and civil-defence instructions",
+        "Confirmed damage, injuries and service disruption"
+      ]
+    },
+    "la": 6.9137,
+    "lo": -73.0178,
     "media": [],
-    "r": "Raoul Island",
+    "r": "8 km SSE of Piedecuesta, Colombia",
     "schema": "earthnet.event.v3",
-    "sources": [],
-    "status": "active",
-    "sv": 55.0,
-    "t": "Volcano Pulse monitoring change — Raoul Island",
-    "until": null
+    "sources": [
+      {
+        "name": "USGS",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8"
+      }
+    ],
+    "status": "reviewed",
+    "sv": 54.0,
+    "t": "M4.5 — 8 km SSE of Piedecuesta, Colombia",
+    "until": "2027-01-02T21:16:51+00:00"
   },
   {
     "at": "2027-01-01T19:55:14+00:00",
     "causal": null,
     "cf": 0.95,
-    "d": "M4.5 — 9 km N of Coihueco, Chile. Depth: 82.2 km (intermediate)",
+    "d": "M4.5 — 9 km N of Coihueco, Chile. Depth: 82.2 km (intermediate). Felt reports: 1",
     "e": "seismic",
     "et": "earthquake",
     "f": {
       "depth_class": "intermediate",
       "depth_km": 82.156,
-      "felt_reports": 0,
-      "impact_summary": "Light-to-moderate earthquake; may wake people and be clearly felt nearby.",
+      "felt_reports": 1,
+      "impact_summary": "Light-to-moderate earthquake; may wake people and be clearly felt nearby. USGS has received 1 felt reports.",
       "magnitude": 4.5,
       "max_mmi": 0.0,
       "network": "us",
@@ -1845,14 +1878,14 @@
       ],
       "status": "reviewed",
       "tsunami": false,
-      "updated_at": "2027-01-01T20:08:19+00:00",
+      "updated_at": "2027-01-01T20:29:42+00:00",
       "visible_until": "2027-01-02T19:55:14+00:00"
     },
     "id": "usgs-us7000u9sy",
     "intelligence": {
-      "change": "This is the first cycle in which the event appears in the Event Intelligence baseline; direction is not established yet.",
+      "change": "Provider reporting changed materially.",
       "change_reasons": [
-        "This event has entered the current EarthNet intelligence baseline."
+        "Provider reporting changed materially."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
       "event_id": "usgs-us7000u9sy",
@@ -1861,8 +1894,8 @@
         "evidence_types": [
           "provider_event_record"
         ],
-        "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:08:19+00:00",
+        "freshness": "current",
+        "latest_evidence_at": "2027-01-01T20:29:42+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Independent corroboration is limited in the current evidence packet."
@@ -1876,13 +1909,13 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
-      "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
+      "generated_at": "2027-01-02T04:13:02+00:00",
+      "impact": "The event has been felt by the public; confirmed structural damage, injuries and service disruption are not yet established in the current evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
       "schema": "earthnet.event-intelligence.v0.1",
-      "situation": "An earthquake has been recorded in 9 km N of Coihueco, Chile at magnitude 4.5 and depth 82 km. Maximum reported intensity is MMI 0. The provider currently records 0 felt reports.",
-      "trend": "new",
+      "situation": "An earthquake has been recorded in 9 km N of Coihueco, Chile at magnitude 4.5 and depth 82 km. Maximum reported intensity is MMI 0. The provider currently records 1 felt report.",
+      "trend": "updated",
       "uncertainty": "The current assessment relies on limited independent corroboration. Damage and service impacts are not yet supported by matched humanitarian reporting.",
       "watch_next": [
         "Aftershocks and official magnitude or intensity revisions",
@@ -1905,6 +1938,93 @@
     "sv": 54.0,
     "t": "M4.5 — 9 km N of Coihueco, Chile",
     "until": "2027-01-02T19:55:14+00:00"
+  },
+  {
+    "at": "2027-01-01T19:43:41+00:00",
+    "causal": null,
+    "cf": 0.95,
+    "d": "M4.5 — 92 km SE of Vilyuchinsk, Russia. Depth: 74.5 km (intermediate)",
+    "e": "seismic",
+    "et": "earthquake",
+    "f": {
+      "depth_class": "intermediate",
+      "depth_km": 74.549,
+      "felt_reports": 0,
+      "impact_summary": "Light-to-moderate earthquake; may wake people and be clearly felt nearby.",
+      "magnitude": 4.5,
+      "max_mmi": 0.0,
+      "network": "us",
+      "observed_at": "2027-01-01T19:43:41+00:00",
+      "official_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx",
+      "place": "92 km SE of Vilyuchinsk, Russia",
+      "significance": 312,
+      "source": "USGS",
+      "source_record_id": "us7000u9sx",
+      "source_urls": [
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx"
+      ],
+      "status": "reviewed",
+      "tsunami": false,
+      "updated_at": "2027-01-01T20:16:31+00:00",
+      "visible_until": "2027-01-02T19:43:41+00:00"
+    },
+    "id": "usgs-us7000u9sx",
+    "intelligence": {
+      "change": "This is the first cycle in which the event appears in the Event Intelligence baseline; direction is not established yet.",
+      "change_reasons": [
+        "This event has entered the current EarthNet intelligence baseline."
+      ],
+      "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
+      "event_id": "usgs-us7000u9sx",
+      "event_key": "ae2212f017224b0347739d2c",
+      "evidence": {
+        "evidence_types": [
+          "provider_event_record"
+        ],
+        "freshness": "current",
+        "latest_evidence_at": "2027-01-01T20:16:31+00:00",
+        "limitations": [
+          "No matched humanitarian situation report is attached.",
+          "Independent corroboration is limited in the current evidence packet."
+        ],
+        "provider_count": 1,
+        "providers": [
+          "USGS"
+        ],
+        "reliefweb_report_count": 0,
+        "satellite_observation_count": 0,
+        "strength": "single-source",
+        "visual_record_count": 0
+      },
+      "generated_at": "2027-01-02T04:13:02+00:00",
+      "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
+      "mode": "deterministic_evidence_synthesis",
+      "model_generated": false,
+      "schema": "earthnet.event-intelligence.v0.1",
+      "situation": "An earthquake has been recorded in 92 km SE of Vilyuchinsk, Russia at magnitude 4.5 and depth 75 km. Maximum reported intensity is MMI 0. The provider currently records 0 felt reports.",
+      "trend": "new",
+      "uncertainty": "The current assessment relies on limited independent corroboration. Damage and service impacts are not yet supported by matched humanitarian reporting.",
+      "watch_next": [
+        "Aftershocks and official magnitude or intensity revisions",
+        "Tsunami information and civil-defence instructions",
+        "Confirmed damage, injuries and service disruption"
+      ]
+    },
+    "la": 52.2598,
+    "lo": 159.2178,
+    "media": [],
+    "r": "92 km SE of Vilyuchinsk, Russia",
+    "schema": "earthnet.event.v3",
+    "sources": [
+      {
+        "name": "USGS",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx"
+      }
+    ],
+    "status": "reviewed",
+    "sv": 54.0,
+    "t": "M4.5 — 92 km SE of Vilyuchinsk, Russia",
+    "until": "2027-01-02T19:43:41+00:00"
   },
   {
     "at": "2027-01-01T17:39:09+00:00",
@@ -1937,9 +2057,9 @@
     },
     "id": "usgs-us7000u9si",
     "intelligence": {
-      "change": "This is the first cycle in which the event appears in the Event Intelligence baseline; direction is not established yet.",
+      "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
-        "This event has entered the current EarthNet intelligence baseline."
+        "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
       "event_id": "usgs-us7000u9si",
@@ -1948,7 +2068,7 @@
         "evidence_types": [
           "provider_event_record"
         ],
-        "freshness": "live",
+        "freshness": "current",
         "latest_evidence_at": "2027-01-01T17:54:15+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
@@ -1963,13 +2083,13 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "The event is recorded instrumentally; human impact and damage are not yet confirmed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
       "schema": "earthnet.event-intelligence.v0.1",
       "situation": "An earthquake has been recorded in south of the Fiji Islands at magnitude 4.5 and depth 543 km. Maximum reported intensity is MMI 0. The provider currently records 0 felt reports.",
-      "trend": "new",
+      "trend": "stable",
       "uncertainty": "The current assessment relies on limited independent corroboration. Damage and service impacts are not yet supported by matched humanitarian reporting.",
       "watch_next": [
         "Aftershocks and official magnitude or intensity revisions",
@@ -1994,33 +2114,41 @@
     "until": "2027-01-02T17:39:09+00:00"
   },
   {
-    "at": "2027-01-01T20:12:13+00:00",
+    "at": "2027-01-02T04:12:27+00:00",
     "causal": null,
-    "cf": 0.85,
-    "d": "NOAA Storm Prediction Center day-1 categorical outlook: Slight Risk.",
-    "e": "atmosphere",
-    "et": "spc_severe_outlook",
+    "cf": 0.75,
+    "d": "SST: 29.5°C (anomaly +1.5°C — significant warm anomaly). Waves: 1.3 m max. Current: avg 1.31 m/s. Western node of the Indian Ocean Dipole. Positive IOD: warm west, cool east.",
+    "e": "ocean",
+    "et": "sst_anomaly",
     "f": {
-      "risk_category": "SLGT",
-      "risk_label": "Slight Risk",
-      "source": "NOAA SPC"
+      "anomaly_class": "significant warm anomaly",
+      "avg_current_ms": 1.31,
+      "avg_sst_c": 29.51,
+      "baseline_sst_c": 28.0,
+      "context": "Western node of the Indian Ocean Dipole. Positive IOD: warm west, cool east.",
+      "max_current_ms": 1.5,
+      "max_sst_c": 29.7,
+      "max_swell_m": 0.98,
+      "max_wave_m": 1.34,
+      "source": "Open-Meteo Marine",
+      "sst_anomaly_c": 1.51
     },
-    "id": "f73fdda520422df4",
-    "la": null,
-    "lo": null,
+    "id": "76e7666794364943",
+    "la": -5.0,
+    "lo": 55.0,
     "media": [],
-    "r": "Continental US",
+    "r": "Indian Ocean Dipole (West)",
     "schema": "earthnet.event.v3",
     "sources": [],
     "status": "active",
-    "sv": 50.0,
-    "t": "SPC Day-1 Severe Outlook: Slight Risk",
+    "sv": 50.2,
+    "t": "Indian Ocean Dipole (West)",
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "3d548bd179caedbd1e",
+      "assessment_id": "3a9ee42b5dce4a858a",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -2034,7 +2162,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -2079,7 +2207,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "42607a0dcdd9aae5",
+      "target_event_id": "586467de0eedaaf9",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -2093,14 +2221,14 @@
       "last_update": "2026-12-19T11:11:00Z",
       "source": "NASA EONET"
     },
-    "id": "42607a0dcdd9aae5",
+    "id": "586467de0eedaaf9",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "42607a0dcdd9aae5",
+      "event_id": "586467de0eedaaf9",
       "event_key": "06b85572048562de6313a9b0",
       "evidence": {
         "evidence_types": [
@@ -2109,7 +2237,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Visual evidence is contextual and may be obscured, delayed or unavailable.",
@@ -2126,7 +2254,7 @@
         "strength": "corroborated",
         "visual_record_count": 1
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -2145,7 +2273,7 @@
     "media": [
       {
         "attribution": "NASA EOSDIS Worldview/GIBS · VIIRS NOAA-20",
-        "captured_for_event_at": "2027-01-01T20:13:30+00:00",
+        "captured_for_event_at": "2027-01-02T04:13:02+00:00",
         "claim_boundary": "Satellite context and thermal detections do not establish ignition cause, containment or damage by themselves.",
         "media_type": "satellite_image",
         "provider": "NASA EOSDIS Worldview / GIBS",
@@ -2167,9 +2295,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "1d20c8f185c55fdc39",
+      "assessment_id": "b71af36306f2bcfe7f",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -2183,7 +2311,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -2228,7 +2356,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "56bff0636364706e",
+      "target_event_id": "314e0edbd4518945",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -2242,45 +2370,47 @@
       "last_update": "2026-12-15T16:30:00Z",
       "source": "NASA EONET"
     },
-    "id": "56bff0636364706e",
+    "id": "314e0edbd4518945",
     "intelligence": {
       "change": "The visual evidence packet changed.",
       "change_reasons": [
         "The visual evidence packet changed."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "56bff0636364706e",
+      "event_id": "314e0edbd4518945",
       "event_key": "df06f7f5aea60fd7215e44bd",
       "evidence": {
         "evidence_types": [
           "provider_event_record",
+          "visual_evidence",
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
+          "Visual evidence is contextual and may be obscured, delayed or unavailable.",
           "Spatial proximity does not by itself prove causation.",
-          "Some atmospheric and infrastructure signals share Open-Meteo inputs and are therefore not independent corroboration.",
-          "Independent corroboration is limited in the current evidence packet."
+          "Some atmospheric and infrastructure signals share Open-Meteo inputs and are therefore not independent corroboration."
         ],
-        "provider_count": 1,
+        "provider_count": 2,
         "providers": [
-          "NASA EONET"
+          "NASA EONET",
+          "NASA EOSDIS Worldview / GIBS"
         ],
         "reliefweb_report_count": 0,
         "satellite_observation_count": 0,
-        "strength": "single-source",
-        "visual_record_count": 0
+        "strength": "corroborated",
+        "visual_record_count": 1
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
       "schema": "earthnet.event-intelligence.v0.1",
       "situation": "The wildfire affecting Prescribed Fire TPR Texas Point RX, Jefferson, Texas remains active. Confirmed containment is not available in the current feeds.",
       "trend": "updated",
-      "uncertainty": "The current assessment relies on limited independent corroboration. Containment and emergency-service control are not confirmed. The proposed causal pathway is not sufficiently supported.",
+      "uncertainty": "Containment and emergency-service control are not confirmed. The proposed causal pathway is not sufficiently supported. Imagery provides context but does not prove cause, responsibility or downstream impact by itself.",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports",
@@ -2289,7 +2419,21 @@
     },
     "la": 29.692123,
     "lo": -93.939825,
-    "media": [],
+    "media": [
+      {
+        "attribution": "NASA EOSDIS Worldview/GIBS · VIIRS NOAA-20",
+        "captured_for_event_at": "2027-01-02T04:13:02+00:00",
+        "claim_boundary": "Satellite context and thermal detections do not establish ignition cause, containment or damage by themselves.",
+        "media_type": "satellite_image",
+        "provider": "NASA EOSDIS Worldview / GIBS",
+        "representation": "remote_sensing",
+        "schema": "earthnet.media.v0.1",
+        "sensor": "VIIRS NOAA-20",
+        "source_time": "2027-01-01",
+        "source_url": "https://worldview.earthdata.nasa.gov/",
+        "title": "VIIRS true-colour view with thermal anomaly overlay"
+      }
+    ],
     "r": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
     "satellite": [],
     "schema": "earthnet.event.v3",
@@ -2300,9 +2444,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "d3963793acc1929fcc",
+      "assessment_id": "6da2df77845c28453a",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -2316,7 +2460,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -2361,7 +2505,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "81fbd09171b34213",
+      "target_event_id": "146e8fb9729f8100",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -2375,45 +2519,47 @@
       "last_update": "2026-12-15T13:49:00Z",
       "source": "NASA EONET"
     },
-    "id": "81fbd09171b34213",
+    "id": "146e8fb9729f8100",
     "intelligence": {
       "change": "The visual evidence packet changed.",
       "change_reasons": [
         "The visual evidence packet changed."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "81fbd09171b34213",
+      "event_id": "146e8fb9729f8100",
       "event_key": "f312206bfa2e2afde0b7e118",
       "evidence": {
         "evidence_types": [
           "provider_event_record",
+          "visual_evidence",
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
+          "Visual evidence is contextual and may be obscured, delayed or unavailable.",
           "Spatial proximity does not by itself prove causation.",
-          "Some atmospheric and infrastructure signals share Open-Meteo inputs and are therefore not independent corroboration.",
-          "Independent corroboration is limited in the current evidence packet."
+          "Some atmospheric and infrastructure signals share Open-Meteo inputs and are therefore not independent corroboration."
         ],
-        "provider_count": 1,
+        "provider_count": 2,
         "providers": [
-          "NASA EONET"
+          "NASA EONET",
+          "NASA EOSDIS Worldview / GIBS"
         ],
         "reliefweb_report_count": 0,
         "satellite_observation_count": 0,
-        "strength": "single-source",
-        "visual_record_count": 0
+        "strength": "corroborated",
+        "visual_record_count": 1
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
       "schema": "earthnet.event-intelligence.v0.1",
       "situation": "The wildfire affecting Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas remains active. Confirmed containment is not available in the current feeds.",
       "trend": "updated",
-      "uncertainty": "The current assessment relies on limited independent corroboration. Containment and emergency-service control are not confirmed. The proposed causal pathway is not sufficiently supported.",
+      "uncertainty": "Containment and emergency-service control are not confirmed. The proposed causal pathway is not sufficiently supported. Imagery provides context but does not prove cause, responsibility or downstream impact by itself.",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports",
@@ -2422,7 +2568,21 @@
     },
     "la": 28.91415,
     "lo": -95.566083,
-    "media": [],
+    "media": [
+      {
+        "attribution": "NASA EOSDIS Worldview/GIBS · VIIRS NOAA-20",
+        "captured_for_event_at": "2027-01-02T04:13:02+00:00",
+        "claim_boundary": "Satellite context and thermal detections do not establish ignition cause, containment or damage by themselves.",
+        "media_type": "satellite_image",
+        "provider": "NASA EOSDIS Worldview / GIBS",
+        "representation": "remote_sensing",
+        "schema": "earthnet.media.v0.1",
+        "sensor": "VIIRS NOAA-20",
+        "source_time": "2027-01-01",
+        "source_url": "https://worldview.earthdata.nasa.gov/",
+        "title": "VIIRS true-colour view with thermal anomaly overlay"
+      }
+    ],
     "r": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
     "satellite": [],
     "schema": "earthnet.event.v3",
@@ -2433,9 +2593,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "a4dced0dfc779f6bf7",
+      "assessment_id": "78b55097812d4bade0",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -2449,7 +2609,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -2494,7 +2654,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "ae5f2f2bcffe6b0f",
+      "target_event_id": "6c74eba3a1c767b8",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -2508,45 +2668,47 @@
       "last_update": "2026-12-15T13:49:00Z",
       "source": "NASA EONET"
     },
-    "id": "ae5f2f2bcffe6b0f",
+    "id": "6c74eba3a1c767b8",
     "intelligence": {
       "change": "The visual evidence packet changed.",
       "change_reasons": [
         "The visual evidence packet changed."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "ae5f2f2bcffe6b0f",
+      "event_id": "6c74eba3a1c767b8",
       "event_key": "7d1e318df2230eaa34b15f1c",
       "evidence": {
         "evidence_types": [
           "provider_event_record",
+          "visual_evidence",
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
+          "Visual evidence is contextual and may be obscured, delayed or unavailable.",
           "Spatial proximity does not by itself prove causation.",
-          "Some atmospheric and infrastructure signals share Open-Meteo inputs and are therefore not independent corroboration.",
-          "Independent corroboration is limited in the current evidence packet."
+          "Some atmospheric and infrastructure signals share Open-Meteo inputs and are therefore not independent corroboration."
         ],
-        "provider_count": 1,
+        "provider_count": 2,
         "providers": [
-          "NASA EONET"
+          "NASA EONET",
+          "NASA EOSDIS Worldview / GIBS"
         ],
         "reliefweb_report_count": 0,
         "satellite_observation_count": 0,
-        "strength": "single-source",
-        "visual_record_count": 0
+        "strength": "corroborated",
+        "visual_record_count": 1
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
       "schema": "earthnet.event-intelligence.v0.1",
       "situation": "The wildfire affecting Prescribed Fire BRR Brood Pond RX, Matagorda, Texas remains active. Confirmed containment is not available in the current feeds.",
       "trend": "updated",
-      "uncertainty": "The current assessment relies on limited independent corroboration. Containment and emergency-service control are not confirmed. The proposed causal pathway is not sufficiently supported.",
+      "uncertainty": "Containment and emergency-service control are not confirmed. The proposed causal pathway is not sufficiently supported. Imagery provides context but does not prove cause, responsibility or downstream impact by itself.",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports",
@@ -2555,7 +2717,21 @@
     },
     "la": 28.761167,
     "lo": -95.822778,
-    "media": [],
+    "media": [
+      {
+        "attribution": "NASA EOSDIS Worldview/GIBS · VIIRS NOAA-20",
+        "captured_for_event_at": "2027-01-02T04:13:02+00:00",
+        "claim_boundary": "Satellite context and thermal detections do not establish ignition cause, containment or damage by themselves.",
+        "media_type": "satellite_image",
+        "provider": "NASA EOSDIS Worldview / GIBS",
+        "representation": "remote_sensing",
+        "schema": "earthnet.media.v0.1",
+        "sensor": "VIIRS NOAA-20",
+        "source_time": "2027-01-01",
+        "source_url": "https://worldview.earthdata.nasa.gov/",
+        "title": "VIIRS true-colour view with thermal anomaly overlay"
+      }
+    ],
     "r": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
     "satellite": [],
     "schema": "earthnet.event.v3",
@@ -2566,9 +2742,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "87fc5f722407d666f8",
+      "assessment_id": "26d38b70b3e75b80ca",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -2582,7 +2758,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -2627,7 +2803,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "3f2868cd66944b58",
+      "target_event_id": "a0ac27ea6ba62fff",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -2641,14 +2817,14 @@
       "last_update": "2026-12-15T13:48:00Z",
       "source": "NASA EONET"
     },
-    "id": "3f2868cd66944b58",
+    "id": "a0ac27ea6ba62fff",
     "intelligence": {
-      "change": "The visual evidence packet changed.",
+      "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
-        "The visual evidence packet changed."
+        "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "3f2868cd66944b58",
+      "event_id": "a0ac27ea6ba62fff",
       "event_key": "990405d028e7cc1570ad739d",
       "evidence": {
         "evidence_types": [
@@ -2656,7 +2832,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -2672,13 +2848,13 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
       "schema": "earthnet.event-intelligence.v0.1",
       "situation": "The wildfire affecting Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas remains active. Confirmed containment is not available in the current feeds.",
-      "trend": "updated",
+      "trend": "stable",
       "uncertainty": "The current assessment relies on limited independent corroboration. Containment and emergency-service control are not confirmed. The proposed causal pathway is not sufficiently supported.",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
@@ -2699,9 +2875,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "5b8020ed5a03c55302",
+      "assessment_id": "9ac2fa502805e68554",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -2715,7 +2891,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -2760,7 +2936,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "17812eda33bfe3d5",
+      "target_event_id": "b6239e461e81712c",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -2774,14 +2950,14 @@
       "last_update": "2026-12-15T10:30:00Z",
       "source": "NASA EONET"
     },
-    "id": "17812eda33bfe3d5",
+    "id": "b6239e461e81712c",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "17812eda33bfe3d5",
+      "event_id": "b6239e461e81712c",
       "event_key": "f56e9f7e84ff23e0cd843e58",
       "evidence": {
         "evidence_types": [
@@ -2789,7 +2965,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -2805,7 +2981,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -2831,9 +3007,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "e7b708d2f54f8afcac",
+      "assessment_id": "5d39ac3a86c394d1ed",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -2847,7 +3023,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -2892,7 +3068,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "827be4b4671d43ad",
+      "target_event_id": "7b254bc6fa59b1d6",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -2906,14 +3082,14 @@
       "last_update": "2026-12-14T12:10:00Z",
       "source": "NASA EONET"
     },
-    "id": "827be4b4671d43ad",
+    "id": "7b254bc6fa59b1d6",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "827be4b4671d43ad",
+      "event_id": "7b254bc6fa59b1d6",
       "event_key": "ebe5bebe703fd4c49bfcbd93",
       "evidence": {
         "evidence_types": [
@@ -2921,7 +3097,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -2937,7 +3113,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -2963,9 +3139,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "4d39e03038c5681d57",
+      "assessment_id": "4f8f453d74b9102319",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -2979,7 +3155,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -3024,7 +3200,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "2d8177bf39a7b82c",
+      "target_event_id": "beacdd37c8e016ae",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -3038,14 +3214,14 @@
       "last_update": "2026-12-11T07:03:00Z",
       "source": "NASA EONET"
     },
-    "id": "2d8177bf39a7b82c",
+    "id": "beacdd37c8e016ae",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "2d8177bf39a7b82c",
+      "event_id": "beacdd37c8e016ae",
       "event_key": "dd61f4832131e086da8a2ced",
       "evidence": {
         "evidence_types": [
@@ -3053,7 +3229,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -3069,7 +3245,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -3095,9 +3271,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "4e83aeb99c03cffaf5",
+      "assessment_id": "01740cd7ae0e966ff9",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -3111,7 +3287,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -3156,7 +3332,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "55170cc5ef741a20",
+      "target_event_id": "9c9dc58c1fa56eb2",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -3170,14 +3346,14 @@
       "last_update": "2026-12-10T11:47:00Z",
       "source": "NASA EONET"
     },
-    "id": "55170cc5ef741a20",
+    "id": "9c9dc58c1fa56eb2",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "55170cc5ef741a20",
+      "event_id": "9c9dc58c1fa56eb2",
       "event_key": "4113764acee5fe9fc80637ee",
       "evidence": {
         "evidence_types": [
@@ -3185,7 +3361,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -3201,7 +3377,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -3227,9 +3403,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "d8c8fcd225ce8f5b0b",
+      "assessment_id": "21d56d3c8962113601",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -3243,7 +3419,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -3288,7 +3464,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "b320db78949696d5",
+      "target_event_id": "5836e1324e88b734",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -3302,14 +3478,14 @@
       "last_update": "2026-12-08T12:38:00Z",
       "source": "NASA EONET"
     },
-    "id": "b320db78949696d5",
+    "id": "5836e1324e88b734",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "b320db78949696d5",
+      "event_id": "5836e1324e88b734",
       "event_key": "3c16f58278ad261372111575",
       "evidence": {
         "evidence_types": [
@@ -3317,7 +3493,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -3333,7 +3509,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -3359,9 +3535,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "4d201c0c1c66844c2a",
+      "assessment_id": "33ca9c935d0eaaea12",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -3375,7 +3551,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -3420,7 +3596,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "eda6edf8a4fcaf1c",
+      "target_event_id": "1d54f481f49c390e",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -3434,14 +3610,14 @@
       "last_update": "2026-12-08T11:07:00Z",
       "source": "NASA EONET"
     },
-    "id": "eda6edf8a4fcaf1c",
+    "id": "1d54f481f49c390e",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "eda6edf8a4fcaf1c",
+      "event_id": "1d54f481f49c390e",
       "event_key": "35afb9270db8bd607db2fa2f",
       "evidence": {
         "evidence_types": [
@@ -3449,7 +3625,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -3465,7 +3641,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -3491,9 +3667,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "9d35234fe280106b97",
+      "assessment_id": "c5563d7aad70823354",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -3507,7 +3683,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -3552,7 +3728,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "c7ae0b96390463f9",
+      "target_event_id": "9b60644b7a5e72d6",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -3566,14 +3742,14 @@
       "last_update": "2026-12-07T09:39:00Z",
       "source": "NASA EONET"
     },
-    "id": "c7ae0b96390463f9",
+    "id": "9b60644b7a5e72d6",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "c7ae0b96390463f9",
+      "event_id": "9b60644b7a5e72d6",
       "event_key": "a7e18e854d00560bb1a1f0fa",
       "evidence": {
         "evidence_types": [
@@ -3581,7 +3757,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -3597,7 +3773,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -3623,9 +3799,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "9437911e096883335d",
+      "assessment_id": "41d1998ede705d41e6",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -3639,7 +3815,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -3684,7 +3860,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "62d6ffc6d8af46a3",
+      "target_event_id": "57689d1604be32ea",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -3698,14 +3874,14 @@
       "last_update": "2026-12-07T09:36:00Z",
       "source": "NASA EONET"
     },
-    "id": "62d6ffc6d8af46a3",
+    "id": "57689d1604be32ea",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "62d6ffc6d8af46a3",
+      "event_id": "57689d1604be32ea",
       "event_key": "74d1bcd06a2733de09b494d7",
       "evidence": {
         "evidence_types": [
@@ -3713,7 +3889,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -3729,7 +3905,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -3755,9 +3931,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "95ade393c1239746d5",
+      "assessment_id": "cfecdcd42d60cc9559",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -3771,7 +3947,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -3816,7 +3992,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "b1518a318e22b7ed",
+      "target_event_id": "4f7741ad726d803b",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -3830,14 +4006,14 @@
       "last_update": "2026-12-03T12:56:00Z",
       "source": "NASA EONET"
     },
-    "id": "b1518a318e22b7ed",
+    "id": "4f7741ad726d803b",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "b1518a318e22b7ed",
+      "event_id": "4f7741ad726d803b",
       "event_key": "275b3b5b94cba9c199198738",
       "evidence": {
         "evidence_types": [
@@ -3845,7 +4021,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -3861,7 +4037,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -3887,9 +4063,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "5e23b51f03ceb499b0",
+      "assessment_id": "0c4622cc5a0fa06d96",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -3903,7 +4079,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -3948,7 +4124,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "f67285546e772c09",
+      "target_event_id": "df294fe6af32524e",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -3962,14 +4138,14 @@
       "last_update": "2026-12-02T16:21:00Z",
       "source": "NASA EONET"
     },
-    "id": "f67285546e772c09",
+    "id": "df294fe6af32524e",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "f67285546e772c09",
+      "event_id": "df294fe6af32524e",
       "event_key": "35af276c1dae18c1b1393912",
       "evidence": {
         "evidence_types": [
@@ -3977,7 +4153,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -3993,7 +4169,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -4019,9 +4195,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "0277090ba15f8d9d2b",
+      "assessment_id": "d435a8f440ac233c1b",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -4035,7 +4211,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -4080,7 +4256,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "9349bb38f38baa03",
+      "target_event_id": "7e5ac6c413a8e14d",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -4094,14 +4270,14 @@
       "last_update": "2026-12-02T08:15:00Z",
       "source": "NASA EONET"
     },
-    "id": "9349bb38f38baa03",
+    "id": "7e5ac6c413a8e14d",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "9349bb38f38baa03",
+      "event_id": "7e5ac6c413a8e14d",
       "event_key": "00ffb8b95a0173f6d8d0dd4a",
       "evidence": {
         "evidence_types": [
@@ -4109,7 +4285,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -4125,7 +4301,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -4151,9 +4327,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "ead356f0ac10f052da",
+      "assessment_id": "130e1cf64944a2761c",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -4167,7 +4343,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -4212,7 +4388,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "c6c525f834d7c5e4",
+      "target_event_id": "12a7278315bb122c",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -4226,14 +4402,14 @@
       "last_update": "2026-12-01T10:16:00Z",
       "source": "NASA EONET"
     },
-    "id": "c6c525f834d7c5e4",
+    "id": "12a7278315bb122c",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "c6c525f834d7c5e4",
+      "event_id": "12a7278315bb122c",
       "event_key": "78ae24e77bfb844d22eb71b0",
       "evidence": {
         "evidence_types": [
@@ -4241,7 +4417,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -4257,7 +4433,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -4283,9 +4459,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "77a0d9ad68dad41fbc",
+      "assessment_id": "d62d5e589aca866fcd",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -4299,7 +4475,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -4344,7 +4520,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "4035991163a79f1b",
+      "target_event_id": "db31344f4ccd8346",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -4358,14 +4534,14 @@
       "last_update": "2026-12-01T08:58:00Z",
       "source": "NASA EONET"
     },
-    "id": "4035991163a79f1b",
+    "id": "db31344f4ccd8346",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "4035991163a79f1b",
+      "event_id": "db31344f4ccd8346",
       "event_key": "cd3b280c351e6d56217ede9b",
       "evidence": {
         "evidence_types": [
@@ -4373,7 +4549,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -4389,7 +4565,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -4415,9 +4591,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "10568e0c35e73980cb",
+      "assessment_id": "ea3d12c9f519d260ff",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -4431,7 +4607,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -4476,7 +4652,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "80baa71d8de40ef3",
+      "target_event_id": "98bb32fc9b03ae8b",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -4490,14 +4666,14 @@
       "last_update": "2026-11-25T10:43:00Z",
       "source": "NASA EONET"
     },
-    "id": "80baa71d8de40ef3",
+    "id": "98bb32fc9b03ae8b",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "80baa71d8de40ef3",
+      "event_id": "98bb32fc9b03ae8b",
       "event_key": "56b282d7013840a422016cae",
       "evidence": {
         "evidence_types": [
@@ -4505,7 +4681,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -4521,7 +4697,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -4547,9 +4723,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "e72c8a1ab6331ee375",
+      "assessment_id": "8dbc9f0ea0bc366f4e",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -4563,7 +4739,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -4608,7 +4784,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "048fcce1cf8369f8",
+      "target_event_id": "0e007b30d15ba01d",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -4622,14 +4798,14 @@
       "last_update": "2026-11-24T10:44:00Z",
       "source": "NASA EONET"
     },
-    "id": "048fcce1cf8369f8",
+    "id": "0e007b30d15ba01d",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "048fcce1cf8369f8",
+      "event_id": "0e007b30d15ba01d",
       "event_key": "7c0c7ac1d4a91bd3beffba40",
       "evidence": {
         "evidence_types": [
@@ -4637,7 +4813,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -4653,7 +4829,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -4679,9 +4855,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "1ff83421b64958aef0",
+      "assessment_id": "93d964d10a7ae2fc86",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -4695,7 +4871,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -4740,7 +4916,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "b3010513b36efaa3",
+      "target_event_id": "026b762177a228de",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -4754,14 +4930,14 @@
       "last_update": "2026-11-24T08:15:00Z",
       "source": "NASA EONET"
     },
-    "id": "b3010513b36efaa3",
+    "id": "026b762177a228de",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "b3010513b36efaa3",
+      "event_id": "026b762177a228de",
       "event_key": "2ff73bb7b1ebd8ada03b0534",
       "evidence": {
         "evidence_types": [
@@ -4769,7 +4945,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -4785,7 +4961,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -4811,9 +4987,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "c67301b1f80f392779",
+      "assessment_id": "1c0b3b9e9b961306ea",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -4827,7 +5003,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -4872,7 +5048,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "958d8f98758fe392",
+      "target_event_id": "2599920fdd9ed882",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -4886,14 +5062,14 @@
       "last_update": "2026-11-21T23:15:00Z",
       "source": "NASA EONET"
     },
-    "id": "958d8f98758fe392",
+    "id": "2599920fdd9ed882",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "958d8f98758fe392",
+      "event_id": "2599920fdd9ed882",
       "event_key": "23581e2933337d512dd2b027",
       "evidence": {
         "evidence_types": [
@@ -4901,7 +5077,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -4917,7 +5093,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -4943,9 +5119,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "d9f003128b17228c8a",
+      "assessment_id": "282c954236d03b881f",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -4959,7 +5135,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -5004,7 +5180,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "fb0f23a91fb0e57a",
+      "target_event_id": "d93f23e4ad33707d",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -5018,14 +5194,14 @@
       "last_update": "2026-11-20T13:16:00Z",
       "source": "NASA EONET"
     },
-    "id": "fb0f23a91fb0e57a",
+    "id": "d93f23e4ad33707d",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "fb0f23a91fb0e57a",
+      "event_id": "d93f23e4ad33707d",
       "event_key": "b9bc97159dcd28d2d95e6664",
       "evidence": {
         "evidence_types": [
@@ -5033,7 +5209,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -5049,7 +5225,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -5075,9 +5251,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "cfe836d1f03b4b7cdf",
+      "assessment_id": "eb6621127afc7ebe00",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -5091,7 +5267,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -5136,7 +5312,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "7ea7c800e26562b8",
+      "target_event_id": "e3754c32a46c1269",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -5150,14 +5326,14 @@
       "last_update": "2026-11-18T14:11:00Z",
       "source": "NASA EONET"
     },
-    "id": "7ea7c800e26562b8",
+    "id": "e3754c32a46c1269",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "7ea7c800e26562b8",
+      "event_id": "e3754c32a46c1269",
       "event_key": "1b37e670de2bb26fbdee9231",
       "evidence": {
         "evidence_types": [
@@ -5165,7 +5341,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -5181,7 +5357,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -5207,9 +5383,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "f29c4a81a828389732",
+      "assessment_id": "aafdde145154547b38",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -5223,7 +5399,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -5268,7 +5444,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "07413a4d345c1b1e",
+      "target_event_id": "246b7538d62fa30c",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -5282,14 +5458,14 @@
       "last_update": "2026-11-18T09:44:00Z",
       "source": "NASA EONET"
     },
-    "id": "07413a4d345c1b1e",
+    "id": "246b7538d62fa30c",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "07413a4d345c1b1e",
+      "event_id": "246b7538d62fa30c",
       "event_key": "9e5d3145b7864a214ec8aa98",
       "evidence": {
         "evidence_types": [
@@ -5297,7 +5473,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -5313,7 +5489,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -5339,9 +5515,9 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:20+00:00",
+    "at": "2027-01-02T04:12:30+00:00",
     "causal": {
-      "assessment_id": "d3a3b5915dc3073f0f",
+      "assessment_id": "37e16c75ea1366b0db",
       "baseline": {
         "limitation": "A location-specific seasonal climatology has not yet been applied in v0.1.",
         "method": "Published hazard thresholds and current-cycle event relationships",
@@ -5355,7 +5531,7 @@
         "relationship": 0.25
       },
       "contradicting_evidence": [],
-      "generated_at": "2027-01-01T20:13:05+00:00",
+      "generated_at": "2027-01-02T04:12:48+00:00",
       "headline": "Active wildfire is confirmed, but local causal drivers remain under-observed",
       "hypotheses": [
         {
@@ -5400,7 +5576,7 @@
       "schema": "earthnet.causal-assessment.v0.1",
       "status": "insufficient_evidence",
       "supporting_evidence": [],
-      "target_event_id": "509ab1c798035523",
+      "target_event_id": "96bc0e3b602c4f5c",
       "watch_next": [
         "Temperature, humidity, wind and rainfall trend over the next 6–24 hours",
         "New official fire detections, perimeter updates or containment reports"
@@ -5414,14 +5590,14 @@
       "last_update": "2026-11-18T09:44:00Z",
       "source": "NASA EONET"
     },
-    "id": "509ab1c798035523",
+    "id": "96bc0e3b602c4f5c",
     "intelligence": {
       "change": "No material change is confirmed since the previous successful EarthNet cycle.",
       "change_reasons": [
         "No material change is confirmed since the previous successful EarthNet cycle."
       ],
       "claim_boundary": "EarthNet separates provider observations, attributed reports, deterministic inference and watch conditions. This assessment is not an official warning, attribution finding or tactical directive.",
-      "event_id": "509ab1c798035523",
+      "event_id": "96bc0e3b602c4f5c",
       "event_key": "0118a2d6a777515639a9f462",
       "evidence": {
         "evidence_types": [
@@ -5429,7 +5605,7 @@
           "deterministic_causal_assessment"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:20+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:30+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Spatial proximity does not by itself prove causation.",
@@ -5445,7 +5621,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include danger to exposed communities, smoke, road access and essential infrastructure. Evacuations, injuries and damage are not confirmed by the current EarthNet evidence packet.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -5471,75 +5647,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:13:02+00:00",
-    "causal": null,
-    "cf": 0.72,
-    "d": "Model-derived IVT estimate 1174.8 kg m⁻¹ s⁻¹ toward 136.5°.",
-    "e": "atmosphere",
-    "et": "moisture_transport_context",
-    "f": {
-      "atmospheric_river_classification": false,
-      "claim_boundary": "IVT magnitude and direction are moisture-transport context only. Atmospheric-river identification requires separate geometry, persistence and independent-evidence criteria.",
-      "confidence_semantics": "evidence_or_data_confidence_not_event_probability",
-      "context": "Moisture transport west of the North Island.",
-      "ivt_kg_m_s": 1174.8,
-      "operational": false,
-      "promotion_policy": "earthnet.environmental-context-public.v0.1",
-      "public_context": true,
-      "research_only": false,
-      "severity_semantics": "research_attention_score_not_hazard_declaration",
-      "source": "ECMWF via Open-Meteo",
-      "source_research_only": true,
-      "transport_towards_deg": 136.5
-    },
-    "id": "6f47132518369091",
-    "la": -38.5,
-    "lo": 170.5,
-    "media": [],
-    "r": "North Island Tasman approach",
-    "schema": "earthnet.event.v3",
-    "sources": [],
-    "status": "active",
-    "sv": 50.0,
-    "t": "Elevated moisture transport — North Island Tasman approach",
-    "until": null
-  },
-  {
-    "at": "2027-01-01T20:13:02+00:00",
-    "causal": null,
-    "cf": 0.72,
-    "d": "Model-derived IVT estimate 368.3 kg m⁻¹ s⁻¹ toward 117.1°.",
-    "e": "atmosphere",
-    "et": "moisture_transport_context",
-    "f": {
-      "atmospheric_river_classification": false,
-      "claim_boundary": "IVT magnitude and direction are moisture-transport context only. Atmospheric-river identification requires separate geometry, persistence and independent-evidence criteria.",
-      "confidence_semantics": "evidence_or_data_confidence_not_event_probability",
-      "context": "Northeast Atlantic moisture transport approaching western Europe.",
-      "ivt_kg_m_s": 368.3,
-      "operational": false,
-      "promotion_policy": "earthnet.environmental-context-public.v0.1",
-      "public_context": true,
-      "research_only": false,
-      "severity_semantics": "research_attention_score_not_hazard_declaration",
-      "source": "ECMWF via Open-Meteo",
-      "source_research_only": true,
-      "transport_towards_deg": 117.1
-    },
-    "id": "4423618a49bafbb7",
-    "la": 48.0,
-    "lo": -12.0,
-    "media": [],
-    "r": "Western Europe Atlantic approach",
-    "schema": "earthnet.event.v3",
-    "sources": [],
-    "status": "active",
-    "sv": 50.0,
-    "t": "Elevated moisture transport — Western Europe Atlantic approach",
-    "until": null
-  },
-  {
-    "at": "2027-01-01T20:12:11+00:00",
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Routine pass (very small) — 2023 FP1 (~13–33 m). Closest approach: 4,700,548 km (12.23 lunar distances) at 2.9 km/s. Approach time: 2027-01-03T01:30:00+00:00. A close approach listing is not itself an impact prediction.",
@@ -5570,7 +5678,21 @@
     "id": "jpl-cad-2023 FP1-2027-Jan-03-01:30",
     "la": null,
     "lo": null,
-    "media": [],
+    "media": [
+      {
+        "attribution": "NASA/JPL-Caltech",
+        "captured_for_event_at": "2027-01-02T04:13:02+00:00",
+        "claim_boundary": "EarthNet will not substitute a generic asteroid image for this named object. Close-approach geometry remains sourced from NASA/JPL CNEOS.",
+        "designation": "2023 FP1",
+        "media_type": "source_note",
+        "provider": "NASA/JPL CNEOS",
+        "representation": "no_verified_object_image",
+        "schema": "earthnet.media.v0.1",
+        "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2023%20FP1",
+        "title": "No verified NASA image matched 2023 FP1",
+        "verified_object_match": false
+      }
+    ],
     "r": "Near Earth",
     "schema": "earthnet.event.v3",
     "sources": [
@@ -5589,23 +5711,23 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:16+00:00",
+    "at": "2027-01-02T04:12:28+00:00",
     "causal": null,
     "cf": 0.75,
-    "d": "Antarctic Peninsula (Weddell): avg SST 3.3°C (anomaly +3.3°C). SIGNIFICANT WARMING. Most rapidly warming polar region. Key ice shelf stability zone. Waves: 0.9 m.",
+    "d": "Antarctic Peninsula (Weddell): avg SST 3.2°C (anomaly +3.2°C). SIGNIFICANT WARMING. Most rapidly warming polar region. Key ice shelf stability zone. Waves: 0.7 m.",
     "e": "cryosphere",
     "et": "ice_region_warming",
     "f": {
-      "anomaly_c": 3.3,
-      "avg_sst_c": 3.3,
+      "anomaly_c": 3.22,
+      "avg_sst_c": 3.22,
       "context": "Most rapidly warming polar region. Key ice shelf stability zone.",
       "freeze_baseline_c": 0.0,
-      "max_sst_c": 4.1,
-      "max_wave_m": 0.92,
+      "max_sst_c": 3.9,
+      "max_wave_m": 0.74,
       "source": "Open-Meteo Marine",
       "status": "SIGNIFICANT WARMING"
     },
-    "id": "a66e154b88e65c23",
+    "id": "721b0e8942d64a29",
     "la": -64.0,
     "lo": -60.0,
     "media": [],
@@ -5613,72 +5735,72 @@
     "schema": "earthnet.event.v3",
     "sources": [],
     "status": "SIGNIFICANT WARMING",
-    "sv": 49.5,
+    "sv": 48.300000000000004,
     "t": "Antarctic Peninsula (Weddell)",
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:15+00:00",
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
-    "cf": 0.75,
-    "d": "SST: 29.4°C (anomaly +1.4°C — warm anomaly). Waves: 1.3 m max. Current: avg 1.58 m/s. Western node of the Indian Ocean Dipole. Positive IOD: warm west, cool east.",
-    "e": "ocean",
-    "et": "ocean_state",
+    "cf": 0.9,
+    "d": "Routine pass (small) — 2026 YK3 (~26–66 m). Closest approach: 5,012,900 km (13.04 lunar distances) at 15.8 km/s. Approach time: 2027-01-08T22:06:00+00:00. A close approach listing is not itself an impact prediction.",
+    "e": "neo",
+    "et": "close_approach",
     "f": {
-      "anomaly_class": "warm anomaly",
-      "avg_current_ms": 1.58,
-      "avg_sst_c": 29.45,
-      "baseline_sst_c": 28.0,
-      "context": "Western node of the Indian Ocean Dipole. Positive IOD: warm west, cool east.",
-      "max_current_ms": 1.8,
-      "max_sst_c": 29.6,
-      "max_swell_m": 0.88,
-      "max_wave_m": 1.26,
-      "source": "Open-Meteo Marine",
-      "sst_anomaly_c": 1.45
+      "approach_time": "2027-01-08T22:06:00+00:00",
+      "approach_time_raw": "2027-Jan-08 22:06",
+      "designation": "2026 YK3",
+      "distance_au": 0.0335091693108107,
+      "distance_km": 5012900,
+      "estimated_diameter_max_m": 65.9,
+      "estimated_diameter_min_m": 26.4,
+      "estimated_size": "~26–66 m",
+      "h_magnitude": 25.017,
+      "impact_risk_note": "NASA/JPL close approach data records proximity. It does not by itself indicate that an Earth impact is predicted.",
+      "lunar_distances": 13.04,
+      "official_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YK3",
+      "source": "NASA/JPL CNEOS",
+      "source_urls": [
+        "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YK3",
+        "https://cneos.jpl.nasa.gov/ca/"
+      ],
+      "status": "scheduled close approach",
+      "threat_class": "Routine pass (small)",
+      "velocity_kms": 15.7918925445145
     },
-    "id": "ffe50110ec4278c7",
-    "la": -5.0,
-    "lo": 55.0,
-    "media": [],
-    "r": "Indian Ocean Dipole (West)",
+    "id": "jpl-cad-2026 YK3-2027-Jan-08-22:06",
+    "la": null,
+    "lo": null,
+    "media": [
+      {
+        "attribution": "NASA/JPL-Caltech",
+        "captured_for_event_at": "2027-01-02T04:13:02+00:00",
+        "claim_boundary": "EarthNet will not substitute a generic asteroid image for this named object. Close-approach geometry remains sourced from NASA/JPL CNEOS.",
+        "designation": "2026 YK3",
+        "media_type": "source_note",
+        "provider": "NASA/JPL CNEOS",
+        "representation": "no_verified_object_image",
+        "schema": "earthnet.media.v0.1",
+        "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YK3",
+        "title": "No verified NASA image matched 2026 YK3",
+        "verified_object_match": false
+      }
+    ],
+    "r": "Near Earth",
     "schema": "earthnet.event.v3",
-    "sources": [],
-    "status": "active",
-    "sv": 49.0,
-    "t": "Indian Ocean Dipole (West)",
-    "until": null
-  },
-  {
-    "at": "2027-01-01T20:12:15+00:00",
-    "causal": null,
-    "cf": 0.75,
-    "d": "SST: 5.4°C (anomaly +1.4°C — warm anomaly). Waves: 5.2 m max. Current: avg 1.18 m/s. Antarctic Circumpolar Current gateway. Temperature and current signals.",
-    "e": "ocean",
-    "et": "ocean_state",
-    "f": {
-      "anomaly_class": "warm anomaly",
-      "avg_current_ms": 1.18,
-      "avg_sst_c": 5.4,
-      "baseline_sst_c": 4.0,
-      "context": "Antarctic Circumpolar Current gateway. Temperature and current signals.",
-      "max_current_ms": 1.5,
-      "max_sst_c": 5.4,
-      "max_swell_m": 3.88,
-      "max_wave_m": 5.22,
-      "source": "Open-Meteo Marine",
-      "sst_anomaly_c": 1.4
-    },
-    "id": "22b6208d55ae188b",
-    "la": -58.0,
-    "lo": -65.0,
-    "media": [],
-    "r": "Southern Ocean (Drake Passage)",
-    "schema": "earthnet.event.v3",
-    "sources": [],
-    "status": "active",
-    "sv": 48.0,
-    "t": "Southern Ocean (Drake Passage)",
+    "sources": [
+      {
+        "name": "NASA/JPL CNEOS",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YK3"
+      },
+      {
+        "name": "NASA/JPL CNEOS evidence",
+        "url": "https://cneos.jpl.nasa.gov/ca/"
+      }
+    ],
+    "status": "scheduled close approach",
+    "sv": 46.385329102702876,
+    "t": "2026 YK3 — Routine pass (small)",
     "until": null
   },
   {
@@ -5738,7 +5860,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include ash exposure, aviation disruption, lava, pyroclastic activity or lahars; the active hazard mix is not fully specified in the current feed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -5825,7 +5947,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include ash exposure, aviation disruption, lava, pyroclastic activity or lahars; the active hazard mix is not fully specified in the current feed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -5912,7 +6034,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include ash exposure, aviation disruption, lava, pyroclastic activity or lahars; the active hazard mix is not fully specified in the current feed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -5999,7 +6121,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include ash exposure, aviation disruption, lava, pyroclastic activity or lahars; the active hazard mix is not fully specified in the current feed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -6087,7 +6209,7 @@
         "strength": "corroborated",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include ash exposure, aviation disruption, lava, pyroclastic activity or lahars; the active hazard mix is not fully specified in the current feed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -6179,7 +6301,7 @@
         "strength": "corroborated",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include ash exposure, aviation disruption, lava, pyroclastic activity or lahars; the active hazard mix is not fully specified in the current feed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -6270,7 +6392,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include ash exposure, aviation disruption, lava, pyroclastic activity or lahars; the active hazard mix is not fully specified in the current feed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -6357,7 +6479,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include ash exposure, aviation disruption, lava, pyroclastic activity or lahars; the active hazard mix is not fully specified in the current feed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -6444,7 +6566,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Potential consequences include ash exposure, aviation disruption, lava, pyroclastic activity or lahars; the active hazard mix is not fully specified in the current feed.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -6475,7 +6597,73 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:08+00:00",
+    "at": "2027-01-02T04:12:27+00:00",
+    "causal": null,
+    "cf": 0.75,
+    "d": "SST: 22.8°C (anomaly -1.2°C — cold anomaly). Waves: 2.6 m max. Current: avg 0.67 m/s. Gulf Stream separation point. Temperature and current velocity indicate AMOC transport.",
+    "e": "ocean",
+    "et": "ocean_state",
+    "f": {
+      "anomaly_class": "cold anomaly",
+      "avg_current_ms": 0.67,
+      "avg_sst_c": 22.78,
+      "baseline_sst_c": 24.0,
+      "context": "Gulf Stream separation point. Temperature and current velocity indicate AMOC transport.",
+      "max_current_ms": 1.4,
+      "max_sst_c": 23.1,
+      "max_swell_m": 1.44,
+      "max_wave_m": 2.56,
+      "source": "Open-Meteo Marine",
+      "sst_anomaly_c": -1.22
+    },
+    "id": "c81828d13e6dce23",
+    "la": 35.0,
+    "lo": -74.0,
+    "media": [],
+    "r": "Gulf Stream (Cape Hatteras)",
+    "schema": "earthnet.event.v3",
+    "sources": [],
+    "status": "active",
+    "sv": 44.4,
+    "t": "Gulf Stream (Cape Hatteras)",
+    "until": null
+  },
+  {
+    "at": "2027-01-02T04:12:46+00:00",
+    "causal": null,
+    "cf": 0.72,
+    "d": "Model-derived IVT estimate 264.1 kg m⁻¹ s⁻¹ toward 24.2°.",
+    "e": "atmosphere",
+    "et": "moisture_transport_context",
+    "f": {
+      "atmospheric_river_classification": false,
+      "claim_boundary": "IVT magnitude and direction are moisture-transport context only. Atmospheric-river identification requires separate geometry, persistence and independent-evidence criteria.",
+      "confidence_semantics": "evidence_or_data_confidence_not_event_probability",
+      "context": "Moisture transport west of the North Island.",
+      "ivt_kg_m_s": 264.1,
+      "operational": false,
+      "promotion_policy": "earthnet.environmental-context-public.v0.1",
+      "public_context": true,
+      "research_only": false,
+      "severity_semantics": "research_attention_score_not_hazard_declaration",
+      "source": "ECMWF via Open-Meteo",
+      "source_research_only": true,
+      "transport_towards_deg": 24.2
+    },
+    "id": "6a0269a6ef79ae33",
+    "la": -38.5,
+    "lo": 170.5,
+    "media": [],
+    "r": "North Island Tasman approach",
+    "schema": "earthnet.event.v3",
+    "sources": [],
+    "status": "active",
+    "sv": 42.00833333333334,
+    "t": "Elevated moisture transport — North Island Tasman approach",
+    "until": null
+  },
+  {
+    "at": "2027-01-02T04:12:06+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Volcanic Alert Level 2. Aviation colour code: Yellow. Current state: moderate to heightened unrest. Moderate to heightened volcanic unrest.. Hazards: Volcanic unrest hazards, potential for eruption hazards.",
@@ -6521,7 +6709,7 @@
           "provider_event_record"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:08+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:06+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Independent corroboration is limited in the current evidence packet."
@@ -6535,7 +6723,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Reported hazards include Volcanic unrest hazards, potential for eruption hazards.. Aviation, communities and access routes may be affected depending on the observed activity and wind direction.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -6566,7 +6754,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:18+00:00",
+    "at": "2027-01-02T04:12:29+00:00",
     "causal": null,
     "cf": 0.85,
     "d": "Space Weather Message Code: ALTK06",
@@ -6577,7 +6765,7 @@
       "source": "NOAA SWPC",
       "storm_class": "G2"
     },
-    "id": "a8afd48fff0dd28e",
+    "id": "6ac4a8566b5c42aa",
     "la": null,
     "lo": null,
     "media": [],
@@ -6590,26 +6778,26 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:15+00:00",
+    "at": "2027-01-02T04:12:27+00:00",
     "causal": null,
     "cf": 0.75,
-    "d": "SST: 27.5°C (anomaly +1.0°C — warm anomaly). Waves: 2.1 m max. Current: avg 0.59 m/s. Main Development Region for Atlantic hurricanes. SST >26.5°C fuels cyclone formation.",
+    "d": "SST: 27.4°C (anomaly +0.9°C — warm anomaly). Waves: 2.1 m max. Current: avg 0.41 m/s. Main Development Region for Atlantic hurricanes. SST >26.5°C fuels cyclone formation.",
     "e": "ocean",
     "et": "ocean_state",
     "f": {
       "anomaly_class": "warm anomaly",
-      "avg_current_ms": 0.59,
-      "avg_sst_c": 27.47,
+      "avg_current_ms": 0.41,
+      "avg_sst_c": 27.45,
       "baseline_sst_c": 26.5,
       "context": "Main Development Region for Atlantic hurricanes. SST >26.5°C fuels cyclone formation.",
-      "max_current_ms": 0.7,
-      "max_sst_c": 27.6,
-      "max_swell_m": 1.74,
-      "max_wave_m": 2.06,
+      "max_current_ms": 0.5,
+      "max_sst_c": 27.5,
+      "max_swell_m": 1.76,
+      "max_wave_m": 2.1,
       "source": "Open-Meteo Marine",
-      "sst_anomaly_c": 0.97
+      "sst_anomaly_c": 0.95
     },
-    "id": "29f921288779637a",
+    "id": "4a064b7a65c44de3",
     "la": 12.0,
     "lo": -45.0,
     "media": [],
@@ -6617,12 +6805,12 @@
     "schema": "earthnet.event.v3",
     "sources": [],
     "status": "active",
-    "sv": 39.4,
+    "sv": 39.0,
     "t": "Tropical Atlantic (MDR)",
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:11+00:00",
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Routine pass (small) — 2026 XM6 (~42–106 m). Closest approach: 6,286,006 km (16.35 lunar distances) at 10.3 km/s. Approach time: 2027-01-02T11:17:00+00:00. A close approach listing is not itself an impact prediction.",
@@ -6653,7 +6841,21 @@
     "id": "jpl-cad-2026 XM6-2027-Jan-02-11:17",
     "la": null,
     "lo": null,
-    "media": [],
+    "media": [
+      {
+        "attribution": "NASA/JPL-Caltech",
+        "captured_for_event_at": "2027-01-02T04:13:02+00:00",
+        "claim_boundary": "EarthNet will not substitute a generic asteroid image for this named object. Close-approach geometry remains sourced from NASA/JPL CNEOS.",
+        "designation": "2026 XM6",
+        "media_type": "source_note",
+        "provider": "NASA/JPL CNEOS",
+        "representation": "no_verified_object_image",
+        "schema": "earthnet.media.v0.1",
+        "source_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XM6",
+        "title": "No verified NASA image matched 2026 XM6",
+        "verified_object_match": false
+      }
+    ],
     "r": "Near Earth",
     "schema": "earthnet.event.v3",
     "sources": [
@@ -6672,39 +6874,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:15+00:00",
-    "causal": null,
-    "cf": 0.75,
-    "d": "SST: 23.6°C (anomaly -0.4°C — near baseline). Waves: 1.6 m max. Current: avg 0.91 m/s. Gulf Stream separation point. Temperature and current velocity indicate AMOC transport.",
-    "e": "ocean",
-    "et": "ocean_state",
-    "f": {
-      "anomaly_class": "near baseline",
-      "avg_current_ms": 0.91,
-      "avg_sst_c": 23.59,
-      "baseline_sst_c": 24.0,
-      "context": "Gulf Stream separation point. Temperature and current velocity indicate AMOC transport.",
-      "max_current_ms": 1.2,
-      "max_sst_c": 24.0,
-      "max_swell_m": 1.42,
-      "max_wave_m": 1.62,
-      "source": "Open-Meteo Marine",
-      "sst_anomaly_c": -0.41
-    },
-    "id": "b627ac26f8d006f9",
-    "la": 35.0,
-    "lo": -74.0,
-    "media": [],
-    "r": "Gulf Stream (Cape Hatteras)",
-    "schema": "earthnet.event.v3",
-    "sources": [],
-    "status": "active",
-    "sv": 28.2,
-    "t": "Gulf Stream (Cape Hatteras)",
-    "until": null
-  },
-  {
-    "at": "2027-01-01T20:12:11+00:00",
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Routine pass (small) — 2026 YM (~22–54 m). Closest approach: 6,770,056 km (17.61 lunar distances) at 6.8 km/s. Approach time: 2027-01-04T23:33:00+00:00. A close approach listing is not itself an impact prediction.",
@@ -6754,7 +6924,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:11+00:00",
+    "at": "2027-01-02T04:12:23+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Routine pass (small) — 2026 YW3 (~18–46 m). Closest approach: 6,797,676 km (17.68 lunar distances) at 9.1 km/s. Approach time: 2027-01-07T20:52:00+00:00. A close approach listing is not itself an impact prediction.",
@@ -6804,58 +6974,26 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:15+00:00",
+    "at": "2027-01-02T04:12:27+00:00",
     "causal": null,
     "cf": 0.75,
-    "d": "SST: 4.8°C (anomaly -0.2°C — near baseline). Waves: 2.7 m max. Current: avg 0.50 m/s. Atlantic water inflow to the Arctic. Warming here accelerates sea ice loss.",
+    "d": "SST: 28.8°C (anomaly -0.2°C — near baseline). Waves: 2.1 m max. Current: avg 1.11 m/s. Typhoon genesis region. SST above 27°C supports tropical cyclone development.",
     "e": "ocean",
     "et": "ocean_state",
     "f": {
       "anomaly_class": "near baseline",
-      "avg_current_ms": 0.5,
-      "avg_sst_c": 4.8,
-      "baseline_sst_c": 5.0,
-      "context": "Atlantic water inflow to the Arctic. Warming here accelerates sea ice loss.",
-      "max_current_ms": 0.8,
-      "max_sst_c": 4.8,
-      "max_swell_m": 2.58,
-      "max_wave_m": 2.74,
-      "source": "Open-Meteo Marine",
-      "sst_anomaly_c": -0.2
-    },
-    "id": "491733b542b6ff9e",
-    "la": 74.0,
-    "lo": 35.0,
-    "media": [],
-    "r": "Barents Sea",
-    "schema": "earthnet.event.v3",
-    "sources": [],
-    "status": "active",
-    "sv": 24.0,
-    "t": "Barents Sea",
-    "until": null
-  },
-  {
-    "at": "2027-01-01T20:12:15+00:00",
-    "causal": null,
-    "cf": 0.75,
-    "d": "SST: 28.9°C (anomaly -0.1°C — near baseline). Waves: 1.9 m max. Current: avg 1.01 m/s. Typhoon genesis region. SST above 27°C supports tropical cyclone development.",
-    "e": "ocean",
-    "et": "ocean_state",
-    "f": {
-      "anomaly_class": "near baseline",
-      "avg_current_ms": 1.01,
-      "avg_sst_c": 28.86,
+      "avg_current_ms": 1.11,
+      "avg_sst_c": 28.82,
       "baseline_sst_c": 29.0,
       "context": "Typhoon genesis region. SST above 27°C supports tropical cyclone development.",
       "max_current_ms": 1.3,
-      "max_sst_c": 29.0,
-      "max_swell_m": 1.54,
-      "max_wave_m": 1.94,
+      "max_sst_c": 28.9,
+      "max_swell_m": 1.44,
+      "max_wave_m": 2.08,
       "source": "Open-Meteo Marine",
-      "sst_anomaly_c": -0.14
+      "sst_anomaly_c": -0.18
     },
-    "id": "f07e452d6e50c50c",
+    "id": "7bb620690d2f6e23",
     "la": 10.0,
     "lo": 140.0,
     "media": [],
@@ -6863,12 +7001,44 @@
     "schema": "earthnet.event.v3",
     "sources": [],
     "status": "active",
-    "sv": 22.8,
+    "sv": 23.6,
     "t": "Western Pacific Warm Pool",
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:08+00:00",
+    "at": "2027-01-02T04:12:27+00:00",
+    "causal": null,
+    "cf": 0.75,
+    "d": "SST: 4.9°C (anomaly -0.1°C — near baseline). Waves: 2.7 m max. Current: avg 1.35 m/s. Atlantic water inflow to the Arctic. Warming here accelerates sea ice loss.",
+    "e": "ocean",
+    "et": "ocean_state",
+    "f": {
+      "anomaly_class": "near baseline",
+      "avg_current_ms": 1.35,
+      "avg_sst_c": 4.88,
+      "baseline_sst_c": 5.0,
+      "context": "Atlantic water inflow to the Arctic. Warming here accelerates sea ice loss.",
+      "max_current_ms": 1.8,
+      "max_sst_c": 4.9,
+      "max_swell_m": 1.2,
+      "max_wave_m": 2.7,
+      "source": "Open-Meteo Marine",
+      "sst_anomaly_c": -0.12
+    },
+    "id": "51ffbad1807ab434",
+    "la": 74.0,
+    "lo": 35.0,
+    "media": [],
+    "r": "Barents Sea",
+    "schema": "earthnet.event.v3",
+    "sources": [],
+    "status": "active",
+    "sv": 22.4,
+    "t": "Barents Sea",
+    "until": null
+  },
+  {
+    "at": "2027-01-02T04:12:06+00:00",
     "causal": null,
     "cf": 0.9,
     "d": "Volcanic Alert Level 1. Aviation colour code: Green. Current state: minor volcanic unrest. Minor volcanic unrest.. Hazards: Volcanic unrest hazards.",
@@ -6914,7 +7084,7 @@
           "provider_event_record"
         ],
         "freshness": "live",
-        "latest_evidence_at": "2027-01-01T20:12:08+00:00",
+        "latest_evidence_at": "2027-01-02T04:12:06+00:00",
         "limitations": [
           "No matched humanitarian situation report is attached.",
           "Independent corroboration is limited in the current evidence packet."
@@ -6928,7 +7098,7 @@
         "strength": "single-source",
         "visual_record_count": 0
       },
-      "generated_at": "2027-01-01T20:13:30+00:00",
+      "generated_at": "2027-01-02T04:13:02+00:00",
       "impact": "Reported hazards include Volcanic unrest hazards.. Aviation, communities and access routes may be affected depending on the observed activity and wind direction.",
       "mode": "deterministic_evidence_synthesis",
       "model_generated": false,
@@ -6959,23 +7129,23 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:16+00:00",
+    "at": "2027-01-02T04:12:28+00:00",
     "causal": null,
     "cf": 0.75,
-    "d": "Barents Sea (Arctic inflow): avg SST -1.2°C (anomaly -2.2°C). Within expected range. Atlantic water gateway into the Arctic. Warming here accelerates ice loss. Waves: 2.3 m.",
+    "d": "Barents Sea (Arctic inflow): avg SST -1.3°C (anomaly -2.3°C). Within expected range. Atlantic water gateway into the Arctic. Warming here accelerates ice loss. Waves: 1.3 m.",
     "e": "cryosphere",
     "et": "ice_region_status",
     "f": {
-      "anomaly_c": -2.2,
-      "avg_sst_c": -1.2,
+      "anomaly_c": -2.26,
+      "avg_sst_c": -1.26,
       "context": "Atlantic water gateway into the Arctic. Warming here accelerates ice loss.",
       "freeze_baseline_c": 1.0,
       "max_sst_c": -1.2,
-      "max_wave_m": 2.3,
+      "max_wave_m": 1.34,
       "source": "Open-Meteo Marine",
       "status": "Within expected range"
     },
-    "id": "03c1b25529e79fe4",
+    "id": "705bb07ee966600a",
     "la": 78.0,
     "lo": 35.0,
     "media": [],
@@ -6988,7 +7158,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:16+00:00",
+    "at": "2027-01-02T04:12:28+00:00",
     "causal": null,
     "cf": 0.75,
     "d": "Beaufort Sea (Arctic): avg SST -1.5°C (anomaly -1.5°C). Within expected range. Pacific-side Arctic. Historically perennial ice, now seasonal.",
@@ -7004,7 +7174,7 @@
       "source": "Open-Meteo Marine",
       "status": "Within expected range"
     },
-    "id": "05506ac5c2afa7ed",
+    "id": "27f0b39dd42f1287",
     "la": 72.0,
     "lo": -145.0,
     "media": [],
@@ -7017,7 +7187,7 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:16+00:00",
+    "at": "2027-01-02T04:12:28+00:00",
     "causal": null,
     "cf": 0.75,
     "d": "Baffin Bay (Canadian Arctic): avg SST -1.8°C (anomaly -2.8°C). Within expected range. Northwest Passage approach. Ice-free season lengthening.",
@@ -7033,7 +7203,7 @@
       "source": "Open-Meteo Marine",
       "status": "Within expected range"
     },
-    "id": "4f7d6e7d18a767c4",
+    "id": "ed6323133968f703",
     "la": 70.0,
     "lo": -60.0,
     "media": [],
@@ -7046,10 +7216,10 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:16+00:00",
+    "at": "2027-01-02T04:12:28+00:00",
     "causal": null,
     "cf": 0.75,
-    "d": "Greenland Sea (ice edge): avg SST 1.1°C (anomaly +0.6°C). Above baseline. East Greenland Current — ice export corridor. Waves: 2.2 m.",
+    "d": "Greenland Sea (ice edge): avg SST 1.1°C (anomaly +0.6°C). Above baseline. East Greenland Current — ice export corridor. Waves: 2.3 m.",
     "e": "cryosphere",
     "et": "ice_region_warming",
     "f": {
@@ -7058,11 +7228,11 @@
       "context": "East Greenland Current — ice export corridor.",
       "freeze_baseline_c": 0.5,
       "max_sst_c": 1.1,
-      "max_wave_m": 2.22,
+      "max_wave_m": 2.26,
       "source": "Open-Meteo Marine",
       "status": "Above baseline"
     },
-    "id": "fb7aa94b8d7fac71",
+    "id": "f0434d77e3a9f918",
     "la": 74.0,
     "lo": -5.0,
     "media": [],
@@ -7075,23 +7245,23 @@
     "until": null
   },
   {
-    "at": "2027-01-01T20:12:16+00:00",
+    "at": "2027-01-02T04:12:28+00:00",
     "causal": null,
     "cf": 0.75,
-    "d": "Ross Sea (Antarctica): avg SST -0.3°C (anomaly +0.7°C). Above baseline. Southern Ocean — Antarctic bottom water formation region. Waves: 1.4 m.",
+    "d": "Ross Sea (Antarctica): avg SST -0.2°C (anomaly +0.8°C). Above baseline. Southern Ocean — Antarctic bottom water formation region. Waves: 0.9 m.",
     "e": "cryosphere",
     "et": "ice_region_warming",
     "f": {
-      "anomaly_c": 0.73,
-      "avg_sst_c": -0.27,
+      "anomaly_c": 0.79,
+      "avg_sst_c": -0.21,
       "context": "Southern Ocean — Antarctic bottom water formation region.",
       "freeze_baseline_c": -1.0,
       "max_sst_c": -0.2,
-      "max_wave_m": 1.36,
+      "max_wave_m": 0.94,
       "source": "Open-Meteo Marine",
       "status": "Above baseline"
     },
-    "id": "c225a5276ff242f6",
+    "id": "2a465065cf44a135",
     "la": -75.0,
     "lo": 175.0,
     "media": [],
